@@ -1,0 +1,174 @@
+{
+ "label": "qr-sin_qr",
+ "fecha_eval": "2026-11-25T09:22:16",
+ "n_docs": 60,
+ "n_facturas": 60,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 60
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 0.9667,
+  "emisor.nombre": 0.95,
+  "receptor.nif": 0.95,
+  "numero": 0.95,
+  "fecha": 0.9833,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0185,
+  "n_manipuladas": 6,
+  "n_limpias": 54
+ },
+ "revision": {
+  "tasa": 0.2167,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0167
+ },
+ "latencia_ms": {
+  "p50": 0.98,
+  "p95": 1.36
+ },
+ "por_layout": {
+  "catalan": {
+   "docs": 9,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "clasica": {
+   "docs": 7,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "compacta": {
+   "docs": 5,
+   "todos_clave": 0.8,
+   "campos_clave": 0.9667
+  },
+  "minuta": {
+   "docs": 8,
+   "todos_clave": 0.75,
+   "campos_clave": 0.9583
+  },
+  "multi_iva": {
+   "docs": 3,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas": {
+   "docs": 13,
+   "todos_clave": 0.9231,
+   "campos_clave": 0.9872
+  },
+  "suministro": {
+   "docs": 10,
+   "todos_clave": 0.8,
+   "campos_clave": 0.9667
+  },
+  "ticket": {
+   "docs": 5,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "test-31-00002",
+   "layout": "minuta",
+   "campo": "numero",
+   "pred": null,
+   "real": "001925"
+  },
+  {
+   "id": "test-31-00007",
+   "layout": "saas",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B57471039"
+  },
+  {
+   "id": "test-31-00008",
+   "layout": "clasica",
+   "campo": "emisor.nombre",
+   "pred": "Faro.Serveis S.A.",
+   "real": "Faro Serveis S.A."
+  },
+  {
+   "id": "test-31-00009",
+   "layout": "compacta",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2025-06-17"
+  },
+  {
+   "id": "test-31-00011",
+   "layout": "saas",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "B54696968"
+  },
+  {
+   "id": "test-31-00015",
+   "layout": "suministro",
+   "campo": "receptor.nif",
+   "pred": "26048521D",
+   "real": "Z6048521D"
+  },
+  {
+   "id": "test-31-00018",
+   "layout": "ticket",
+   "campo": "emisor.nombre",
+   "pred": "RESTAURANTE VALLE VERDE 8.L.U",
+   "real": "Restaurante Valle Verde S.L.U."
+  },
+  {
+   "id": "test-31-00018",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "33390339C"
+  },
+  {
+   "id": "test-31-00028",
+   "layout": "suministro",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "A51405173"
+  },
+  {
+   "id": "test-31-00038",
+   "layout": "compacta",
+   "campo": "emisor.nombre",
+   "pred": "FV202601025, | 2026-01-15",
+   "real": "Montgrí Grup S.Coop."
+  },
+  {
+   "id": "test-31-00041",
+   "layout": "suministro",
+   "campo": "numero",
+   "pred": null,
+   "real": "2025-2339"
+  },
+  {
+   "id": "test-31-00069",
+   "layout": "minuta",
+   "campo": "numero",
+   "pred": null,
+   "real": "000056"
+  }
+ ]
+}

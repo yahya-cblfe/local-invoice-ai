@@ -1,0 +1,686 @@
+{
+ "label": "v1-reales-llm-fotos_movil",
+ "fecha_eval": "2026-11-26T00:40:28",
+ "n_docs": 56,
+ "n_facturas": 46,
+ "deteccion": {
+  "accuracy": 0.9821,
+  "precision": 0.9787,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 9,
+   "tp": 46,
+   "fp": 1
+  }
+ },
+ "tipo_documento_accuracy": 0.9643,
+ "campos": {
+  "emisor.nif": 0.9348,
+  "emisor.nombre": 0.587,
+  "receptor.nif": 0.9783,
+  "numero": 0.9565,
+  "fecha": 1.0,
+  "base_imponible": 0.7826,
+  "cuota_iva": 0.7609,
+  "total": 0.9565,
+  "retencion_irpf": 0.9565,
+  "recargo_equivalencia": 0.9565,
+  "_todos_clave": 0.6304
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.8409,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.3478,
+  "n_manipuladas": 0,
+  "n_limpias": 46
+ },
+ "revision": {
+  "tasa": 0.3913,
+  "errores_sin_revision": 0.0217,
+  "revision_innecesaria": 0.0435
+ },
+ "latencia_ms": {
+  "p50": 1.92,
+  "p95": 5.68
+ },
+ "por_layout": {
+  "abogado_suplidos": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "agrupada_albaranes": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "agua": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "alquiler_local": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "asesoria_laboral_irpf7": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catala_autonom_irpf7": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catalan_data_llarga": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catalan_ferreteria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catalan_forn": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "correos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "dos_columnas": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "electricista": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.5
+  },
+  "emitida_iban": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_irpf": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "euro_prefijo": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "fecha_iso_puntos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "formacion_exenta": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "gestoria": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "hotel": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "ingenieria_pipes": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ingles_punto_decimal": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "inversion_sujeto_pasivo": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "luz_comercializadora": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "marketplace_pedido": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "marketplace_tabla": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "materiales_descuento": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "mayorista_pronto_pago": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "mayorista_re": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "ocr_taller": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "rectificativa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "rectificativa_diferencias": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "renting": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "saas_es": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas_extranjero": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "suma_y_sigue": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "super_multi_iva": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "suscripcion_periodo": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "tabla_horizontal": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "taxi": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.5
+  },
+  "telco_resumen": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_ferreteria_base_despues": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "ticket_gasolinera": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_parking": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "ticket_restaurante": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "tienda_online": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "vtc": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "material_oficina",
+   "n": 2
+  },
+  {
+   "real": "servicios_profesionales",
+   "pred": "alquiler",
+   "n": 1
+  },
+  {
+   "real": "otros_gastos",
+   "pred": "transporte_mensajeria",
+   "n": 1
+  },
+  {
+   "real": "otros_gastos",
+   "pred": "compras_mercaderias",
+   "n": 1
+  },
+  {
+   "real": "compras_mercaderias",
+   "pred": "publicidad_marketing",
+   "n": 1
+  },
+  {
+   "real": "alquiler",
+   "pred": "reparaciones_mantenimiento",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real2-06-taxi.jpg",
+   "layout": "taxi",
+   "campo": "emisor.nif",
+   "pred": "40551288K",
+   "real": "40551288B"
+  },
+  {
+   "id": "real2-06-taxi.jpg",
+   "layout": "taxi",
+   "campo": "emisor.nombre",
+   "pred": "Taxi Figuères S.L.",
+   "real": "Jordi Bosch Mas"
+  },
+  {
+   "id": "real2-06-taxi.jpg",
+   "layout": "taxi",
+   "campo": "base_imponible",
+   "pred": 18.7,
+   "real": 17.0
+  },
+  {
+   "id": "real2-06-taxi.jpg",
+   "layout": "taxi",
+   "campo": "cuota_iva",
+   "pred": 1.87,
+   "real": 1.7
+  },
+  {
+   "id": "real4-05-ticket_parking.jpg",
+   "layout": "ticket_parking",
+   "campo": "base_imponible",
+   "pred": 3.2,
+   "real": 2.64
+  },
+  {
+   "id": "real4-05-ticket_parking.jpg",
+   "layout": "ticket_parking",
+   "campo": "cuota_iva",
+   "pred": 0.67,
+   "real": 0.56
+  },
+  {
+   "id": "real3-10-fecha_iso_puntos.jpg",
+   "layout": "fecha_iso_puntos",
+   "campo": "emisor.nombre",
+   "pred": "Hosting Nord Serveis Web S.L.",
+   "real": "HostingNord Serveis Web, S.L."
+  },
+  {
+   "id": "real2-11-formacion_exenta.jpg",
+   "layout": "formacion_exenta",
+   "campo": "cuota_iva",
+   "pred": 60.0,
+   "real": 0.0
+  },
+  {
+   "id": "real3-04-correos.jpg",
+   "layout": "correos",
+   "campo": "emisor.nombre",
+   "pred": "Correus 1 Telégrafos del Nord S.A.",
+   "real": "Correus i Telègrafs del Nord, S.A."
+  },
+  {
+   "id": "real5-07-ticket_ferreteria_base_despues.jpg",
+   "layout": "ticket_ferreteria_base_despues",
+   "campo": "emisor.nombre",
+   "pred": "Ferretería Can Pu SL",
+   "real": "Ferreteria Can Pau SL"
+  },
+  {
+   "id": "real5-07-ticket_ferreteria_base_despues.jpg",
+   "layout": "ticket_ferreteria_base_despues",
+   "campo": "total",
+   "pred": 30.0,
+   "real": 23.45
+  },
+  {
+   "id": "real3-05-asesoria_laboral_irpf7.jpg",
+   "layout": "asesoria_laboral_irpf7",
+   "campo": "emisor.nombre",
+   "pred": "Gabinete Laboral Alt Empordà S.L.",
+   "real": "Gabinet Laboral Alt Empordà, S.L."
+  },
+  {
+   "id": "real3-03-vtc.jpg",
+   "layout": "vtc",
+   "campo": "emisor.nombre",
+   "pred": "Movilitat Urbana VIC S.L.",
+   "real": "Movilitat Urbana VTC, S.L."
+  },
+  {
+   "id": "real-07-ticket_gasolinera.jpg",
+   "layout": "ticket_gasolinera",
+   "campo": "emisor.nombre",
+   "pred": "La Jonquera Nord S.L.",
+   "real": "E.S. La Jonquera Nord S.L."
+  },
+  {
+   "id": "real5-03-mayorista_pronto_pago.jpg",
+   "layout": "mayorista_pronto_pago",
+   "campo": "recargo_equivalencia",
+   "pred": 5.2,
+   "real": 25.48
+  },
+  {
+   "id": "real-13-catalan_forn.jpg",
+   "layout": "catalan_forn",
+   "campo": "emisor.nombre",
+   "pred": "Forn de Pas Sant Llatzer S.L.",
+   "real": "Forn de Pa Sant Llàtzer, S.L."
+  },
+  {
+   "id": "real-03-ticket_restaurante.jpg",
+   "layout": "ticket_restaurante",
+   "campo": "emisor.nombre",
+   "pred": "Restaurante Can Tramuntana",
+   "real": "Restaurant Can Tramuntana"
+  },
+  {
+   "id": "real-03-ticket_restaurante.jpg",
+   "layout": "ticket_restaurante",
+   "campo": "cuota_iva",
+   "pred": 10.0,
+   "real": 3.12
+  },
+  {
+   "id": "real3-02-super_multi_iva.jpg",
+   "layout": "super_multi_iva",
+   "campo": "base_imponible",
+   "pred": 28.59,
+   "real": 25.5
+  },
+  {
+   "id": "real3-02-super_multi_iva.jpg",
+   "layout": "super_multi_iva",
+   "campo": "cuota_iva",
+   "pred": 28.59,
+   "real": 3.09
+  },
+  {
+   "id": "real3-09-tabla_horizontal.jpg",
+   "layout": "tabla_horizontal",
+   "campo": "base_imponible",
+   "pred": 100.0,
+   "real": 150.0
+  },
+  {
+   "id": "real4-09-ocr_taller.jpg",
+   "layout": "ocr_taller",
+   "campo": "emisor.nombre",
+   "pred": "Talleres Mecánicos La Jonquera S.L.",
+   "real": "Tallers Mecanics La Jonquera S.L"
+  },
+  {
+   "id": "real3-01-electricista.jpg",
+   "layout": "electricista",
+   "campo": "emisor.nif",
+   "pred": "388045120",
+   "real": "38804512Q"
+  },
+  {
+   "id": "real3-01-electricista.jpg",
+   "layout": "electricista",
+   "campo": "emisor.nombre",
+   "pred": "Electricitat Pont del Rei",
+   "real": "Marc Serra Puig"
+  },
+  {
+   "id": "real3-01-electricista.jpg",
+   "layout": "electricista",
+   "campo": "cuota_iva",
+   "pred": 36.59,
+   "real": 35.6
+  },
+  {
+   "id": "real3-01-electricista.jpg",
+   "layout": "electricista",
+   "campo": "total",
+   "pred": 209.0,
+   "real": 205.1
+  },
+  {
+   "id": "real4-01-dos_columnas.jpg",
+   "layout": "dos_columnas",
+   "campo": "emisor.nombre",
+   "pred": "Laia Vidal Ferrer Taller Gràfic Empordà S.L.",
+   "real": "Laia Vidal Ferrer"
+  },
+  {
+   "id": "real-06-gestoria.jpg",
+   "layout": "gestoria",
+   "campo": "emisor.nombre",
+   "pred": "Asesoría Fiscal y Contable Alt Empordà S.L.",
+   "real": "Assessoria Fiscal i Comptable Alt Empordà, S.L."
+  },
+  {
+   "id": "real-06-gestoria.jpg",
+   "layout": "gestoria",
+   "campo": "receptor.nif",
+   "pred": "B58120932",
+   "real": "B17563420"
+  },
+  {
+   "id": "real-06-gestoria.jpg",
+   "layout": "gestoria",
+   "campo": "cuota_iva",
+   "pred": 15.0,
+   "real": 18.9
+  },
+  {
+   "id": "real-06-gestoria.jpg",
+   "layout": "gestoria",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 15.0,
+    "importe": 13.5
+   }
+  },
+  {
+   "id": "real4-03-inversion_sujeto_pasivo.jpg",
+   "layout": "inversion_sujeto_pasivo",
+   "campo": "emisor.nombre",
+   "pred": "Construcciones i Reformes L'Estany S.L.",
+   "real": "Construccions i Reformes l'Estany, S.L."
+  },
+  {
+   "id": "real-10-rectificativa.jpg",
+   "layout": "rectificativa",
+   "campo": "emisor.nombre",
+   "pred": "Impresiones del Vallés S.L.",
+   "real": "Impressions del Vallès, S.L."
+  },
+  {
+   "id": "real2-05-tienda_online.jpg",
+   "layout": "tienda_online",
+   "campo": "emisor.nombre",
+   "pred": "Electrónita Garrotxa SL",
+   "real": "Electrònica Garrotxa SL"
+  },
+  {
+   "id": "real2-04-abogado_suplidos.jpg",
+   "layout": "abogado_suplidos",
+   "campo": "base_imponible",
+   "pred": 786.0,
+   "real": 600.0
+  },
+  {
+   "id": "real2-04-abogado_suplidos.jpg",
+   "layout": "abogado_suplidos",
+   "campo": "cuota_iva",
+   "pred": 165.0,
+   "real": 126.0
+  },
+  {
+   "id": "real2-04-abogado_suplidos.jpg",
+   "layout": "abogado_suplidos",
+   "campo": "retencion_irpf",
+   "pred": {
+    "tipo": 15.0,
+    "importe": 129.0
+   },
+   "real": {
+    "tipo": 15.0,
+    "importe": 90.0
+   }
+  },
+  {
+   "id": "real4-04-emitida_iban.jpg",
+   "layout": "emitida_iban",
+   "campo": "emisor.nombre",
+   "pred": "Taller Gráficos Empordà S.L.",
+   "real": "Taller Gràfic Empordà, S.L."
+  },
+  {
+   "id": "real2-02-hotel.jpg",
+   "layout": "hotel",
+   "campo": "emisor.nombre",
+   "pred": "Explotaciones Turísticas Cap de Creus S.L.",
+   "real": "Explotacions Turístiques Cap de Creus, S.L."
+  },
+  {
+   "id": "real2-02-hotel.jpg",
+   "layout": "hotel",
+   "campo": "base_imponible",
+   "pred": 300.0,
+   "real": 200.0
+  },
+  {
+   "id": "real2-02-hotel.jpg",
+   "layout": "hotel",
+   "campo": "cuota_iva",
+   "pred": 4.2,
+   "real": 22.2
+  },
+  {
+   "id": "real2-01-agua.jpg",
+   "layout": "agua",
+   "campo": "numero",
+   "pred": "A/2026/0193377",
+   "real": "AE/2026/0193377"
+  },
+  {
+   "id": "real2-01-agua.jpg",
+   "layout": "agua",
+   "campo": "base_imponible",
+   "pred": 25.4,
+   "real": 33.52
+  },
+  {
+   "id": "real3-06-renting.jpg",
+   "layout": "renting",
+   "campo": "emisor.nombre",
+   "pred": "Renting Mediterrània S.A.",
+   "real": "Renting Mediterrani, S.A."
+  },
+  {
+   "id": "real3-06-renting.jpg",
+   "layout": "renting",
+   "campo": "base_imponible",
+   "pred": 310.0,
+   "real": 332.0
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "base_imponible",
+   "pred": 200.0,
+   "real": 300.0
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "cuota_iva",
+   "pred": 42.0,
+   "real": 52.0
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "recargo_equivalencia",
+   "pred": 5.2,
+   "real": 11.8
+  },
+  {
+   "id": "real-05-saas_extranjero.jpg",
+   "layout": "saas_extranjero",
+   "campo": "emisor.nif",
+   "pred": "1E6388047V",
+   "real": "IE6388047V"
+  },
+  {
+   "id": "real4-02-marketplace_pedido.jpg",
+   "layout": "marketplace_pedido",
+   "campo": "numero",
+   "pred": "B86402179",
+   "real": "ES6KQ1AB2026"
+  },
+  {
+   "id": "real-01-luz_comercializadora.jpg",
+   "layout": "luz_comercializadora",
+   "campo": "base_imponible",
+   "pred": 12.35,
+   "real": 61.28
+  },
+  {
+   "id": "real-01-luz_comercializadora.jpg",
+   "layout": "luz_comercializadora",
+   "campo": "cuota_iva",
+   "pred": 2.61,
+   "real": 12.87
+  }
+ ]
+}

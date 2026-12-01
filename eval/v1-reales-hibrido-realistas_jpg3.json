@@ -1,0 +1,281 @@
+{
+ "label": "v1-reales-hibrido-realistas_jpg3",
+ "fecha_eval": "2026-11-26T00:40:29",
+ "n_docs": 30,
+ "n_facturas": 24,
+ "deteccion": {
+  "accuracy": 0.9667,
+  "precision": 0.96,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 24,
+   "fp": 1,
+   "tn": 5
+  }
+ },
+ "tipo_documento_accuracy": 0.9333,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.7083,
+  "receptor.nif": 0.9583,
+  "numero": 0.875,
+  "fecha": 0.9583,
+  "base_imponible": 0.9583,
+  "cuota_iva": 0.9583,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.7917
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.9,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.0833,
+  "n_manipuladas": 0,
+  "n_limpias": 24
+ },
+ "revision": {
+  "tasa": 0.5417,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.3333
+ },
+ "latencia_ms": {
+  "p50": 1.33,
+  "p95": 1.7
+ },
+ "por_layout": {
+  "abogado_provision_fondos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "abono_titulo": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "ads_irlanda": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "anticipo_descontado": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "catala_complet": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "descuento_por_linea": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "dos_monedas": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ecotasa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_hoja_calculo": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "emitida_intracomunitaria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_saas": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "emitida_ticket_tienda": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "formacion_con_iva": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gasolina_3_decimales": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "pago_parcial": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "peaje": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "precios_3_decimales": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "psicologa_exempta": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "resumen_antes_detalle": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saldo_anterior": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "taxi_iva_incl": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_propina": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "total_arriba": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "totales_por_linea_iva_incl": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "otros_gastos",
+   "n": 1
+  },
+  {
+   "real": "compras_mercaderias",
+   "pred": "suministros",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real9-07-taxi_iva_incl.jpg",
+   "layout": "taxi_iva_incl",
+   "campo": "emisor.nombre",
+   "pred": "Figueres",
+   "real": "Joan Pujol Mas"
+  },
+  {
+   "id": "real9-07-taxi_iva_incl.jpg",
+   "layout": "taxi_iva_incl",
+   "campo": "receptor.nif",
+   "pred": "40871234G",
+   "real": null
+  },
+  {
+   "id": "real9-08-descuento_por_linea.jpg",
+   "layout": "descuento_por_linea",
+   "campo": "fecha",
+   "pred": "2026-09-09",
+   "real": "2026-11-09"
+  },
+  {
+   "id": "real8-03-dos_monedas.jpg",
+   "layout": "dos_monedas",
+   "campo": "emisor.nombre",
+   "pred": "Suscripción Planificá Pro (noviembre) 100,00 EUR",
+   "real": "Planifica Cloud, S.L."
+  },
+  {
+   "id": "real8-05-pago_parcial.jpg",
+   "layout": "pago_parcial",
+   "campo": "emisor.nombre",
+   "pred": "VIDRES'I MIRALLS FIGUERES, S.L.",
+   "real": "Vidres i Miralls Figueres, S.L."
+  },
+  {
+   "id": "real9-03-abono_titulo.jpg",
+   "layout": "abono_titulo",
+   "campo": "numero",
+   "pred": "F-2026-0388",
+   "real": "AB-2026-004"
+  },
+  {
+   "id": "real9-06-precios_3_decimales.jpg",
+   "layout": "precios_3_decimales",
+   "campo": "emisor.nombre",
+   "pred": "ETIQUETES 1 ADHESIUS DEL TER, S.L.",
+   "real": "Etiquetes i Adhesius del Ter, S.L."
+  },
+  {
+   "id": "real8-01-anticipo_descontado.jpg",
+   "layout": "anticipo_descontado",
+   "campo": "numero",
+   "pred": "FEP-26-0.77",
+   "real": "FEP-26-077"
+  },
+  {
+   "id": "real9-01-catala_complet.jpg",
+   "layout": "catala_complet",
+   "campo": "emisor.nombre",
+   "pred": "INSTAL-LACIONS ELÉECTRIQUES VILABERTRAN, S.L.",
+   "real": "Instal·lacions Elèctriques Vilabertran, S.L."
+  },
+  {
+   "id": "real10-08-resumen_antes_detalle.jpg",
+   "layout": "resumen_antes_detalle",
+   "campo": "emisor.nombre",
+   "pred": "RESUMEN",
+   "real": "Netejes i Serveis Costa Brava, S.L."
+  },
+  {
+   "id": "real10-03-emitida_hoja_calculo.jpg",
+   "layout": "emitida_hoja_calculo",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 380.0
+  },
+  {
+   "id": "real10-03-emitida_hoja_calculo.jpg",
+   "layout": "emitida_hoja_calculo",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 79.8
+  },
+  {
+   "id": "real10-01-emitida_saas.jpg",
+   "layout": "emitida_saas",
+   "campo": "numero",
+   "pred": "1",
+   "real": "2026-0412"
+  },
+  {
+   "id": "real10-02-emitida_intracomunitaria.jpg",
+   "layout": "emitida_intracomunitaria",
+   "campo": "emisor.nombre",
+   "pred": "TALLER GRÁFIC EMPORDAÁ, S.L.",
+   "real": "Taller Gràfic Empordà, S.L."
+  }
+ ]
+}

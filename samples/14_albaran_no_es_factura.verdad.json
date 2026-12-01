@@ -1,0 +1,25 @@
+{
+ "es_factura": false,
+ "tipo_documento": "no_factura",
+ "emisor": null,
+ "receptor": null,
+ "numero": null,
+ "fecha": null,
+ "base_imponible": null,
+ "desglose_iva": [],
+ "cuota_iva": null,
+ "recargo_equivalencia": null,
+ "retencion_irpf": null,
+ "total": null,
+ "moneda": null,
+ "direccion": null,
+ "categoria": null,
+ "_meta": {
+  "layout": "neg_albaran",
+  "idioma": "es",
+  "descuadre": false,
+  "mis_nifs": [
+   "B17345679"
+  ]
+ }
+}

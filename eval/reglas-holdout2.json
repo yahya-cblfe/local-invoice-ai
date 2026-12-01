@@ -1,0 +1,187 @@
+{
+ "label": "reglas-holdout2",
+ "fecha_eval": "2026-11-25T14:52:06",
+ "n_docs": 200,
+ "n_facturas": 168,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 168,
+   "tn": 32
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.9762,
+  "receptor.nif": 1.0,
+  "numero": 0.994,
+  "fecha": 0.994,
+  "base_imponible": 0.9464,
+  "cuota_iva": 1.0,
+  "total": 0.9821,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9345
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.1603,
+  "n_manipuladas": 12,
+  "n_limpias": 156
+ },
+ "revision": {
+  "tasa": 0.244,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.1429
+ },
+ "latencia_ms": {
+  "p50": 1.79,
+  "p95": 2.19
+ },
+ "por_layout": {
+  "marketplace": {
+   "docs": 95,
+   "todos_clave": 0.8842,
+   "campos_clave": 0.9754
+  },
+  "moderna": {
+   "docs": 73,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "holdout2-5-00001",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 11.28,
+   "real": 32.28
+  },
+  {
+   "id": "holdout2-5-00014",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 216.91
+  },
+  {
+   "id": "holdout2-5-00014",
+   "layout": "marketplace",
+   "campo": "total",
+   "pred": null,
+   "real": 262.46
+  },
+  {
+   "id": "holdout2-5-00018",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 241.5
+  },
+  {
+   "id": "holdout2-5-00018",
+   "layout": "marketplace",
+   "campo": "total",
+   "pred": null,
+   "real": 265.65
+  },
+  {
+   "id": "holdout2-5-00070",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 152.84,
+   "real": 162.84
+  },
+  {
+   "id": "holdout2-5-00085",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 210.04
+  },
+  {
+   "id": "holdout2-5-00085",
+   "layout": "marketplace",
+   "campo": "total",
+   "pred": null,
+   "real": 254.15
+  },
+  {
+   "id": "holdout2-5-00097",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 131.72,
+   "real": 121.72
+  },
+  {
+   "id": "holdout2-5-00103",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 174.82,
+   "real": 173.82
+  },
+  {
+   "id": "holdout2-5-00111",
+   "layout": "marketplace",
+   "campo": "emisor.nombre",
+   "pred": "mación Duero S.L.",
+   "real": "Centro de Formación Duero S.L."
+  },
+  {
+   "id": "holdout2-5-00116",
+   "layout": "marketplace",
+   "campo": "emisor.nombre",
+   "pred": "Vila & Costa Abogados 5L",
+   "real": "Vila & Costa Abogados SL"
+  },
+  {
+   "id": "holdout2-5-00150",
+   "layout": "marketplace",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2025-05-22"
+  },
+  {
+   "id": "holdout2-5-00152",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 97.85,
+   "real": 98.85
+  },
+  {
+   "id": "holdout2-5-00177",
+   "layout": "marketplace",
+   "campo": "emisor.nombre",
+   "pred": "Logística Faro 5.L.",
+   "real": "Logística Faro S.L."
+  },
+  {
+   "id": "holdout2-5-00182",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 608.93,
+   "real": 607.93
+  },
+  {
+   "id": "holdout2-5-00194",
+   "layout": "marketplace",
+   "campo": "emisor.nombre",
+   "pred": "Transportes Garbí 5L",
+   "real": "Transportes Garbí SL"
+  },
+  {
+   "id": "holdout2-5-00194",
+   "layout": "marketplace",
+   "campo": "numero",
+   "pred": null,
+   "real": "F-2026-1196"
+  }
+ ]
+}

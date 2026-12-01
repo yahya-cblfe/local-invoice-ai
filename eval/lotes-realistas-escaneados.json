@@ -1,0 +1,29 @@
+{
+ "lotes": 100,
+ "facturas": 493,
+ "lotes_partidos_exactamente": 1.0,
+ "facturas_todos_clave": 0.8824,
+ "lotes_mal_partidos": [],
+ "fallos": [
+  "(2, 'real8-01-anticipo_descontado.jpg', {'numero': ('FEP-26-0.77', 'FEP-26-077')})",
+  "(3, 'real10-01-emitida_saas.jpg', {'numero': ('1', '2026-0412')})",
+  "(5, 'real-06-gestoria.jpg', {'numero': (None, '26/1043'), 'base_imponible': (None, 90.0), 'cuota_iva': (None, 18.9)})",
+  "(6, 'real10-03-emitida_hoja_calculo.jpg', {'base_imponible': (None, 380.0), 'cuota_iva': (None, 79.8)})",
+  "(10, 'real6-01-llibreria_4_21.jpg', {'base_imponible': (None, 23.51), 'cuota_iva': (None, 1.99)})",
+  "(11, 'real3-06-renting.jpg', {'base_imponible': (310.0, 332.0), 'cuota_iva': (87.1, 65.1)})",
+  "(13, 'real-08-alquiler_local.jpg', {'fecha': (None, '2026-10-01'), 'base_imponible': (None, 800.0), 'cuota_iva': (None, 168.0), 'total': (None, 816.0)})",
+  "(14, 'real2-01-agua.jpg', {'base_imponible': (36.06, 33.52), 'cuota_iva': (0.0, 2.54)})",
+  "(14, 'real6-01-llibreria_4_21.jpg', {'base_imponible': (None, 23.51), 'cuota_iva': (None, 1.99)})",
+  "(14, 'real8-01-anticipo_descontado.jpg', {'numero': ('FEP-26-0.77', 'FEP-26-077')})",
+  "(19, 'real-06-gestoria.jpg', {'numero': (None, '26/1043'), 'base_imponible': (None, 90.0), 'cuota_iva': (None, 18.9)})",
+  "(19, 'real2-01-agua.jpg', {'base_imponible': (36.06, 33.52), 'cuota_iva': (0.0, 2.54)})",
+  "(25, 'real2-01-agua.jpg', {'base_imponible': (36.06, 33.52), 'cuota_iva': (0.0, 2.54)})",
+  "(30, 'real10-03-emitida_hoja_calculo.jpg', {'base_imponible': (None, 380.0), 'cuota_iva': (None, 79.8)})",
+  "(31, 'real-08-alquiler_local.jpg', {'fecha': (None, '2026-10-01'), 'base_imponible': (None, 800.0), 'cuota_iva': (None, 168.0), 'total': (None, 816.0)})",
+  "(33, 'real3-06-renting.jpg', {'base_imponible': (310.0, 332.0), 'cuota_iva': (87.1, 65.1)})",
+  "(33, 'real2-01-agua.jpg', {'base_imponible': (36.06, 33.52), 'cuota_iva': (0.0, 2.54)})",
+  "(34, 'real-06-gestoria.jpg', {'numero': (None, '26/1043'), 'base_imponible': (None, 90.0), 'cuota_iva': (None, 18.9)})",
+  "(35, 'real2-01-agua.jpg', {'base_imponible': (36.06, 33.52), 'cuota_iva': (0.0, 2.54)})",
+  "(36, 'real6-01-llibreria_4_21.jpg', {'base_imponible': (None, 23.51), 'cuota_iva': (None, 1.99)})"
+ ]
+}

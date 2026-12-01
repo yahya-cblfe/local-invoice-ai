@@ -1,0 +1,121 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+/Names 10 0 R
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 326
+>>
+stream
+GasbTb=]]<&4Q?b'mCn$jO)N6l"$)O873PiB^7.;2Uauc*i"qPq"5sO"[N5k5qVAAML,YG8m5uY!LZDZ&r8oiJ7Kdr.hm:cp$$6l0dM]DGIYk$f9t$G+/X%c:]a(0(uG"pO:7t$``bc-j,AbKTF0W;G#ol_3)6o@i[a4okj.-u30=T^9QU/WT->q9cFEEKUPZf9,RW_S3^=uIi9sge(\j!S8)(Z$fmXoKqNGW%hbNSn*3ltdcH<kTopC@50"7Dbl]6a'i0cT/\B0Zc4h(,,GPpgjmO=_!?%=Hn8\Vpac3EMpSQ6Ce,47l.2.u9r%5sj?VJnN~>
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/Author (anonymous)
+/CreationDate (D\07220261125190628\05301\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261125190628\05301\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (untitled)
+/Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Type /EmbeddedFile
+/Length 3861
+>>
+stream
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100" xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100" xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100" xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"><rsm:ExchangedDocumentContext><ram:GuidelineSpecifiedDocumentContextParameter><ram:ID>urn:cen.eu:en16931:2017</ram:ID></ram:GuidelineSpecifiedDocumentContextParameter></rsm:ExchangedDocumentContext><rsm:ExchangedDocument><ram:ID>CE-2026-301</ram:ID><ram:TypeCode>380</ram:TypeCode><ram:IssueDateTime><udt:DateTimeString format="102">20261121</udt:DateTimeString></ram:IssueDateTime><ram:IncludedNote><ram:Content>Merci pour votre confiance</ram:Content></ram:IncludedNote></rsm:ExchangedDocument><rsm:SupplyChainTradeTransaction><ram:IncludedSupplyChainTradeLineItem><ram:AssociatedDocumentLineDocument><ram:LineID>1</ram:LineID></ram:AssociatedDocumentLineDocument><ram:SpecifiedTradeProduct><ram:Name>Mantenimiento anual equipos de climatizaci√≥n</ram:Name></ram:SpecifiedTradeProduct><ram:SpecifiedLineTradeAgreement><ram:NetPriceProductTradePrice><ram:ChargeAmount>1249.63</ram:ChargeAmount></ram:NetPriceProductTradePrice></ram:SpecifiedLineTradeAgreement><ram:SpecifiedLineTradeDelivery><ram:BilledQuantity unitCode="C62">1</ram:BilledQuantity></ram:SpecifiedLineTradeDelivery><ram:SpecifiedLineTradeSettlement><ram:ApplicableTradeTax><ram:TypeCode>VAT</ram:TypeCode><ram:CategoryCode>S</ram:CategoryCode><ram:RateApplicablePercent>21.00</ram:RateApplicablePercent></ram:ApplicableTradeTax><ram:SpecifiedTradeSettlementLineMonetarySummation><ram:LineTotalAmount>1249.63</ram:LineTotalAmount></ram:SpecifiedTradeSettlementLineMonetarySummation></ram:SpecifiedLineTradeSettlement></ram:IncludedSupplyChainTradeLineItem><ram:ApplicableHeaderTradeAgreement><ram:BuyerReference>PED-7781</ram:BuyerReference><ram:SellerTradeParty><ram:Name>Climatitzaci√≥ Empord√† Fict√≠cia, S.L.</ram:Name><ram:PostalTradeAddress><ram:PostcodeCode>17600</ram:PostcodeCode><ram:LineOne>Calle 1</ram:LineOne><ram:CityName>Ciudad</ram:CityName><ram:CountryID>ES</ram:CountryID></ram:PostalTradeAddress><ram:SpecifiedTaxRegistration><ram:ID schemeID="VA">ESB17789017</ram:ID></ram:SpecifiedTaxRegistration></ram:SellerTradeParty><ram:BuyerTradeParty><ram:Name>Taller Gr√†fic Empord√†, S.L.</ram:Name><ram:PostalTradeAddress><ram:PostcodeCode>17600</ram:PostcodeCode><ram:LineOne>Calle 1</ram:LineOne><ram:CityName>Ciudad</ram:CityName><ram:CountryID>ES</ram:CountryID></ram:PostalTradeAddress><ram:SpecifiedTaxRegistration><ram:ID schemeID="VA">ESB17563420</ram:ID></ram:SpecifiedTaxRegistration></ram:BuyerTradeParty></ram:ApplicableHeaderTradeAgreement><ram:ApplicableHeaderTradeDelivery/><ram:ApplicableHeaderTradeSettlement><ram:InvoiceCurrencyCode>EUR</ram:InvoiceCurrencyCode><ram:ApplicableTradeTax><ram:CalculatedAmount>262.42</ram:CalculatedAmount><ram:TypeCode>VAT</ram:TypeCode><ram:BasisAmount>1249.63</ram:BasisAmount><ram:CategoryCode>S</ram:CategoryCode><ram:RateApplicablePercent>21.00</ram:RateApplicablePercent></ram:ApplicableTradeTax><ram:SpecifiedTradePaymentTerms><ram:DueDateDateTime><udt:DateTimeString format="102">20261215</udt:DateTimeString></ram:DueDateDateTime></ram:SpecifiedTradePaymentTerms><ram:SpecifiedTradeSettlementHeaderMonetarySummation><ram:LineTotalAmount>1249.63</ram:LineTotalAmount><ram:TaxBasisTotalAmount>1249.63</ram:TaxBasisTotalAmount><ram:TaxTotalAmount currencyID="EUR">262.42</ram:TaxTotalAmount><ram:GrandTotalAmount>1512.05</ram:GrandTotalAmount><ram:DuePayableAmount>1512.05</ram:DuePayableAmount></ram:SpecifiedTradeSettlementHeaderMonetarySummation></ram:ApplicableHeaderTradeSettlement></rsm:SupplyChainTradeTransaction></rsm:CrossIndustryInvoice>
+endstream
+endobj
+9 0 obj
+<<
+/Type /Filespec
+/F (factur\055x\056xml)
+/EF <<
+/F 8 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/EmbeddedFiles 11 0 R
+>>
+endobj
+11 0 obj
+<<
+/Names [ (factur\055x\056xml) 9 0 R ]
+>>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000097 00000 n 
+0000000156 00000 n 
+0000000355 00000 n 
+0000000772 00000 n 
+0000000803 00000 n 
+0000000910 00000 n 
+0000001199 00000 n 
+0000005132 00000 n 
+0000005212 00000 n 
+0000005256 00000 n 
+trailer
+<<
+/Size 12
+/Root 1 0 R
+/Info 7 0 R
+/ID [ <2cbf7412b460779fc2b8203a5f805041> <2cbf7412b460779fc2b8203a5f805041> ]
+>>
+startxref
+5316
+%%EOF

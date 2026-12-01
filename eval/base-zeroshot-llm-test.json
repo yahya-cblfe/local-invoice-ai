@@ -1,0 +1,388 @@
+{
+ "label": "base-zeroshot-llm-test",
+ "fecha_eval": "2026-11-25T09:18:15",
+ "n_docs": 100,
+ "n_facturas": 83,
+ "deteccion": {
+  "accuracy": 0.98,
+  "precision": 0.988,
+  "recall": 0.988,
+  "matriz": {
+   "tn": 16,
+   "tp": 82,
+   "fp": 1,
+   "fn": 1
+  }
+ },
+ "tipo_documento_accuracy": 0.95,
+ "campos": {
+  "emisor.nif": 0.9759,
+  "emisor.nombre": 0.988,
+  "receptor.nif": 0.9157,
+  "numero": 0.8434,
+  "fecha": 0.9398,
+  "base_imponible": 0.9759,
+  "cuota_iva": 0.9639,
+  "total": 0.988,
+  "retencion_irpf": 0.9398,
+  "recargo_equivalencia": 0.988,
+  "_todos_clave": 0.7711
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.973,
+  "n_manipuladas": 8,
+  "n_limpias": 74
+ },
+ "revision": {
+  "tasa": 0.9639,
+  "errores_sin_revision": 0.0241,
+  "revision_innecesaria": 0.6867
+ },
+ "latencia_ms": {
+  "p50": 1.08,
+  "p95": 1.76
+ },
+ "por_layout": {
+  "catalan": {
+   "docs": 7,
+   "todos_clave": 0.5714,
+   "campos_clave": 0.9286
+  },
+  "clasica": {
+   "docs": 11,
+   "todos_clave": 0.9091,
+   "campos_clave": 0.9848
+  },
+  "compacta": {
+   "docs": 11,
+   "todos_clave": 0.3636,
+   "campos_clave": 0.8939
+  },
+  "minuta": {
+   "docs": 10,
+   "todos_clave": 0.5,
+   "campos_clave": 0.8333
+  },
+  "multi_iva": {
+   "docs": 11,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas": {
+   "docs": 15,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "suministro": {
+   "docs": 8,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket": {
+   "docs": 10,
+   "todos_clave": 0.7,
+   "campos_clave": 0.9167
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "test-3-00020",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura 001493",
+   "real": "001493"
+  },
+  {
+   "id": "test-3-00083",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura 001787",
+   "real": "001787"
+  },
+  {
+   "id": "test-3-00000",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": "F25269242",
+   "real": null
+  },
+  {
+   "id": "test-3-00084",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": "B38582888",
+   "real": null
+  },
+  {
+   "id": "test-3-00010",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura 25/1998",
+   "real": "25/1998"
+  },
+  {
+   "id": "test-3-00030",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": "T1527023",
+   "real": null
+  },
+  {
+   "id": "test-3-00030",
+   "layout": "ticket",
+   "campo": "numero",
+   "pred": "FRA. SIMPLIFICADA",
+   "real": "T1-527023"
+  },
+  {
+   "id": "test-3-00063",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": "****4895",
+   "real": null
+  },
+  {
+   "id": "test-3-00057",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura A-0685",
+   "real": "A-0685"
+  },
+  {
+   "id": "test-3-00098",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura 2026-2211",
+   "real": "2026-2211"
+  },
+  {
+   "id": "test-3-00013",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": "FS202500065",
+   "real": null
+  },
+  {
+   "id": "test-3-00013",
+   "layout": "ticket",
+   "campo": "numero",
+   "pred": "FRA. SIMPLIFICADA",
+   "real": "FS-2025-00065"
+  },
+  {
+   "id": "test-3-00013",
+   "layout": "ticket",
+   "campo": "fecha",
+   "pred": "2015-03-25",
+   "real": "2025-03-15"
+  },
+  {
+   "id": "test-3-00013",
+   "layout": "ticket",
+   "campo": "base_imponible",
+   "pred": 134.53,
+   "real": 128.54
+  },
+  {
+   "id": "test-3-00014",
+   "layout": "compacta",
+   "campo": "fecha",
+   "pred": "2026-10-06",
+   "real": "2026-06-10"
+  },
+  {
+   "id": "test-3-00015",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura A-1163",
+   "real": "A-1163"
+  },
+  {
+   "id": "test-3-00052",
+   "layout": "minuta",
+   "campo": "numero",
+   "pred": "MINUTA DE HONORARIOS Nº 001558",
+   "real": "001558"
+  },
+  {
+   "id": "test-3-00061",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": "T3395042",
+   "real": null
+  },
+  {
+   "id": "test-3-00061",
+   "layout": "ticket",
+   "campo": "numero",
+   "pred": "FRA. SIMPLIFICADA",
+   "real": "T3-395042"
+  },
+  {
+   "id": "test-3-00088",
+   "layout": "minuta",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 15.0,
+    "importe": 16.29
+   }
+  },
+  {
+   "id": "test-3-00028",
+   "layout": "minuta",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 15.0,
+    "importe": 41.47
+   }
+  },
+  {
+   "id": "test-3-00006",
+   "layout": "minuta",
+   "campo": "numero",
+   "pred": "Nº A-1812",
+   "real": "A-1812"
+  },
+  {
+   "id": "test-3-00006",
+   "layout": "minuta",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 15.0,
+    "importe": 48.2
+   }
+  },
+  {
+   "id": "test-3-00073",
+   "layout": "minuta",
+   "campo": "numero",
+   "pred": "Nº 002226",
+   "real": "002226"
+  },
+  {
+   "id": "test-3-00073",
+   "layout": "minuta",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 19.0,
+    "importe": 120.13
+   }
+  },
+  {
+   "id": "test-3-00035",
+   "layout": "minuta",
+   "campo": "cuota_iva",
+   "pred": -22.38,
+   "real": 0.0
+  },
+  {
+   "id": "test-3-00099",
+   "layout": "minuta",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "32292347W"
+  },
+  {
+   "id": "test-3-00099",
+   "layout": "minuta",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Aina Casals Vila"
+  },
+  {
+   "id": "test-3-00099",
+   "layout": "minuta",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B17906702"
+  },
+  {
+   "id": "test-3-00099",
+   "layout": "minuta",
+   "campo": "numero",
+   "pred": null,
+   "real": "FV202600451"
+  },
+  {
+   "id": "test-3-00099",
+   "layout": "minuta",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-03-18"
+  },
+  {
+   "id": "test-3-00099",
+   "layout": "minuta",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 1068.08
+  },
+  {
+   "id": "test-3-00099",
+   "layout": "minuta",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 224.3
+  },
+  {
+   "id": "test-3-00099",
+   "layout": "minuta",
+   "campo": "total",
+   "pred": null,
+   "real": 1132.17
+  },
+  {
+   "id": "test-3-00099",
+   "layout": "minuta",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 15.0,
+    "importe": 160.21
+   }
+  },
+  {
+   "id": "test-3-00099",
+   "layout": "minuta",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "test-3-00062",
+   "layout": "clasica",
+   "campo": "cuota_iva",
+   "pred": 3.71,
+   "real": 3.3
+  },
+  {
+   "id": "test-3-00007",
+   "layout": "catalan",
+   "campo": "fecha",
+   "pred": "2026-10-10",
+   "real": "2026-08-10"
+  },
+  {
+   "id": "test-3-00036",
+   "layout": "catalan",
+   "campo": "emisor.nif",
+   "pred": "ESBE64149156",
+   "real": "B64149156"
+  },
+  {
+   "id": "test-3-00025",
+   "layout": "catalan",
+   "campo": "fecha",
+   "pred": "2026-04-26",
+   "real": "2026-04-21"
+  }
+ ]
+}

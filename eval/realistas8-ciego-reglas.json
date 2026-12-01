@@ -1,0 +1,190 @@
+{
+ "label": "realistas8-ciego-reglas",
+ "fecha_eval": "2026-11-25T14:27:29",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 0.7,
+  "precision": 0.7778,
+  "recall": 0.875,
+  "matriz": {
+   "tp": 7,
+   "fn": 1,
+   "fp": 2
+  }
+ },
+ "tipo_documento_accuracy": 0.7,
+ "campos": {
+  "emisor.nif": 0.875,
+  "emisor.nombre": 0.75,
+  "receptor.nif": 0.875,
+  "numero": 0.875,
+  "fecha": 0.875,
+  "base_imponible": 0.875,
+  "cuota_iva": 0.875,
+  "total": 0.5,
+  "retencion_irpf": 0.875,
+  "recargo_equivalencia": 0.875,
+  "_todos_clave": 0.5
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.4286,
+  "n_manipuladas": 0,
+  "n_limpias": 7
+ },
+ "revision": {
+  "tasa": 0.375,
+  "errores_sin_revision": 0.125,
+  "revision_innecesaria": 0.0
+ },
+ "latencia_ms": {
+  "p50": 1.37,
+  "p95": 5.84
+ },
+ "por_layout": {
+  "anticipo_descontado": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "dos_monedas": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ecotasa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "pago_parcial": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.0
+  },
+  "saldo_anterior": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "ticket_propina": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "total_arriba": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "totales_por_linea_iva_incl": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "real8-01-anticipo_descontado",
+   "layout": "anticipo_descontado",
+   "campo": "total",
+   "pred": 710.0,
+   "real": 1210.0
+  },
+  {
+   "id": "real8-02-saldo_anterior",
+   "layout": "saldo_anterior",
+   "campo": "total",
+   "pred": 90.5,
+   "real": 60.5
+  },
+  {
+   "id": "real8-04-ticket_propina",
+   "layout": "ticket_propina",
+   "campo": "total",
+   "pred": 49.0,
+   "real": 44.0
+  },
+  {
+   "id": "real8-05-pago_parcial",
+   "layout": "pago_parcial",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "B17433095"
+  },
+  {
+   "id": "real8-05-pago_parcial",
+   "layout": "pago_parcial",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Vidres i Miralls Figueres, S.L."
+  },
+  {
+   "id": "real8-05-pago_parcial",
+   "layout": "pago_parcial",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B17563420"
+  },
+  {
+   "id": "real8-05-pago_parcial",
+   "layout": "pago_parcial",
+   "campo": "numero",
+   "pred": null,
+   "real": "VMF/26/0412"
+  },
+  {
+   "id": "real8-05-pago_parcial",
+   "layout": "pago_parcial",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-11-09"
+  },
+  {
+   "id": "real8-05-pago_parcial",
+   "layout": "pago_parcial",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 300.0
+  },
+  {
+   "id": "real8-05-pago_parcial",
+   "layout": "pago_parcial",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 63.0
+  },
+  {
+   "id": "real8-05-pago_parcial",
+   "layout": "pago_parcial",
+   "campo": "total",
+   "pred": null,
+   "real": 363.0
+  },
+  {
+   "id": "real8-05-pago_parcial",
+   "layout": "pago_parcial",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "real8-05-pago_parcial",
+   "layout": "pago_parcial",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "real8-08-totales_por_linea_iva_incl",
+   "layout": "totales_por_linea_iva_incl",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Agència SEO Costa Brava, S.L."
+  }
+ ]
+}

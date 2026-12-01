@@ -1,0 +1,168 @@
+{
+ "label": "v1-reales-llm-realistas7",
+ "fecha_eval": "2026-11-26T00:40:29",
+ "n_docs": 10,
+ "n_facturas": 9,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 1,
+   "tp": 9
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 0.8889,
+  "emisor.nombre": 0.6667,
+  "receptor.nif": 0.8889,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 0.8889,
+  "cuota_iva": 0.8889,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 0.8889,
+  "_todos_clave": 0.7778
+ },
+ "direccion_accuracy": 0.8889,
+ "categoria_accuracy": 0.5556,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.1111,
+  "n_manipuladas": 0,
+  "n_limpias": 9
+ },
+ "revision": {
+  "tasa": 0.1111,
+  "errores_sin_revision": 0.1111,
+  "revision_innecesaria": 0.0
+ },
+ "latencia_ms": {
+  "p50": 1.57,
+  "p95": 1.94
+ },
+ "por_layout": {
+  "cif_en_pie": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "cliente_primero": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "devolucion_en_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gas_catala": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "muchos_numeros": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_cadena_tpv": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "totales_por_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "tres_tipos_re": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "vencimiento_primero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "compras_mercaderias",
+   "pred": "material_oficina",
+   "n": 2
+  },
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "compras_mercaderias",
+   "n": 1
+  },
+  {
+   "real": "otros_gastos",
+   "pred": "ingreso",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real7-06-tres_tipos_re",
+   "layout": "tres_tipos_re",
+   "campo": "base_imponible",
+   "pred": 100.0,
+   "real": 600.0
+  },
+  {
+   "id": "real7-06-tres_tipos_re",
+   "layout": "tres_tipos_re",
+   "campo": "cuota_iva",
+   "pred": 70.0,
+   "real": 87.0
+  },
+  {
+   "id": "real7-06-tres_tipos_re",
+   "layout": "tres_tipos_re",
+   "campo": "recargo_equivalencia",
+   "pred": 0.5,
+   "real": 18.9
+  },
+  {
+   "id": "real7-04-vencimiento_primero",
+   "layout": "vencimiento_primero",
+   "campo": "emisor.nombre",
+   "pred": "Ascensores Costa Brava S.L.",
+   "real": "Ascensors Costa Brava, S.L."
+  },
+  {
+   "id": "real7-05-devolucion_en_linea",
+   "layout": "devolucion_en_linea",
+   "campo": "emisor.nombre",
+   "pred": "Paper Girona Distribuciones S.L.",
+   "real": "Paper Girona Distribucions, S.L."
+  },
+  {
+   "id": "real7-02-cliente_primero",
+   "layout": "cliente_primero",
+   "campo": "emisor.nif",
+   "pred": "B17563420",
+   "real": "B17612490"
+  },
+  {
+   "id": "real7-02-cliente_primero",
+   "layout": "cliente_primero",
+   "campo": "emisor.nombre",
+   "pred": "Taller Gràfic Empordà S.L.",
+   "real": "Neteges Professionals Alt Empordà SL"
+  },
+  {
+   "id": "real7-02-cliente_primero",
+   "layout": "cliente_primero",
+   "campo": "receptor.nif",
+   "pred": "B17612490",
+   "real": "B17563420"
+  }
+ ]
+}

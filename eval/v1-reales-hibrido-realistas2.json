@@ -1,0 +1,100 @@
+{
+ "label": "v1-reales-hibrido-realistas2",
+ "fecha_eval": "2026-11-26T00:40:30",
+ "n_docs": 12,
+ "n_facturas": 10,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 10,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 1.0
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.1,
+  "n_manipuladas": 0,
+  "n_limpias": 10
+ },
+ "revision": {
+  "tasa": 0.1,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.1
+ },
+ "latencia_ms": {
+  "p50": 1.12,
+  "p95": 1.28
+ },
+ "por_layout": {
+  "abogado_suplidos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "agua": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catalan_ferreteria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "formacion_exenta": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "hotel": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ingenieria_pipes": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "materiales_descuento": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas_es": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "taxi": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "tienda_online": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": []
+}

@@ -1,0 +1,98 @@
+{
+ "label": "lora-v2-hibrido-compuesta",
+ "fecha_eval": "2026-11-25T09:18:14",
+ "n_docs": 150,
+ "n_facturas": 121,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 29,
+   "tp": 121
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 0.9917,
+  "fecha": 1.0,
+  "base_imponible": 0.9917,
+  "cuota_iva": 0.9917,
+  "total": 0.9752,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9504
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0283,
+  "n_manipuladas": 15,
+  "n_limpias": 106
+ },
+ "revision": {
+  "tasa": 0.1901,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0496
+ },
+ "latencia_ms": {
+  "p50": 1.13,
+  "p95": 1.55
+ },
+ "por_layout": {
+  "compuesta": {
+   "docs": 121,
+   "todos_clave": 0.9504,
+   "campos_clave": 0.9917
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "comp-73",
+   "layout": "compuesta",
+   "campo": "numero",
+   "pred": "O00969",
+   "real": "000969"
+  },
+  {
+   "id": "comp-128",
+   "layout": "compuesta",
+   "campo": "base_imponible",
+   "pred": 302.19,
+   "real": 281.19
+  },
+  {
+   "id": "comp-126",
+   "layout": "compuesta",
+   "campo": "total",
+   "pred": 9140.09,
+   "real": 9139.59
+  },
+  {
+   "id": "comp-72",
+   "layout": "compuesta",
+   "campo": "total",
+   "pred": 7380.36,
+   "real": 7383.36
+  },
+  {
+   "id": "comp-110",
+   "layout": "compuesta",
+   "campo": "total",
+   "pred": 1222.49,
+   "real": 1122.49
+  },
+  {
+   "id": "comp-109",
+   "layout": "compuesta",
+   "campo": "cuota_iva",
+   "pred": 814.0,
+   "real": 814.6
+  }
+ ]
+}

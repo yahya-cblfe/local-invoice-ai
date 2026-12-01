@@ -1,0 +1,92 @@
+{
+ "llm/eval_jpg2": {
+  "n": 80,
+  "deteccion_acc": 1.0,
+  "todos_clave": 0.9048,
+  "campos": {
+   "emisor.nif": 0.9365,
+   "emisor.nombre": 1.0,
+   "receptor.nif": 0.8571,
+   "numero": 0.9841,
+   "fecha": 0.9841,
+   "base_imponible": 1.0,
+   "cuota_iva": 1.0,
+   "total": 1.0,
+   "retencion_irpf": 1.0,
+   "recargo_equivalencia": 1.0,
+   "_todos_clave": 0.9048
+  },
+  "categoria": 1.0,
+  "descuadre": {
+   "recall_manipuladas": 1.0,
+   "falsas_alarmas_limpias": 0.0345,
+   "n_manipuladas": 5,
+   "n_limpias": 58
+  },
+  "revision": {
+   "tasa": 0.3492,
+   "errores_sin_revision": 0.0159,
+   "revision_innecesaria": 0.1905
+  }
+ },
+ "hibrido/eval_jpg2": {
+  "n": 80,
+  "deteccion_acc": 1.0,
+  "todos_clave": 0.9365,
+  "campos": {
+   "emisor.nif": 0.9683,
+   "emisor.nombre": 0.9841,
+   "receptor.nif": 0.9365,
+   "numero": 0.9841,
+   "fecha": 1.0,
+   "base_imponible": 1.0,
+   "cuota_iva": 1.0,
+   "total": 0.9841,
+   "retencion_irpf": 1.0,
+   "recargo_equivalencia": 1.0,
+   "_todos_clave": 0.9365
+  },
+  "categoria": 1.0,
+  "descuadre": {
+   "recall_manipuladas": 1.0,
+   "falsas_alarmas_limpias": 0.0345,
+   "n_manipuladas": 5,
+   "n_limpias": 58
+  },
+  "revision": {
+   "tasa": 0.2698,
+   "errores_sin_revision": 0.0,
+   "revision_innecesaria": 0.127
+  }
+ },
+ "reglas/eval_jpg2": {
+  "n": 80,
+  "deteccion_acc": 1.0,
+  "todos_clave": 0.8571,
+  "campos": {
+   "emisor.nif": 0.9524,
+   "emisor.nombre": 0.8889,
+   "receptor.nif": 0.9365,
+   "numero": 0.9524,
+   "fecha": 1.0,
+   "base_imponible": 1.0,
+   "cuota_iva": 0.9683,
+   "total": 0.9841,
+   "retencion_irpf": 1.0,
+   "recargo_equivalencia": 0.9841,
+   "_todos_clave": 0.8571
+  },
+  "categoria": 1.0,
+  "descuadre": {
+   "recall_manipuladas": 1.0,
+   "falsas_alarmas_limpias": 0.1034,
+   "n_manipuladas": 5,
+   "n_limpias": 58
+  },
+  "revision": {
+   "tasa": 0.2698,
+   "errores_sin_revision": 0.0159,
+   "revision_innecesaria": 0.0794
+  }
+ }
+}

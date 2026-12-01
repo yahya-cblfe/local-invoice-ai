@@ -1,0 +1,9 @@
+{
+ "name": "lora-v3",
+ "adapter": "runs/lora-v3/adapter",
+ "n": 120,
+ "json_ok": 120,
+ "seconds": 40.6,
+ "s_per_doc_gpu_batched": 0.338,
+ "peak_vram_gb": 4.86
+}

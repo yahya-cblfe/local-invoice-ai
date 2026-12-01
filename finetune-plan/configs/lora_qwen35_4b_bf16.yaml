@@ -1,0 +1,79 @@
+# Ablation, not the QLoRA run.
+# Qwen3.5-4B's model card headline is MMLU-Pro 79.1. The card's default is
+# thinking mode, so 79.1 is not a matched score against Qwen3-4B-Instruct-2507
+# non-thinking 69.6. 201 languages. Other constraints:
+# - Unsloth says not to QLoRA it: 4-bit error is higher than normal on Gated DeltaNet.
+# - bf16 LoRA is the supported path and is published at about 10 GB for the 4B.
+# - It thinks by default. chat.enable_thinking must stay false, and the rendered
+#   example must not contain a <think> block. The trainer checks that.
+# - The loader tries Unsloth FastModel first (Qwen3.5 is a VLM), then
+#   FastLanguageModel. Vision, audio, and MTP stay frozen either way.
+
+model_name: Qwen/Qwen3.5-4B
+backend: unsloth
+load_in_4bit: false
+bf16: true
+max_seq_length: 3072
+packing: false
+response_template: "<|im_start|>assistant\n"
+
+chat:
+  enable_thinking: false
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.0
+  bias: none
+  use_rslora: false
+  use_gradient_checkpointing: unsloth
+  # Confirmed nn.Linear names on Qwen3_5GatedDeltaNet (transformers):
+  # in_proj_qkv, in_proj_z, in_proj_a, in_proj_b, out_proj.
+  # linattn_* are aliases. The trainer drops a name that is not a text Linear.
+  # conv1d is a grouped Conv1d, not a Linear, and stays frozen on purpose.
+  # The first ablation log must list in_proj_qkv and out_proj as present.
+  # A Qwen3-only list would leave the 24 DeltaNet layers' mixers frozen.
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+    - in_proj_qkv
+    - in_proj_z
+    - in_proj_a
+    - in_proj_b
+    - out_proj
+    - linattn_qkv
+    - linattn_z
+    - linattn_out
+
+bnb:
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_use_double_quant: true
+  bnb_4bit_compute_dtype: bfloat16
+
+train:
+  dataset_train: data/train.jsonl
+  dataset_val: data/val.jsonl
+  output_dir: outputs/qwen35-4b-factura-bf16-lora
+  num_train_epochs: 2
+  per_device_train_batch_size: 1
+  per_device_eval_batch_size: 1
+  gradient_accumulation_steps: 16
+  learning_rate: 0.00005
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.05
+  weight_decay: 0.0
+  max_grad_norm: 1.0
+  optim: adamw_8bit
+  logging_steps: 10
+  eval_strategy: steps
+  eval_steps: 150
+  save_strategy: steps
+  save_steps: 150
+  save_total_limit: 2
+  seed: 3407
+  report_to: none

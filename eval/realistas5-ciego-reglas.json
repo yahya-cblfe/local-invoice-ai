@@ -1,0 +1,142 @@
+{
+ "label": "realistas5-ciego-reglas",
+ "fecha_eval": "2026-11-25T13:59:33",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 8,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.75,
+  "receptor.nif": 1.0,
+  "numero": 0.875,
+  "fecha": 1.0,
+  "base_imponible": 0.875,
+  "cuota_iva": 1.0,
+  "total": 0.875,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.75
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.625,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.125,
+  "n_manipuladas": 0,
+  "n_limpias": 8
+ },
+ "revision": {
+  "tasa": 0.25,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0
+ },
+ "latencia_ms": {
+  "p50": 0.88,
+  "p95": 1.77
+ },
+ "por_layout": {
+  "agrupada_albaranes": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catala_autonom_irpf7": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ingles_punto_decimal": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "mayorista_pronto_pago": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "rectificativa_diferencias": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "suma_y_sigue": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "suscripcion_periodo": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_ferreteria_base_despues": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "servicios_profesionales",
+   "pred": "formacion",
+   "n": 1
+  },
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "formacion",
+   "n": 1
+  },
+  {
+   "real": "servicios_profesionales",
+   "pred": "alquiler",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real5-01-ingles_punto_decimal",
+   "layout": "ingles_punto_decimal",
+   "campo": "base_imponible",
+   "pred": 240.0,
+   "real": 1240.0
+  },
+  {
+   "id": "real5-01-ingles_punto_decimal",
+   "layout": "ingles_punto_decimal",
+   "campo": "total",
+   "pred": 500.4,
+   "real": 1500.4
+  },
+  {
+   "id": "real5-03-mayorista_pronto_pago",
+   "layout": "mayorista_pronto_pago",
+   "campo": "emisor.nombre",
+   "pred": "FECHA: 09/11/2026",
+   "real": "Magatzems Mayoristas del Ter, S.A."
+  },
+  {
+   "id": "real5-06-catala_autonom_irpf7",
+   "layout": "catala_autonom_irpf7",
+   "campo": "emisor.nombre",
+   "pred": "Traductor-intèrpret jurat",
+   "real": "Jordi Puigvert Casals"
+  },
+  {
+   "id": "real5-07-ticket_ferreteria_base_despues",
+   "layout": "ticket_ferreteria_base_despues",
+   "campo": "numero",
+   "pred": null,
+   "real": "0003-118204"
+  }
+ ]
+}

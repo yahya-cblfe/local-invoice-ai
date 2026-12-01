@@ -1,0 +1,175 @@
+{
+ "label": "base-zeroshot-hibrido-test",
+ "fecha_eval": "2026-11-25T09:18:15",
+ "n_docs": 100,
+ "n_facturas": 83,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 17,
+   "tp": 83
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 0.988,
+  "numero": 0.8916,
+  "fecha": 0.9759,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.8795
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0133,
+  "n_manipuladas": 8,
+  "n_limpias": 75
+ },
+ "revision": {
+  "tasa": 0.2771,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0843
+ },
+ "latencia_ms": {
+  "p50": 1.21,
+  "p95": 1.94
+ },
+ "por_layout": {
+  "catalan": {
+   "docs": 7,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "clasica": {
+   "docs": 11,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "compacta": {
+   "docs": 11,
+   "todos_clave": 0.3636,
+   "campos_clave": 0.8939
+  },
+  "minuta": {
+   "docs": 10,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "multi_iva": {
+   "docs": 11,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas": {
+   "docs": 15,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "suministro": {
+   "docs": 8,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket": {
+   "docs": 10,
+   "todos_clave": 0.7,
+   "campos_clave": 0.9333
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "test-3-00020",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura 001493",
+   "real": "001493"
+  },
+  {
+   "id": "test-3-00083",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura 001787",
+   "real": "001787"
+  },
+  {
+   "id": "test-3-00084",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": "B38582888",
+   "real": null
+  },
+  {
+   "id": "test-3-00010",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura 25/1998",
+   "real": "25/1998"
+  },
+  {
+   "id": "test-3-00030",
+   "layout": "ticket",
+   "campo": "numero",
+   "pred": "FRA. SIMPLIFICADA",
+   "real": "T1-527023"
+  },
+  {
+   "id": "test-3-00057",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura A-0685",
+   "real": "A-0685"
+  },
+  {
+   "id": "test-3-00098",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura 2026-2211",
+   "real": "2026-2211"
+  },
+  {
+   "id": "test-3-00013",
+   "layout": "ticket",
+   "campo": "numero",
+   "pred": "FRA. SIMPLIFICADA",
+   "real": "FS-2025-00065"
+  },
+  {
+   "id": "test-3-00013",
+   "layout": "ticket",
+   "campo": "fecha",
+   "pred": "2015-03-25",
+   "real": "2025-03-15"
+  },
+  {
+   "id": "test-3-00014",
+   "layout": "compacta",
+   "campo": "fecha",
+   "pred": "2026-10-06",
+   "real": "2026-06-10"
+  },
+  {
+   "id": "test-3-00015",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura A-1163",
+   "real": "A-1163"
+  },
+  {
+   "id": "test-3-00061",
+   "layout": "ticket",
+   "campo": "numero",
+   "pred": "FRA. SIMPLIFICADA",
+   "real": "T3-395042"
+  }
+ ]
+}

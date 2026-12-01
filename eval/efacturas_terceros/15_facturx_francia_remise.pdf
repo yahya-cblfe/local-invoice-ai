@@ -1,0 +1,121 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+/Names 10 0 R
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 517
+>>
+stream
+Gatm6;/_pX(jteU\<fe/P`X2q%+uTEa;0V4'liudMacFO'a.!b[/Trj:hc1Ueu5#h);40?qsM`<j<cslAIVm;XL8Or6f*G!?3$B:PumCD4oZu;0bIrUfkkc!au&"PaR6e0$D11e@\;`7*:a^4j(i0>#A9h_d.J:^IDW.)4&bIZ4"VT+6lalYF.?hRnX2[l:LK3k;e8mSpk3K*qZ-l*n%3-L*V'70pH)`PRCC:-hDl`<"a?m!ABB[d,uGXNe%C'MjKl/G28f3HZ.4Ao7aUA;VDA!]*Cd'/dN-&DL!t$[8u-UaFGF;6^u!6s'XMn2c(\&0!N0Bj8M/qH;P]-D(nGE$X&_-,q,$j[Mqej5_fbX1\T!I0X"%tg0'7C"%%Lucgpulql#?8Kf<mVQK_U),a&6/-*72&>5$BBSX"&L^(R,p3Yi(,=o]NWE'=3AWD,Zjp]f@KVR\R2]Fk-Y!$QMk'%5%r'56",:iL7OF=3AeflSjbls)59`n8cmU-PuBdfl?[(^/<rr~>
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/Author (anonymous)
+/CreationDate (D\07220261125190628\05301\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261125190628\05301\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (untitled)
+/Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Type /EmbeddedFile
+/Length 4467
+>>
+stream
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100" xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100" xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100" xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"><rsm:ExchangedDocumentContext><ram:GuidelineSpecifiedDocumentContextParameter><ram:ID>urn:cen.eu:en16931:2017</ram:ID></ram:GuidelineSpecifiedDocumentContextParameter></rsm:ExchangedDocumentContext><rsm:ExchangedDocument><ram:ID>FA-2026-00877</ram:ID><ram:TypeCode>380</ram:TypeCode><ram:IssueDateTime><udt:DateTimeString format="102">20261112</udt:DateTimeString></ram:IssueDateTime><ram:IncludedNote><ram:Content>Merci pour votre confiance</ram:Content></ram:IncludedNote></rsm:ExchangedDocument><rsm:SupplyChainTradeTransaction><ram:IncludedSupplyChainTradeLineItem><ram:AssociatedDocumentLineDocument><ram:LineID>1</ram:LineID></ram:AssociatedDocumentLineDocument><ram:SpecifiedTradeProduct><ram:Name>Papier couch√© 135 g 70x100 (palette)</ram:Name></ram:SpecifiedTradeProduct><ram:SpecifiedLineTradeAgreement><ram:NetPriceProductTradePrice><ram:ChargeAmount>1200.00</ram:ChargeAmount></ram:NetPriceProductTradePrice></ram:SpecifiedLineTradeAgreement><ram:SpecifiedLineTradeDelivery><ram:BilledQuantity unitCode="C62">1</ram:BilledQuantity></ram:SpecifiedLineTradeDelivery><ram:SpecifiedLineTradeSettlement><ram:ApplicableTradeTax><ram:TypeCode>VAT</ram:TypeCode><ram:CategoryCode>AE</ram:CategoryCode><ram:RateApplicablePercent>0.00</ram:RateApplicablePercent></ram:ApplicableTradeTax><ram:SpecifiedTradeSettlementLineMonetarySummation><ram:LineTotalAmount>1200.00</ram:LineTotalAmount></ram:SpecifiedTradeSettlementLineMonetarySummation></ram:SpecifiedLineTradeSettlement></ram:IncludedSupplyChainTradeLineItem><ram:ApplicableHeaderTradeAgreement><ram:BuyerReference>PED-7781</ram:BuyerReference><ram:SellerTradeParty><ram:Name>Papeterie Lumi√®re SARL</ram:Name><ram:SpecifiedLegalOrganization><ram:ID schemeID="0002">40483304800021</ram:ID></ram:SpecifiedLegalOrganization><ram:PostalTradeAddress><ram:PostcodeCode>17600</ram:PostcodeCode><ram:LineOne>Calle 1</ram:LineOne><ram:CityName>Ciudad</ram:CityName><ram:CountryID>FR</ram:CountryID></ram:PostalTradeAddress><ram:SpecifiedTaxRegistration><ram:ID schemeID="VA">FR83404833048</ram:ID></ram:SpecifiedTaxRegistration></ram:SellerTradeParty><ram:BuyerTradeParty><ram:Name>Taller Gr√†fic Empord√†, S.L.</ram:Name><ram:PostalTradeAddress><ram:PostcodeCode>17600</ram:PostcodeCode><ram:LineOne>Calle 1</ram:LineOne><ram:CityName>Ciudad</ram:CityName><ram:CountryID>ES</ram:CountryID></ram:PostalTradeAddress><ram:SpecifiedTaxRegistration><ram:ID schemeID="VA">ESB17563420</ram:ID></ram:SpecifiedTaxRegistration></ram:BuyerTradeParty></ram:ApplicableHeaderTradeAgreement><ram:ApplicableHeaderTradeDelivery/><ram:ApplicableHeaderTradeSettlement><ram:InvoiceCurrencyCode>EUR</ram:InvoiceCurrencyCode><ram:SpecifiedTradeAllowanceCharge><ram:ChargeIndicator><udt:Indicator>false</udt:Indicator></ram:ChargeIndicator><ram:ActualAmount>60.00</ram:ActualAmount><ram:Reason>Remise 5 %</ram:Reason><ram:CategoryTradeTax><ram:TypeCode>VAT</ram:TypeCode><ram:CategoryCode>AE</ram:CategoryCode><ram:RateApplicablePercent>0.00</ram:RateApplicablePercent></ram:CategoryTradeTax></ram:SpecifiedTradeAllowanceCharge><ram:ApplicableTradeTax><ram:CalculatedAmount>0.00</ram:CalculatedAmount><ram:TypeCode>VAT</ram:TypeCode><ram:ExemptionReason>Autoliquidation</ram:ExemptionReason><ram:BasisAmount>1140.00</ram:BasisAmount><ram:CategoryCode>AE</ram:CategoryCode><ram:RateApplicablePercent>0.00</ram:RateApplicablePercent></ram:ApplicableTradeTax><ram:SpecifiedTradePaymentTerms><ram:DueDateDateTime><udt:DateTimeString format="102">20261215</udt:DateTimeString></ram:DueDateDateTime></ram:SpecifiedTradePaymentTerms><ram:SpecifiedTradeSettlementHeaderMonetarySummation><ram:LineTotalAmount>1200.00</ram:LineTotalAmount><ram:AllowanceTotalAmount>60.00</ram:AllowanceTotalAmount><ram:TaxBasisTotalAmount>1140.00</ram:TaxBasisTotalAmount><ram:TaxTotalAmount currencyID="EUR">0.00</ram:TaxTotalAmount><ram:GrandTotalAmount>1140.00</ram:GrandTotalAmount><ram:DuePayableAmount>1140.00</ram:DuePayableAmount></ram:SpecifiedTradeSettlementHeaderMonetarySummation></ram:ApplicableHeaderTradeSettlement></rsm:SupplyChainTradeTransaction></rsm:CrossIndustryInvoice>
+endstream
+endobj
+9 0 obj
+<<
+/Type /Filespec
+/F (factur\055x\056xml)
+/EF <<
+/F 8 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/EmbeddedFiles 11 0 R
+>>
+endobj
+11 0 obj
+<<
+/Names [ (factur\055x\056xml) 9 0 R ]
+>>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000097 00000 n 
+0000000156 00000 n 
+0000000355 00000 n 
+0000000963 00000 n 
+0000000994 00000 n 
+0000001101 00000 n 
+0000001390 00000 n 
+0000005929 00000 n 
+0000006009 00000 n 
+0000006053 00000 n 
+trailer
+<<
+/Size 12
+/Root 1 0 R
+/Info 7 0 R
+/ID [ <05a3782ae95a4599382e43c47710229e> <05a3782ae95a4599382e43c47710229e> ]
+>>
+startxref
+6113
+%%EOF

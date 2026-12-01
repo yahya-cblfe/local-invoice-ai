@@ -1,0 +1,519 @@
+{
+ "label": "v1-reales-hibrido-fotos_movil2",
+ "fecha_eval": "2026-11-26T00:40:29",
+ "n_docs": 80,
+ "n_facturas": 63,
+ "deteccion": {
+  "accuracy": 0.975,
+  "precision": 0.9692,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 63,
+   "tn": 15,
+   "fp": 2
+  }
+ },
+ "tipo_documento_accuracy": 0.9625,
+ "campos": {
+  "emisor.nif": 0.9841,
+  "emisor.nombre": 0.9524,
+  "receptor.nif": 0.9841,
+  "numero": 0.9524,
+  "fecha": 0.9841,
+  "base_imponible": 0.9365,
+  "cuota_iva": 0.9365,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 0.9841,
+  "_todos_clave": 0.8571
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.9038,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.1587,
+  "n_manipuladas": 0,
+  "n_limpias": 63
+ },
+ "revision": {
+  "tasa": 0.4444,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.3016
+ },
+ "latencia_ms": {
+  "p50": 1.31,
+  "p95": 1.79
+ },
+ "por_layout": {
+  "abogado_provision_fondos": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "abono_titulo": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "ads_irlanda": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "aigua_canon_taxes": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "alquiler_maquinaria_fianza": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "anticipo_descontado": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "app_irpf15": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "banco_comisiones": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catala_complet": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "cif_en_pie": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "cliente_particular": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "cliente_primero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "credito_cambio_plan": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "descuento_global": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "descuento_por_linea": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "devolucion_en_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "dos_monedas": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ecotasa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_hoja_calculo": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_intracomunitaria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_particular": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_saas": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "emitida_ticket_tienda": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "euros_enteros_letras": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "fecha_abreviada": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "formacion_con_iva": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gas_catala": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gasolina_3_decimales": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gasolinera_factura_completa": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "gasto_coworking": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "hotel_tasa_turistica": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "irpf7_descuento_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "itv_tasa": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "llibreria_4_21": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "luz_resumen_primero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "marketplace_iva_incluido": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "mensajeria_recargos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "miles_con_espacio": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "muchos_numeros": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "pago_parcial": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "parking_municipal": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "peaje": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "peaje_autopista": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "precios_3_decimales": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "proveedor_frances": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "psicologa_exempta": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "recibo_prima_seguro": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "rectificativa_irpf": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "rectificativa_sustitucion": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "reino_unido_no_sujeta": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "resumen_antes_detalle": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saldo_anterior": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "taxi_iva_incl": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "telefonia_descuento": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_cadena_tpv": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_propina": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "total_arriba": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "totales_por_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "totales_por_linea_iva_incl": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "transportista_irpf1": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "tres_tipos_re": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "ue_inversion_bilingue": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "vencimiento_primero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "otros_gastos",
+   "n": 1
+  },
+  {
+   "real": "compras_mercaderias",
+   "pred": "material_oficina",
+   "n": 1
+  },
+  {
+   "real": "material_oficina",
+   "pred": "formacion",
+   "n": 1
+  },
+  {
+   "real": "compras_mercaderias",
+   "pred": "servicios_bancarios",
+   "n": 1
+  },
+  {
+   "real": "suministros",
+   "pred": "tributos_tasas",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real9-07-taxi_iva_incl.jpg",
+   "layout": "taxi_iva_incl",
+   "campo": "receptor.nif",
+   "pred": "40871234G",
+   "real": null
+  },
+  {
+   "id": "real12-07-peaje_autopista.jpg",
+   "layout": "peaje_autopista",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 9.3
+  },
+  {
+   "id": "real12-07-peaje_autopista.jpg",
+   "layout": "peaje_autopista",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 1.95
+  },
+  {
+   "id": "real11-02-itv_tasa.jpg",
+   "layout": "itv_tasa",
+   "campo": "numero",
+   "pred": "26-118204",
+   "real": "ITV-26-118204"
+  },
+  {
+   "id": "real9-08-descuento_por_linea.jpg",
+   "layout": "descuento_por_linea",
+   "campo": "fecha",
+   "pred": "2026-09-09",
+   "real": "2026-11-09"
+  },
+  {
+   "id": "real9-06-precios_3_decimales.jpg",
+   "layout": "precios_3_decimales",
+   "campo": "emisor.nombre",
+   "pred": "Etiquetados 1 Adhesius del Ter S.L.",
+   "real": "Etiquetes i Adhesius del Ter, S.L."
+  },
+  {
+   "id": "real7-06-tres_tipos_re.jpg",
+   "layout": "tres_tipos_re",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 600.0
+  },
+  {
+   "id": "real7-06-tres_tipos_re.jpg",
+   "layout": "tres_tipos_re",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 87.0
+  },
+  {
+   "id": "real7-06-tres_tipos_re.jpg",
+   "layout": "tres_tipos_re",
+   "campo": "recargo_equivalencia",
+   "pred": 1.0,
+   "real": 18.9
+  },
+  {
+   "id": "real10-05-abogado_provision_fondos.jpg",
+   "layout": "abogado_provision_fondos",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 400.0
+  },
+  {
+   "id": "real10-05-abogado_provision_fondos.jpg",
+   "layout": "abogado_provision_fondos",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 84.0
+  },
+  {
+   "id": "real9-03-abono_titulo.jpg",
+   "layout": "abono_titulo",
+   "campo": "numero",
+   "pred": "F-2026-0388",
+   "real": "AB-2026-004"
+  },
+  {
+   "id": "real12-06-gasolinera_factura_completa.jpg",
+   "layout": "gasolinera_factura_completa",
+   "campo": "base_imponible",
+   "pred": 11.48,
+   "real": 54.64
+  },
+  {
+   "id": "real12-06-gasolinera_factura_completa.jpg",
+   "layout": "gasolinera_factura_completa",
+   "campo": "cuota_iva",
+   "pred": 54.64,
+   "real": 11.48
+  },
+  {
+   "id": "real10-08-resumen_antes_detalle.jpg",
+   "layout": "resumen_antes_detalle",
+   "campo": "emisor.nombre",
+   "pred": "NETEJES 1 SERVEIS COSTA BRAVA, S.L.",
+   "real": "Netejes i Serveis Costa Brava, S.L."
+  },
+  {
+   "id": "real10-01-emitida_saas.jpg",
+   "layout": "emitida_saas",
+   "campo": "numero",
+   "pred": null,
+   "real": "2026-0412"
+  },
+  {
+   "id": "real10-06-ads_irlanda.jpg",
+   "layout": "ads_irlanda",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "IE9876543W"
+  },
+  {
+   "id": "real12-02-aigua_canon_taxes.jpg",
+   "layout": "aigua_canon_taxes",
+   "campo": "emisor.nombre",
+   "pred": "AIGÚUES DE L'ALT EMPORDA FICTÍCIES, S.A.",
+   "real": "Aigües de l'Alt Empordà Fictícies, S.A."
+  }
+ ]
+}

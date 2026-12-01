@@ -1,0 +1,90 @@
+{
+ "label": "realistas11-reglas",
+ "fecha_eval": "2026-11-25T14:57:21",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 8,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 1.0
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.25,
+  "n_manipuladas": 0,
+  "n_limpias": 8
+ },
+ "revision": {
+  "tasa": 0.25,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.25
+ },
+ "latencia_ms": {
+  "p50": 1.33,
+  "p95": 1.45
+ },
+ "por_layout": {
+  "banco_comisiones": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "credito_cambio_plan": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "fecha_abreviada": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "hotel_tasa_turistica": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "itv_tasa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "mensajeria_recargos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "miles_con_espacio": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "rectificativa_sustitucion": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": []
+}

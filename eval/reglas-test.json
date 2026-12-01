@@ -1,0 +1,269 @@
+{
+ "label": "reglas-test",
+ "fecha_eval": "2026-11-25T14:52:05",
+ "n_docs": 600,
+ "n_facturas": 491,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 491,
+   "tn": 109
+  }
+ },
+ "tipo_documento_accuracy": 0.9967,
+ "campos": {
+  "emisor.nif": 0.998,
+  "emisor.nombre": 0.9878,
+  "receptor.nif": 0.998,
+  "numero": 0.9919,
+  "fecha": 0.9898,
+  "base_imponible": 0.9939,
+  "cuota_iva": 0.998,
+  "total": 0.9959,
+  "retencion_irpf": 0.998,
+  "recargo_equivalencia": 0.998,
+  "_todos_clave": 0.9735
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0264,
+  "n_manipuladas": 37,
+  "n_limpias": 454
+ },
+ "revision": {
+  "tasa": 0.0998,
+  "errores_sin_revision": 0.0061,
+  "revision_innecesaria": 0.0081
+ },
+ "latencia_ms": {
+  "p50": 2.03,
+  "p95": 3.35
+ },
+ "por_layout": {
+  "catalan": {
+   "docs": 56,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "clasica": {
+   "docs": 50,
+   "todos_clave": 0.96,
+   "campos_clave": 0.9933
+  },
+  "compacta": {
+   "docs": 59,
+   "todos_clave": 0.9492,
+   "campos_clave": 0.9915
+  },
+  "minuta": {
+   "docs": 66,
+   "todos_clave": 0.9697,
+   "campos_clave": 0.9949
+  },
+  "multi_iva": {
+   "docs": 77,
+   "todos_clave": 0.987,
+   "campos_clave": 0.9935
+  },
+  "saas": {
+   "docs": 62,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "suministro": {
+   "docs": 61,
+   "todos_clave": 0.9344,
+   "campos_clave": 0.9891
+  },
+  "ticket": {
+   "docs": 60,
+   "todos_clave": 0.9833,
+   "campos_clave": 0.9944
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "test-3-00048",
+   "layout": "saas",
+   "campo": "emisor.nombre",
+   "pred": "Arenal Apps 5.Coop.",
+   "real": "Arenal Apps S.Coop."
+  },
+  {
+   "id": "test-3-00097",
+   "layout": "clasica",
+   "campo": "numero",
+   "pred": null,
+   "real": "2025/0111"
+  },
+  {
+   "id": "test-3-00138",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "FV2026015",
+   "real": "FV202601525"
+  },
+  {
+   "id": "test-3-00162",
+   "layout": "catalan",
+   "campo": "emisor.nombre",
+   "pred": "01 Sabadell (Barcelona)",
+   "real": "Agencia Altamira Digital S.L."
+  },
+  {
+   "id": "test-3-00188",
+   "layout": "minuta",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "61884966Q"
+  },
+  {
+   "id": "test-3-00293",
+   "layout": "compacta",
+   "campo": "recargo_equivalencia",
+   "pred": 4.1,
+   "real": -4.1
+  },
+  {
+   "id": "test-3-00310",
+   "layout": "multi_iva",
+   "campo": "numero",
+   "pred": "00239S",
+   "real": "002395"
+  },
+  {
+   "id": "test-3-00310",
+   "layout": "multi_iva",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2025-10-04"
+  },
+  {
+   "id": "test-3-00310",
+   "layout": "multi_iva",
+   "campo": "total",
+   "pred": 3959.0,
+   "real": 3959.31
+  },
+  {
+   "id": "test-3-00314",
+   "layout": "minuta",
+   "campo": "base_imponible",
+   "pred": 35.0,
+   "real": 418.35
+  },
+  {
+   "id": "test-3-00359",
+   "layout": "compacta",
+   "campo": "base_imponible",
+   "pred": 2925.87,
+   "real": 2935.87
+  },
+  {
+   "id": "test-3-00391",
+   "layout": "minuta",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "65924851C"
+  },
+  {
+   "id": "test-3-00391",
+   "layout": "minuta",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 15.0,
+    "importe": 104.01
+   }
+  },
+  {
+   "id": "test-3-00416",
+   "layout": "ticket",
+   "campo": "numero",
+   "pred": "SIMPL1FICADA",
+   "real": "T9-225183"
+  },
+  {
+   "id": "test-3-00416",
+   "layout": "ticket",
+   "campo": "cuota_iva",
+   "pred": 70.0,
+   "real": 8.7
+  },
+  {
+   "id": "test-3-00430",
+   "layout": "suministro",
+   "campo": "base_imponible",
+   "pred": 385.0,
+   "real": 385.85
+  },
+  {
+   "id": "test-3-00456",
+   "layout": "ticket",
+   "campo": "emisor.nombre",
+   "pred": "DE OFICINA ROSES S.L.",
+   "real": "Material de Oficina Roses S.L."
+  },
+  {
+   "id": "test-3-00457",
+   "layout": "clasica",
+   "campo": "emisor.nombre",
+   "pred": "gueres (Girona)",
+   "real": "Berta Sánchez Soler"
+  },
+  {
+   "id": "test-3-00457",
+   "layout": "clasica",
+   "campo": "total",
+   "pred": 591.38,
+   "real": 601.38
+  },
+  {
+   "id": "test-3-00473",
+   "layout": "compacta",
+   "campo": "fecha",
+   "pred": "2025-10-01",
+   "real": "2025-10-11"
+  },
+  {
+   "id": "test-3-00486",
+   "layout": "suministro",
+   "campo": "fecha",
+   "pred": "2025-01-15",
+   "real": "2025-02-14"
+  },
+  {
+   "id": "test-3-00509",
+   "layout": "ticket",
+   "campo": "emisor.nombre",
+   "pred": "RESTAURANTE CAP DE CREUS 5.L.U.",
+   "real": "Restaurante Cap de Creus S.L.U."
+  },
+  {
+   "id": "test-3-00542",
+   "layout": "suministro",
+   "campo": "fecha",
+   "pred": "2026-09-13",
+   "real": "2026-10-13"
+  },
+  {
+   "id": "test-3-00549",
+   "layout": "suministro",
+   "campo": "fecha",
+   "pred": "2025-06-14",
+   "real": "2025-07-14"
+  },
+  {
+   "id": "test-3-00551",
+   "layout": "ticket",
+   "campo": "emisor.nombre",
+   "pred": "RIDAD ALBERA SL",
+   "real": "Seguridad Albera SL"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "label": "v1-reales-hibrido-realistas3",
+ "fecha_eval": "2026-11-26T00:40:30",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 8,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.875,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 1.0
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.875,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.0,
+  "n_manipuladas": 0,
+  "n_limpias": 8
+ },
+ "revision": {
+  "tasa": 0.0,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0
+ },
+ "latencia_ms": {
+  "p50": 0.97,
+  "p95": 1.31
+ },
+ "por_layout": {
+  "asesoria_laboral_irpf7": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "correos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "electricista": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "fecha_iso_puntos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "renting": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "super_multi_iva": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "tabla_horizontal": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "vtc": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "otros_gastos",
+   "pred": "compras_mercaderias",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real3-01-electricista",
+   "layout": "electricista",
+   "campo": "emisor.nombre",
+   "pred": "Electricitat Pont del Rei",
+   "real": "Marc Serra Puig"
+  }
+ ]
+}

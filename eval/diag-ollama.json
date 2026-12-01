@@ -1,0 +1,29 @@
+{
+ "actual (format + repeat_penalty por defecto)": {
+  "coincidencia_bf16": 0.2917,
+  "s_por_doc": 2.24,
+  "ejemplo_diferencia": {
+   "id": "holdout-4-00000",
+   "ollama": "{\"es_factura\":true,\"tipo_documento\":\"factura_simplificada\",\"emisor\":{\"nombre\":\"Hosting Fluvià S.L. (Hosting Fluvià S.L.)\"},\"receptor\":{\"nombre\":\"Montgrí Grup SL\"},\"retencion_irpf\":null,\"total\":329.73}",
+   "bf16": "{\"es_factura\": true, \"tipo_documento\": \"factura\", \"emisor\": {\"nombre\": \"Hosting Fluvià S.L.\", \"nif\": \"B43663400\"}, \"receptor\": {\"nombre\": \"Montgrí Grup SL\", \"nif\": \"B92174333\"}, \"numero\": \"FAC25-01277\", \"fecha\": \"2025-11-14\", \"base_imponible\": 272.5, \"desglose_iva\": [{\"tipo\": 21.0, \"base\": 272.5, \"cuota\": 57.23}], \"cuota_iva\": 57.23, \"recargo_equivalencia\": 0.0, \"retencion_irpf\": null, \"total\": 32"
+  }
+ },
+ "repeat_penalty=1": {
+  "coincidencia_bf16": 0.2917,
+  "s_por_doc": 1.84,
+  "ejemplo_diferencia": {
+   "id": "holdout-4-00000",
+   "ollama": "{\"es_factura\":true,\"tipo_documento\":\"factura_simplificada\",\"emisor\":{\"nombre\":\"Hosting Fluvià S.L. (Hosting Fluvià S.L.)\"},\"receptor\":{\"nombre\":\"Montgrí Grup SL\"},\"retencion_irpf\":null,\"total\":329.73}",
+   "bf16": "{\"es_factura\": true, \"tipo_documento\": \"factura\", \"emisor\": {\"nombre\": \"Hosting Fluvià S.L.\", \"nif\": \"B43663400\"}, \"receptor\": {\"nombre\": \"Montgrí Grup SL\", \"nif\": \"B92174333\"}, \"numero\": \"FAC25-01277\", \"fecha\": \"2025-11-14\", \"base_imponible\": 272.5, \"desglose_iva\": [{\"tipo\": 21.0, \"base\": 272.5, \"cuota\": 57.23}], \"cuota_iva\": 57.23, \"recargo_equivalencia\": 0.0, \"retencion_irpf\": null, \"total\": 32"
+  }
+ },
+ "repeat_penalty=1, sin format": {
+  "coincidencia_bf16": 0.9833,
+  "s_por_doc": 3.55,
+  "ejemplo_diferencia": {
+   "id": "holdout2-5-00004",
+   "ollama": "{\"es_factura\":true,\"tipo_documento\":\"factura\",\"emisor\":{\"nombre\":\"Centro de Formación Navarra Sur S.L.\",\"nif\":\"B58365339\"},\"receptor\":{\"nombre\":\"Empordà Solutions S.A.\",\"nif\":\"A01942911\"},\"numero\":\"FV202500323\",\"fecha\":\"2025-12-25\",\"base_imponible\":253.91,\"desglose_iva\":[{\"tipo\":118.4,\"base\":3,\"cuota\":118.4},{\"tipo\":135.5,\"base\":3,\"cuota\":135.5}],\"cuota_iva\":253.91,\"recargo_equivalencia\":0.0,\"rete",
+   "bf16": "{\"es_factura\": true, \"tipo_documento\": \"factura\", \"emisor\": {\"nombre\": \"Centro de Formación Navarra Sur S.L.\", \"nif\": \"B58365339\"}, \"receptor\": {\"nombre\": \"Empordà Solutions S.A.\", \"nif\": \"A01942911\"}, \"numero\": \"FV202500323\", \"fecha\": \"2025-12-25\", \"base_imponible\": 253.91, \"desglose_iva\": [{\"tipo\": 4.0, \"base\": 253.91, \"cuota\": 9.77}], \"cuota_iva\": 9.77, \"recargo_equivalencia\": 0.0, \"retencion_i"
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "modo": "hibrido",
+ "modelo": "facturalocal-v3",
+ "ocr2": true,
+ "conjuntos": {
+  "escaneado": {
+   "n": 16,
+   "todos_clave": 0.7857,
+   "deteccion": 0.9375,
+   "revision": 8,
+   "errores_sin_revision": 0.0,
+   "categoria": 0.2857,
+   "auto_ok": 8,
+   "error_mudo": 0
+  },
+  "fotos": {
+   "n": 16,
+   "todos_clave": 0.7857,
+   "deteccion": 0.9375,
+   "revision": 8,
+   "errores_sin_revision": 0.0,
+   "categoria": 0.2857,
+   "auto_ok": 8,
+   "error_mudo": 0
+  },
+  "realistas19": {
+   "n": 16,
+   "todos_clave": 0.8571,
+   "deteccion": 0.9375,
+   "revision": 7,
+   "errores_sin_revision": 0.0,
+   "categoria": 0.2857,
+   "auto_ok": 9,
+   "error_mudo": 0
+  },
+  "tickets": {
+   "n": 12,
+   "todos_clave": 0.25,
+   "deteccion": 0.9167,
+   "revision": 10,
+   "errores_sin_revision": 0.0833,
+   "categoria": 0.0909,
+   "auto_ok": 1,
+   "error_mudo": 1
+  }
+ },
+ "total": {
+  "n": 60,
+  "auto_ok": 26,
+  "revision": 33,
+  "error_mudo": 1
+ }
+}

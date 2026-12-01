@@ -1,0 +1,127 @@
+{
+ "label": "v1-reales-llm-realistas6",
+ "fecha_eval": "2026-11-26T00:40:30",
+ "n_docs": 10,
+ "n_facturas": 7,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 3,
+   "tp": 7
+  }
+ },
+ "tipo_documento_accuracy": 0.9,
+ "campos": {
+  "emisor.nif": 0.8571,
+  "emisor.nombre": 0.7143,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 0.8571,
+  "cuota_iva": 0.8571,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.7143
+ },
+ "direccion_accuracy": 0.8571,
+ "categoria_accuracy": 0.8333,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.1429,
+  "n_manipuladas": 0,
+  "n_limpias": 7
+ },
+ "revision": {
+  "tasa": 0.1429,
+  "errores_sin_revision": 0.1429,
+  "revision_innecesaria": 0.0
+ },
+ "latencia_ms": {
+  "p50": 1.37,
+  "p95": 1.73
+ },
+ "por_layout": {
+  "alquiler_maquinaria_fianza": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "descuento_global": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_particular": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "euros_enteros_letras": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "llibreria_4_21": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "proveedor_frances": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "transportista_irpf1": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "compras_mercaderias",
+   "pred": "ingreso",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real6-01-llibreria_4_21",
+   "layout": "llibreria_4_21",
+   "campo": "emisor.nombre",
+   "pred": "Librería del Carrer Ample S.L.",
+   "real": "Llibreria del Carrer Ample, S.L."
+  },
+  {
+   "id": "real6-01-llibreria_4_21",
+   "layout": "llibreria_4_21",
+   "campo": "base_imponible",
+   "pred": 17.31,
+   "real": 23.51
+  },
+  {
+   "id": "real6-01-llibreria_4_21",
+   "layout": "llibreria_4_21",
+   "campo": "cuota_iva",
+   "pred": 1.3,
+   "real": 1.99
+  },
+  {
+   "id": "real6-05-transportista_irpf1",
+   "layout": "transportista_irpf1",
+   "campo": "emisor.nombre",
+   "pred": "Transportes Marc Roca",
+   "real": "Marc Roca Batlle"
+  },
+  {
+   "id": "real6-02-proveedor_frances",
+   "layout": "proveedor_frances",
+   "campo": "emisor.nif",
+   "pred": "B17563420",
+   "real": "FR40303265045"
+  }
+ ]
+}

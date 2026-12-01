@@ -1,0 +1,95 @@
+{
+ "label": "v1-reales-hibrido-realistas7",
+ "fecha_eval": "2026-11-26T00:40:29",
+ "n_docs": 10,
+ "n_facturas": 9,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 1,
+   "tp": 9
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 1.0
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.0,
+  "n_manipuladas": 0,
+  "n_limpias": 9
+ },
+ "revision": {
+  "tasa": 0.1111,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.1111
+ },
+ "latencia_ms": {
+  "p50": 1.7,
+  "p95": 2.1
+ },
+ "por_layout": {
+  "cif_en_pie": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "cliente_primero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "devolucion_en_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gas_catala": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "muchos_numeros": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_cadena_tpv": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "totales_por_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "tres_tipos_re": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "vencimiento_primero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": []
+}

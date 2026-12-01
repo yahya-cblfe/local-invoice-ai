@@ -1,0 +1,154 @@
+{
+ "label": "lora-jpg2-hibrido-eval_jpg2",
+ "fecha_eval": "2026-11-25T09:44:40",
+ "n_docs": 80,
+ "n_facturas": 63,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 17,
+   "tp": 63
+  }
+ },
+ "tipo_documento_accuracy": 0.9875,
+ "campos": {
+  "emisor.nif": 0.9683,
+  "emisor.nombre": 0.9841,
+  "receptor.nif": 0.9365,
+  "numero": 0.9841,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 0.9841,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9365
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0345,
+  "n_manipuladas": 5,
+  "n_limpias": 58
+ },
+ "revision": {
+  "tasa": 0.2698,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.127
+ },
+ "latencia_ms": {
+  "p50": 1.59,
+  "p95": 4.06
+ },
+ "por_layout": {
+  "catalan": {
+   "docs": 12,
+   "todos_clave": 0.9167,
+   "campos_clave": 0.9861
+  },
+  "clasica": {
+   "docs": 8,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "compacta": {
+   "docs": 10,
+   "todos_clave": 0.9,
+   "campos_clave": 0.9833
+  },
+  "minuta": {
+   "docs": 8,
+   "todos_clave": 0.875,
+   "campos_clave": 0.9792
+  },
+  "multi_iva": {
+   "docs": 5,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas": {
+   "docs": 6,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "suministro": {
+   "docs": 7,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket": {
+   "docs": 7,
+   "todos_clave": 0.8571,
+   "campos_clave": 0.9762
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "test-29-00015.jpg",
+   "layout": "ticket",
+   "campo": "numero",
+   "pred": "T9+110668",
+   "real": "T9-110668"
+  },
+  {
+   "id": "test-29-00014.jpg",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "69330547Z"
+  },
+  {
+   "id": "test-29-00009.jpg",
+   "layout": "clasica",
+   "campo": "emisor.nombre",
+   "pred": "Lavandería.Delta S,L.",
+   "real": "Lavandería Delta S.L."
+  },
+  {
+   "id": "test-29-00048.jpg",
+   "layout": "compacta",
+   "campo": "total",
+   "pred": 826.92,
+   "real": 6826.92
+  },
+  {
+   "id": "test-29-00032.jpg",
+   "layout": "compacta",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "X6093151Z"
+  },
+  {
+   "id": "test-29-00078.jpg",
+   "layout": "minuta",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "Y5991799Z"
+  },
+  {
+   "id": "test-29-00066.jpg",
+   "layout": "saas",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "78165907Q"
+  },
+  {
+   "id": "test-29-00016.jpg",
+   "layout": "clasica",
+   "campo": "receptor.nif",
+   "pred": "60646637E",
+   "real": "60646637F"
+  },
+  {
+   "id": "test-29-00074.jpg",
+   "layout": "catalan",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "Q1975378I"
+  }
+ ]
+}

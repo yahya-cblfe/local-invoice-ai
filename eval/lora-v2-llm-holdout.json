@@ -1,0 +1,145 @@
+{
+ "label": "lora-v2-llm-holdout",
+ "fecha_eval": "2026-11-25T09:18:12",
+ "n_docs": 150,
+ "n_facturas": 119,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 31,
+   "tp": 119
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 0.9916,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 0.9916,
+  "fecha": 0.9916,
+  "base_imponible": 1.0,
+  "cuota_iva": 0.9244,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.916
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.1296,
+  "n_manipuladas": 11,
+  "n_limpias": 108
+ },
+ "revision": {
+  "tasa": 0.2521,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.084
+ },
+ "latencia_ms": {
+  "p50": 0.9,
+  "p95": 1.48
+ },
+ "por_layout": {
+  "email_texto": {
+   "docs": 57,
+   "todos_clave": 0.8421,
+   "campos_clave": 0.9708
+  },
+  "tabla_resumen": {
+   "docs": 62,
+   "todos_clave": 0.9839,
+   "campos_clave": 0.9946
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "holdout-4-00081",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 3.16,
+   "real": 15.03
+  },
+  {
+   "id": "holdout-4-00053",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 21.16,
+   "real": 100.77
+  },
+  {
+   "id": "holdout-4-00113",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 51.29,
+   "real": 243.88
+  },
+  {
+   "id": "holdout-4-00064",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 2.26,
+   "real": 10.75
+  },
+  {
+   "id": "holdout-4-00083",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 62.37,
+   "real": 113.83
+  },
+  {
+   "id": "holdout-4-00124",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 2.13,
+   "real": 10.15
+  },
+  {
+   "id": "holdout-4-00004",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 26.29,
+   "real": 124.72
+  },
+  {
+   "id": "holdout-4-00143",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 119.59,
+   "real": 569.95
+  },
+  {
+   "id": "holdout-4-00007",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": "2026-02-15",
+   "real": "2026-02-18"
+  },
+  {
+   "id": "holdout-4-00007",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 108.05,
+   "real": 513.11
+  },
+  {
+   "id": "holdout-4-00135",
+   "layout": "tabla_resumen",
+   "campo": "emisor.nif",
+   "pred": "A525691601",
+   "real": "F25691601"
+  },
+  {
+   "id": "holdout-4-00135",
+   "layout": "tabla_resumen",
+   "campo": "numero",
+   "pred": "F25691601",
+   "real": "002343"
+  }
+ ]
+}

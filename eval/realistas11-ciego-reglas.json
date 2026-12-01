@@ -1,0 +1,117 @@
+{
+ "label": "realistas11-ciego-reglas",
+ "fecha_eval": "2026-11-25T14:56:39",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 0.9,
+  "precision": 0.8889,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 8,
+   "fp": 1,
+   "tn": 1
+  }
+ },
+ "tipo_documento_accuracy": 0.9,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 0.875,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 0.875,
+  "_todos_clave": 0.875
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.75,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.375,
+  "n_manipuladas": 0,
+  "n_limpias": 8
+ },
+ "revision": {
+  "tasa": 0.375,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.25
+ },
+ "latencia_ms": {
+  "p50": 1.48,
+  "p95": 2.07
+ },
+ "por_layout": {
+  "banco_comisiones": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "credito_cambio_plan": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "fecha_abreviada": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "hotel_tasa_turistica": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "itv_tasa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "mensajeria_recargos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "miles_con_espacio": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "rectificativa_sustitucion": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "combustible_vehiculo",
+   "pred": "tributos_tasas",
+   "n": 1
+  },
+  {
+   "real": "publicidad_marketing",
+   "pred": "otros_gastos",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real11-03-mensajeria_recargos",
+   "layout": "mensajeria_recargos",
+   "campo": "recargo_equivalencia",
+   "pred": 0.72,
+   "real": 0.0
+  },
+  {
+   "id": "real11-04-hotel_tasa_turistica",
+   "layout": "hotel_tasa_turistica",
+   "campo": "base_imponible",
+   "pred": 162.0,
+   "real": 160.0
+  }
+ ]
+}

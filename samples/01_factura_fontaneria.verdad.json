@@ -1,0 +1,65 @@
+{
+ "es_factura": true,
+ "tipo_documento": "factura",
+ "emisor": {
+  "nombre": "Electricidad Duero S.L.",
+  "nif": "B56976970"
+ },
+ "receptor": {
+  "nombre": "Serveis Digitals Tramuntana S.L.",
+  "nif": "B17345679"
+ },
+ "numero": "A-2081",
+ "fecha": "2026-07-30",
+ "base_imponible": 211.47,
+ "desglose_iva": [
+  {
+   "tipo": 21.0,
+   "base": 211.47,
+   "cuota": 44.41
+  }
+ ],
+ "cuota_iva": 44.41,
+ "recargo_equivalencia": 0.0,
+ "retencion_irpf": null,
+ "total": 255.88,
+ "moneda": "EUR",
+ "direccion": "gasto",
+ "categoria": "reparaciones_mantenimiento",
+ "_meta": {
+  "layout": "clasica",
+  "idioma": "es",
+  "descuadre": false,
+  "mis_nifs": [
+   "B17345679"
+  ],
+  "rectifica": null,
+  "exento_txt": null,
+  "desglose_full": [
+   {
+    "tipo": 21.0,
+    "base": 211.47,
+    "cuota": 44.41
+   }
+  ],
+  "emisor_dir": "Av. de la Constitución, 20, 48001 Bilbao (Bizkaia)",
+  "receptor_dir": "C/ Nou, 12, 17600 Figueres (Girona)",
+  "lineas": [
+   {
+    "descripcion": "Sustitución grifo y latiguillos",
+    "cantidad": 5,
+    "precio": 18.09,
+    "importe": 90.45,
+    "tipo": 21
+   },
+   {
+    "descripcion": "Cambio de aceite y filtros",
+    "cantidad": 1,
+    "precio": 121.02,
+    "importe": 121.02,
+    "tipo": 21
+   }
+  ],
+  "vencimiento": "2026-08-14"
+ }
+}

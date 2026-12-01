@@ -1,0 +1,285 @@
+{
+ "label": "realistas-ciego-reglas",
+ "fecha_eval": "2026-11-25T08:59:56",
+ "n_docs": 14,
+ "n_facturas": 12,
+ "deteccion": {
+  "accuracy": 0.9286,
+  "precision": 1.0,
+  "recall": 0.9167,
+  "matriz": {
+   "tp": 11,
+   "fn": 1,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 0.9286,
+ "campos": {
+  "emisor.nif": 0.9167,
+  "emisor.nombre": 0.6667,
+  "receptor.nif": 0.9167,
+  "numero": 0.8333,
+  "fecha": 0.8333,
+  "base_imponible": 0.6667,
+  "cuota_iva": 0.6667,
+  "total": 0.9167,
+  "retencion_irpf": 0.9167,
+  "recargo_equivalencia": 0.8333,
+  "_todos_clave": 0.5
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.7,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.0,
+  "n_manipuladas": 0,
+  "n_limpias": 11
+ },
+ "revision": {
+  "tasa": 0.5,
+  "errores_sin_revision": 0.0833,
+  "revision_innecesaria": 0.0833
+ },
+ "latencia_ms": {
+  "p50": 0.91,
+  "p95": 3.82
+ },
+ "por_layout": {
+  "alquiler_local": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.0
+  },
+  "catalan_forn": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_irpf": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gestoria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "luz_comercializadora": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "marketplace_tabla": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "mayorista_re": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "rectificativa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas_extranjero": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "telco_resumen": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_gasolinera": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "ticket_restaurante": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "suministros",
+   "pred": "reparaciones_mantenimiento",
+   "n": 1
+  },
+  {
+   "real": "compras_mercaderias",
+   "pred": "formacion",
+   "n": 1
+  },
+  {
+   "real": "otros_gastos",
+   "pred": "transporte_mensajeria",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real-01-luz_comercializadora",
+   "layout": "luz_comercializadora",
+   "campo": "emisor.nombre",
+   "pred": "DE ELECTRICIDAD",
+   "real": "Electra Mediterránea Comercializadora, S.A.U."
+  },
+  {
+   "id": "real-02-marketplace_tabla",
+   "layout": "marketplace_tabla",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 41.31
+  },
+  {
+   "id": "real-02-marketplace_tabla",
+   "layout": "marketplace_tabla",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 8.68
+  },
+  {
+   "id": "real-03-ticket_restaurante",
+   "layout": "ticket_restaurante",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 31.18
+  },
+  {
+   "id": "real-03-ticket_restaurante",
+   "layout": "ticket_restaurante",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 3.12
+  },
+  {
+   "id": "real-04-emitida_irpf",
+   "layout": "emitida_irpf",
+   "campo": "emisor.nombre",
+   "pred": "C/ Nou 3, 17600 Figueres (Girona)",
+   "real": "Taller Gràfic Empordà, S.L."
+  },
+  {
+   "id": "real-05-saas_extranjero",
+   "layout": "saas_extranjero",
+   "campo": "emisor.nombre",
+   "pred": "1 Grand Canal Quay, Dublin 2, Ireland",
+   "real": "CloudCanvas Software Ltd"
+  },
+  {
+   "id": "real-05-saas_extranjero",
+   "layout": "saas_extranjero",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-10-03"
+  },
+  {
+   "id": "real-07-ticket_gasolinera",
+   "layout": "ticket_gasolinera",
+   "campo": "numero",
+   "pred": null,
+   "real": "0034567"
+  },
+  {
+   "id": "real-08-alquiler_local",
+   "layout": "alquiler_local",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "40336172Z"
+  },
+  {
+   "id": "real-08-alquiler_local",
+   "layout": "alquiler_local",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Montserrat Puig Casals"
+  },
+  {
+   "id": "real-08-alquiler_local",
+   "layout": "alquiler_local",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B17563420"
+  },
+  {
+   "id": "real-08-alquiler_local",
+   "layout": "alquiler_local",
+   "campo": "numero",
+   "pred": null,
+   "real": "10/2026"
+  },
+  {
+   "id": "real-08-alquiler_local",
+   "layout": "alquiler_local",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-10-01"
+  },
+  {
+   "id": "real-08-alquiler_local",
+   "layout": "alquiler_local",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 800.0
+  },
+  {
+   "id": "real-08-alquiler_local",
+   "layout": "alquiler_local",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 168.0
+  },
+  {
+   "id": "real-08-alquiler_local",
+   "layout": "alquiler_local",
+   "campo": "total",
+   "pred": null,
+   "real": 816.0
+  },
+  {
+   "id": "real-08-alquiler_local",
+   "layout": "alquiler_local",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 19.0,
+    "importe": 152.0
+   }
+  },
+  {
+   "id": "real-08-alquiler_local",
+   "layout": "alquiler_local",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "real-09-mayorista_re",
+   "layout": "mayorista_re",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 300.0
+  },
+  {
+   "id": "real-09-mayorista_re",
+   "layout": "mayorista_re",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 52.0
+  },
+  {
+   "id": "real-09-mayorista_re",
+   "layout": "mayorista_re",
+   "campo": "recargo_equivalencia",
+   "pred": 0.0,
+   "real": 11.8
+  }
+ ]
+}

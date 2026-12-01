@@ -1,0 +1,65 @@
+{
+ "es_factura": true,
+ "tipo_documento": "factura",
+ "emisor": {
+  "nombre": "Cloud Castell S.L.",
+  "nif": "B03268992"
+ },
+ "receptor": {
+  "nombre": "Serveis Digitals Tramuntana S.L.",
+  "nif": "B17345679"
+ },
+ "numero": "25/773",
+ "fecha": "2025-02-13",
+ "base_imponible": 504.91,
+ "desglose_iva": [
+  {
+   "tipo": 21.0,
+   "base": 504.91,
+   "cuota": 106.03
+  }
+ ],
+ "cuota_iva": 106.03,
+ "recargo_equivalencia": 0.0,
+ "retencion_irpf": null,
+ "total": 610.94,
+ "moneda": "EUR",
+ "direccion": "gasto",
+ "categoria": "software_suscripciones",
+ "_meta": {
+  "layout": "saas",
+  "idioma": "es",
+  "descuadre": false,
+  "mis_nifs": [
+   "B17345679"
+  ],
+  "rectifica": null,
+  "exento_txt": null,
+  "desglose_full": [
+   {
+    "tipo": 21.0,
+    "base": 504.91,
+    "cuota": 106.03
+   }
+  ],
+  "emisor_dir": "Av. Catalunya, 51, 08013 Barcelona (Barcelona)",
+  "receptor_dir": "C/ Nou, 12, 17600 Figueres (Girona)",
+  "lineas": [
+   {
+    "descripcion": "Suscripción plan Pro mensual",
+    "cantidad": 1,
+    "precio": 70.9,
+    "importe": 70.9,
+    "tipo": 21
+   },
+   {
+    "descripcion": "Hosting web y dominio anual",
+    "cantidad": 3,
+    "precio": 144.67,
+    "importe": 434.01,
+    "tipo": 21
+   }
+  ],
+  "vencimiento": "2025-02-28"
+ }
+}

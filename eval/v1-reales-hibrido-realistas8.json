@@ -1,0 +1,96 @@
+{
+ "label": "v1-reales-hibrido-realistas8",
+ "fecha_eval": "2026-11-26T00:40:29",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 2,
+   "tp": 8
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 1.0
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.875,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.0,
+  "n_manipuladas": 0,
+  "n_limpias": 8
+ },
+ "revision": {
+  "tasa": 0.375,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.375
+ },
+ "latencia_ms": {
+  "p50": 1.52,
+  "p95": 1.84
+ },
+ "por_layout": {
+  "anticipo_descontado": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "dos_monedas": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ecotasa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "pago_parcial": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saldo_anterior": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_propina": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "total_arriba": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "totales_por_linea_iva_incl": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "otros_gastos",
+   "n": 1
+  }
+ ],
+ "_errores": []
+}

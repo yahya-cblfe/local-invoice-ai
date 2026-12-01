@@ -1,0 +1,89 @@
+{
+ "label": "base-zeroshot-hibrido-holdout",
+ "fecha_eval": "2026-11-25T09:18:15",
+ "n_docs": 60,
+ "n_facturas": 48,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 12,
+   "tp": 48
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.9792,
+  "receptor.nif": 1.0,
+  "numero": 0.9792,
+  "fecha": 0.9583,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9583
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0238,
+  "n_manipuladas": 6,
+  "n_limpias": 42
+ },
+ "revision": {
+  "tasa": 0.2708,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.1042
+ },
+ "latencia_ms": {
+  "p50": 0.73,
+  "p95": 1.44
+ },
+ "por_layout": {
+  "email_texto": {
+   "docs": 25,
+   "todos_clave": 0.96,
+   "campos_clave": 0.9933
+  },
+  "tabla_resumen": {
+   "docs": 23,
+   "todos_clave": 0.9565,
+   "campos_clave": 0.9855
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "holdout-4-00007",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": "2026-02-01",
+   "real": "2026-02-18"
+  },
+  {
+   "id": "holdout-4-00020",
+   "layout": "tabla_resumen",
+   "campo": "numero",
+   "pred": "2026-0604",
+   "real": "F-2026-0604"
+  },
+  {
+   "id": "holdout-4-00020",
+   "layout": "tabla_resumen",
+   "campo": "fecha",
+   "pred": "2026-03-04",
+   "real": "2026-03-24"
+  },
+  {
+   "id": "holdout-4-00006",
+   "layout": "tabla_resumen",
+   "campo": "emisor.nombre",
+   "pred": "Montgrí TPV S.A.",
+   "real": "Pagos Montgrí TPV S.A."
+  }
+ ]
+}

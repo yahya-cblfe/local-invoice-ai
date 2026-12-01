@@ -1,0 +1,16 @@
+# systemd --user unit: API local + página de subida en http://127.0.0.1:8765
+# Instalar:  cp deploy/*.service ~/.config/systemd/user/ && systemctl --user daemon-reload
+#            systemctl --user enable --now facturalocal-api facturalocal-buzon
+# Ajusta WorkingDirectory a la carpeta donde está instalado FacturaLocal.
+[Unit]
+Description=FacturaLocal API (solo 127.0.0.1)
+
+[Service]
+WorkingDirectory=%h/facturalocal
+EnvironmentFile=-%h/facturalocal/.env
+ExecStart=%h/facturalocal/.venv/bin/facturalocal servir --host 127.0.0.1 --puerto 8765
+Restart=on-failure
+Nice=5
+
+[Install]
+WantedBy=default.target

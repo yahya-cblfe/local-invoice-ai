@@ -1,0 +1,9 @@
+{
+ "name": "lora-jpg2",
+ "adapter": "runs/lora-qwen3-1.7b/adapter",
+ "n": 80,
+ "json_ok": 80,
+ "seconds": 24.2,
+ "s_per_doc_gpu_batched": 0.302,
+ "peak_vram_gb": 4.66
+}

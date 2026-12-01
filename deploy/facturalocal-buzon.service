@@ -1,0 +1,13 @@
+# systemd --user unit: carpeta vigilada ~/Facturas/buzon/entrada → salida/, procesados/, revision/
+[Unit]
+Description=FacturaLocal carpeta vigilada
+
+[Service]
+WorkingDirectory=%h/facturalocal
+EnvironmentFile=-%h/facturalocal/.env
+ExecStart=%h/facturalocal/.venv/bin/facturalocal vigilar %h/Facturas/buzon --intervalo 5
+Restart=on-failure
+Nice=10
+
+[Install]
+WantedBy=default.target

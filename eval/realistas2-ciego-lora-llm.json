@@ -1,0 +1,167 @@
+{
+ "label": "realistas2-ciego-lora-llm",
+ "fecha_eval": "2026-11-25T09:34:25",
+ "n_docs": 12,
+ "n_facturas": 10,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 10,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 0.9167,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.2,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 0.9,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 1.0
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.3,
+  "n_manipuladas": 0,
+  "n_limpias": 10
+ },
+ "revision": {
+  "tasa": 0.3,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.3
+ },
+ "latencia_ms": {
+  "p50": 1828.91,
+  "p95": 2278.42
+ },
+ "por_layout": {
+  "abogado_suplidos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "agua": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catalan_ferreteria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "formacion_exenta": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "hotel": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ingenieria_pipes": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "materiales_descuento": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas_es": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "taxi": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "tienda_online": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "real2-01-agua",
+   "layout": "agua",
+   "campo": "emisor.nombre",
+   "pred": "Aigües de L'Empordà S.A. (A17441023)",
+   "real": "Aigües de l'Empordà, S.A."
+  },
+  {
+   "id": "real2-02-hotel",
+   "layout": "hotel",
+   "campo": "emisor.nombre",
+   "pred": "Explotacions Turístiques Cap de Creus S.L. - CIF B17098732",
+   "real": "Explotacions Turístiques Cap de Creus, S.L."
+  },
+  {
+   "id": "real2-03-saas_es",
+   "layout": "saas_es",
+   "campo": "emisor.nombre",
+   "pred": "Gestiona Cloud S.L.U. (Gestiona Cloud S.L.)",
+   "real": "Gestiona Cloud, S.L."
+  },
+  {
+   "id": "real2-04-abogado_suplidos",
+   "layout": "abogado_suplidos",
+   "campo": "emisor.nombre",
+   "pred": "Lluïsa Ferrer Soler - Advocada",
+   "real": "Lluïsa Ferrer Soler"
+  },
+  {
+   "id": "real2-04-abogado_suplidos",
+   "layout": "abogado_suplidos",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 15.0,
+    "importe": 90.0
+   }
+  },
+  {
+   "id": "real2-06-taxi",
+   "layout": "taxi",
+   "campo": "emisor.nombre",
+   "pred": "Taxi Figuères S.L. (Llicència 017- Jordi Bosch Mas)",
+   "real": "Jordi Bosch Mas"
+  },
+  {
+   "id": "real2-10-catalan_ferreteria",
+   "layout": "catalan_ferreteria",
+   "campo": "emisor.nombre",
+   "pred": "Ferretería La Bisbal S.L. (B17255068)",
+   "real": "Ferreteria La Bisbal, S.L."
+  },
+  {
+   "id": "real2-11-formacion_exenta",
+   "layout": "formacion_exenta",
+   "campo": "emisor.nombre",
+   "pred": "Acadèmia Digital Alt Empordà S.L. (B17902149)",
+   "real": "Acadèmia Digital Alt Empordà, S.L."
+  },
+  {
+   "id": "real2-12-ingenieria_pipes",
+   "layout": "ingenieria_pipes",
+   "campo": "emisor.nombre",
+   "pred": "Enginería Tècnica Costa S.L. (CIF B17473851)",
+   "real": "Enginyeria Tècnica Costa, S.L."
+  }
+ ]
+}

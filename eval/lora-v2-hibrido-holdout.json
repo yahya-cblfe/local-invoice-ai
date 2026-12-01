@@ -1,0 +1,160 @@
+{
+ "label": "lora-v2-hibrido-holdout",
+ "fecha_eval": "2026-11-25T09:18:12",
+ "n_docs": 150,
+ "n_facturas": 119,
+ "deteccion": {
+  "accuracy": 0.9933,
+  "precision": 1.0,
+  "recall": 0.9916,
+  "matriz": {
+   "tn": 31,
+   "tp": 118,
+   "fn": 1
+  }
+ },
+ "tipo_documento_accuracy": 0.9933,
+ "campos": {
+  "emisor.nif": 0.9916,
+  "emisor.nombre": 0.9916,
+  "receptor.nif": 0.9916,
+  "numero": 0.9832,
+  "fecha": 0.9748,
+  "base_imponible": 0.9916,
+  "cuota_iva": 0.9916,
+  "total": 0.9832,
+  "retencion_irpf": 0.9916,
+  "recargo_equivalencia": 0.9916,
+  "_todos_clave": 0.9664
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0374,
+  "n_manipuladas": 11,
+  "n_limpias": 107
+ },
+ "revision": {
+  "tasa": 0.2101,
+  "errores_sin_revision": 0.0084,
+  "revision_innecesaria": 0.0924
+ },
+ "latencia_ms": {
+  "p50": 0.74,
+  "p95": 1.51
+ },
+ "por_layout": {
+  "email_texto": {
+   "docs": 57,
+   "todos_clave": 0.9649,
+   "campos_clave": 0.9795
+  },
+  "tabla_resumen": {
+   "docs": 62,
+   "todos_clave": 0.9677,
+   "campos_clave": 0.9919
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "F30149975"
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "PC Costa Brava Store S.Coop."
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B14582134"
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "numero",
+   "pred": null,
+   "real": "A-1118"
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2025-06-29"
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 71.65
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 15.05
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "total",
+   "pred": null,
+   "real": 86.7
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "holdout-4-00007",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": "2026-02-15",
+   "real": "2026-02-18"
+  },
+  {
+   "id": "holdout-4-00020",
+   "layout": "tabla_resumen",
+   "campo": "numero",
+   "pred": "2026-0604",
+   "real": "F-2026-0604"
+  },
+  {
+   "id": "holdout-4-00020",
+   "layout": "tabla_resumen",
+   "campo": "fecha",
+   "pred": "2026-03-04",
+   "real": "2026-03-24"
+  },
+  {
+   "id": "holdout-4-00088",
+   "layout": "tabla_resumen",
+   "campo": "total",
+   "pred": 53.4,
+   "real": 1053.4
+  }
+ ]
+}

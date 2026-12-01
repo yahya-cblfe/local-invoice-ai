@@ -1,0 +1,14 @@
+{
+ "modelo": "facturalocal",
+ "cpu": true,
+ "n": 8,
+ "s_p50": 4.34,
+ "s_media": 4.19,
+ "memoria": [
+  {
+   "modelo": "facturalocal:latest",
+   "ram_total_gb": 1.52,
+   "vram_gb": 0.0
+  }
+ ]
+}

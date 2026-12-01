@@ -1,0 +1,26 @@
+{
+ "n": 60,
+ "qr_leidos": 60,
+ "sin_qr": {
+  "todos_clave": 0.9,
+  "errores_sin_revision": 0.0,
+  "revision": 0.2167,
+  "descuadre": {
+   "recall_manipuladas": 1.0,
+   "falsas_alarmas_limpias": 0.0185,
+   "n_manipuladas": 6,
+   "n_limpias": 54
+  }
+ },
+ "con_qr": {
+  "todos_clave": 1.0,
+  "errores_sin_revision": 0.0,
+  "revision": 0.1167,
+  "descuadre": {
+   "recall_manipuladas": 1.0,
+   "falsas_alarmas_limpias": 0.0185,
+   "n_manipuladas": 6,
+   "n_limpias": 54
+  }
+ }
+}

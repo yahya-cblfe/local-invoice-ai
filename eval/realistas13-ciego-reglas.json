@@ -1,0 +1,141 @@
+{
+ "label": "realistas13-ciego-reglas",
+ "fecha_eval": "2026-11-25T19:18:10",
+ "n_docs": 10,
+ "n_facturas": 7,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 7,
+   "tn": 3
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.1429,
+  "receptor.nif": 0.8571,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 1.0
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.0,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.1429,
+  "n_manipuladas": 0,
+  "n_limpias": 7
+ },
+ "revision": {
+  "tasa": 0.1429,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.1429
+ },
+ "latencia_ms": {
+  "p50": 1.79,
+  "p95": 6.7
+ },
+ "por_layout": {
+  "app_irpf15": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "cliente_particular": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gasto_coworking": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "irpf7_descuento_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "rectificativa_irpf": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "reino_unido_no_sujeta": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ue_inversion_bilingue": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "alquiler",
+   "pred": "telefonia_internet",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real13-01-app_irpf15",
+   "layout": "app_irpf15",
+   "campo": "emisor.nombre",
+   "pred": "Traducción y diseño editorial",
+   "real": "Marta Puig Ficticia"
+  },
+  {
+   "id": "real13-02-ue_inversion_bilingue",
+   "layout": "ue_inversion_bilingue",
+   "campo": "emisor.nombre",
+   "pred": "Traducción y diseño editorial",
+   "real": "Marta Puig Ficticia"
+  },
+  {
+   "id": "real13-03-reino_unido_no_sujeta",
+   "layout": "reino_unido_no_sujeta",
+   "campo": "emisor.nombre",
+   "pred": "Traducción y diseño editorial",
+   "real": "Marta Puig Ficticia"
+  },
+  {
+   "id": "real13-03-reino_unido_no_sujeta",
+   "layout": "reino_unido_no_sujeta",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "GB123456789"
+  },
+  {
+   "id": "real13-04-irpf7_descuento_linea",
+   "layout": "irpf7_descuento_linea",
+   "campo": "emisor.nombre",
+   "pred": "Traducción y diseño editorial",
+   "real": "Marta Puig Ficticia"
+  },
+  {
+   "id": "real13-05-cliente_particular",
+   "layout": "cliente_particular",
+   "campo": "emisor.nombre",
+   "pred": "Traducción y diseño editorial",
+   "real": "Marta Puig Ficticia"
+  },
+  {
+   "id": "real13-06-rectificativa_irpf",
+   "layout": "rectificativa_irpf",
+   "campo": "emisor.nombre",
+   "pred": "Traducción y diseño editorial",
+   "real": "Marta Puig Ficticia"
+  }
+ ]
+}

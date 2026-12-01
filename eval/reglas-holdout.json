@@ -1,0 +1,538 @@
+{
+ "label": "reglas-holdout",
+ "fecha_eval": "2026-11-25T14:52:05",
+ "n_docs": 300,
+ "n_facturas": 231,
+ "deteccion": {
+  "accuracy": 0.9833,
+  "precision": 1.0,
+  "recall": 0.9784,
+  "matriz": {
+   "tp": 226,
+   "tn": 69,
+   "fn": 5
+  }
+ },
+ "tipo_documento_accuracy": 0.9833,
+ "campos": {
+  "emisor.nif": 0.9784,
+  "emisor.nombre": 0.9697,
+  "receptor.nif": 0.9784,
+  "numero": 0.9351,
+  "fecha": 0.9567,
+  "base_imponible": 0.9784,
+  "cuota_iva": 0.9784,
+  "total": 0.974,
+  "retencion_irpf": 0.9784,
+  "recargo_equivalencia": 0.9784,
+  "_todos_clave": 0.9177
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.034,
+  "n_manipuladas": 20,
+  "n_limpias": 206
+ },
+ "revision": {
+  "tasa": 0.2121,
+  "errores_sin_revision": 0.0173,
+  "revision_innecesaria": 0.0606
+ },
+ "latencia_ms": {
+  "p50": 1.15,
+  "p95": 2.54
+ },
+ "por_layout": {
+  "email_texto": {
+   "docs": 102,
+   "todos_clave": 0.8922,
+   "campos_clave": 0.9412
+  },
+  "tabla_resumen": {
+   "docs": 129,
+   "todos_clave": 0.938,
+   "campos_clave": 0.9871
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "holdout-4-00006",
+   "layout": "tabla_resumen",
+   "campo": "numero",
+   "pred": null,
+   "real": "002104"
+  },
+  {
+   "id": "holdout-4-00007",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-02-18"
+  },
+  {
+   "id": "holdout-4-00020",
+   "layout": "tabla_resumen",
+   "campo": "numero",
+   "pred": "2026-0604",
+   "real": "F-2026-0604"
+  },
+  {
+   "id": "holdout-4-00020",
+   "layout": "tabla_resumen",
+   "campo": "fecha",
+   "pred": "2026-03-04",
+   "real": "2026-03-24"
+  },
+  {
+   "id": "holdout-4-00041",
+   "layout": "tabla_resumen",
+   "campo": "numero",
+   "pred": null,
+   "real": "2025-1119"
+  },
+  {
+   "id": "holdout-4-00047",
+   "layout": "email_texto",
+   "campo": "emisor.nombre",
+   "pred": "Estimado cliente, Castell Comercial S.L.U.",
+   "real": "Ofimática Duero S.L."
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "F30149975"
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "PC Costa Brava Store S.Coop."
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B14582134"
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "numero",
+   "pred": null,
+   "real": "A-1118"
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2025-06-29"
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 71.65
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 15.05
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "total",
+   "pred": null,
+   "real": 86.7
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "holdout-4-00072",
+   "layout": "email_texto",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "holdout-4-00079",
+   "layout": "email_texto",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "B90430505"
+  },
+  {
+   "id": "holdout-4-00079",
+   "layout": "email_texto",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Lavandería Bahía S.L.U."
+  },
+  {
+   "id": "holdout-4-00079",
+   "layout": "email_texto",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B79465092"
+  },
+  {
+   "id": "holdout-4-00079",
+   "layout": "email_texto",
+   "campo": "numero",
+   "pred": null,
+   "real": "25/1796"
+  },
+  {
+   "id": "holdout-4-00079",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2025-02-16"
+  },
+  {
+   "id": "holdout-4-00079",
+   "layout": "email_texto",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 169.35
+  },
+  {
+   "id": "holdout-4-00079",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 35.56
+  },
+  {
+   "id": "holdout-4-00079",
+   "layout": "email_texto",
+   "campo": "total",
+   "pred": null,
+   "real": 204.91
+  },
+  {
+   "id": "holdout-4-00079",
+   "layout": "email_texto",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "holdout-4-00079",
+   "layout": "email_texto",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "holdout-4-00088",
+   "layout": "tabla_resumen",
+   "campo": "total",
+   "pred": 53.4,
+   "real": 1053.4
+  },
+  {
+   "id": "holdout-4-00115",
+   "layout": "email_texto",
+   "campo": "numero",
+   "pred": null,
+   "real": "RECT-2025-901"
+  },
+  {
+   "id": "holdout-4-00116",
+   "layout": "email_texto",
+   "campo": "numero",
+   "pred": null,
+   "real": "RECT-2026-1893"
+  },
+  {
+   "id": "holdout-4-00153",
+   "layout": "email_texto",
+   "campo": "numero",
+   "pred": null,
+   "real": "RECT-2025-139"
+  },
+  {
+   "id": "holdout-4-00158",
+   "layout": "tabla_resumen",
+   "campo": "numero",
+   "pred": "25/0335",
+   "real": "2025/0335"
+  },
+  {
+   "id": "holdout-4-00158",
+   "layout": "tabla_resumen",
+   "campo": "fecha",
+   "pred": "2025-04-08",
+   "real": "2025-04-28"
+  },
+  {
+   "id": "holdout-4-00179",
+   "layout": "email_texto",
+   "campo": "numero",
+   "pred": null,
+   "real": "R-2025/1829"
+  },
+  {
+   "id": "holdout-4-00219",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": "2026-06-09",
+   "real": "2026-06-19"
+  },
+  {
+   "id": "holdout-4-00224",
+   "layout": "tabla_resumen",
+   "campo": "numero",
+   "pred": null,
+   "real": "F-2026-1678"
+  },
+  {
+   "id": "holdout-4-00230",
+   "layout": "tabla_resumen",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2025-12-27"
+  },
+  {
+   "id": "holdout-4-00236",
+   "layout": "tabla_resumen",
+   "campo": "numero",
+   "pred": "C25-01682",
+   "real": "FAC25-01682"
+  },
+  {
+   "id": "holdout-4-00282",
+   "layout": "email_texto",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "B90402041"
+  },
+  {
+   "id": "holdout-4-00282",
+   "layout": "email_texto",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "PC Garbí Store S.L."
+  },
+  {
+   "id": "holdout-4-00282",
+   "layout": "email_texto",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "75701481V"
+  },
+  {
+   "id": "holdout-4-00282",
+   "layout": "email_texto",
+   "campo": "numero",
+   "pred": null,
+   "real": "2025-646"
+  },
+  {
+   "id": "holdout-4-00282",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2025-09-03"
+  },
+  {
+   "id": "holdout-4-00282",
+   "layout": "email_texto",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 98.7
+  },
+  {
+   "id": "holdout-4-00282",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 20.73
+  },
+  {
+   "id": "holdout-4-00282",
+   "layout": "email_texto",
+   "campo": "total",
+   "pred": null,
+   "real": 119.43
+  },
+  {
+   "id": "holdout-4-00282",
+   "layout": "email_texto",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "holdout-4-00282",
+   "layout": "email_texto",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "holdout-4-00284",
+   "layout": "email_texto",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "A64357635"
+  },
+  {
+   "id": "holdout-4-00284",
+   "layout": "email_texto",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Delta Seguros S.A."
+  },
+  {
+   "id": "holdout-4-00284",
+   "layout": "email_texto",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B91067165"
+  },
+  {
+   "id": "holdout-4-00284",
+   "layout": "email_texto",
+   "campo": "numero",
+   "pred": null,
+   "real": "2026/0759"
+  },
+  {
+   "id": "holdout-4-00284",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-08-02"
+  },
+  {
+   "id": "holdout-4-00284",
+   "layout": "email_texto",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 726.34
+  },
+  {
+   "id": "holdout-4-00284",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "holdout-4-00284",
+   "layout": "email_texto",
+   "campo": "total",
+   "pred": null,
+   "real": 736.34
+  },
+  {
+   "id": "holdout-4-00284",
+   "layout": "email_texto",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "holdout-4-00284",
+   "layout": "email_texto",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "holdout-4-00296",
+   "layout": "email_texto",
+   "campo": "emisor.nombre",
+   "pred": "Distribuciones Mistra1 S.Coop.",
+   "real": "Distribuciones Mistral S.Coop."
+  },
+  {
+   "id": "holdout-4-00298",
+   "layout": "email_texto",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "B64921323"
+  },
+  {
+   "id": "holdout-4-00298",
+   "layout": "email_texto",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Portes Sierra Alta S.L."
+  },
+  {
+   "id": "holdout-4-00298",
+   "layout": "email_texto",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B78373339"
+  },
+  {
+   "id": "holdout-4-00298",
+   "layout": "email_texto",
+   "campo": "numero",
+   "pred": null,
+   "real": "2025-2257"
+  },
+  {
+   "id": "holdout-4-00298",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2025-07-18"
+  },
+  {
+   "id": "holdout-4-00298",
+   "layout": "email_texto",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 16.0
+  },
+  {
+   "id": "holdout-4-00298",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 3.36
+  },
+  {
+   "id": "holdout-4-00298",
+   "layout": "email_texto",
+   "campo": "total",
+   "pred": null,
+   "real": 19.36
+  },
+  {
+   "id": "holdout-4-00298",
+   "layout": "email_texto",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "holdout-4-00298",
+   "layout": "email_texto",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  }
+ ]
+}

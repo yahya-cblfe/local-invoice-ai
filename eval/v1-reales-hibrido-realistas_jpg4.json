@@ -1,0 +1,158 @@
+{
+ "label": "v1-reales-hibrido-realistas_jpg4",
+ "fecha_eval": "2026-11-26T00:40:29",
+ "n_docs": 20,
+ "n_facturas": 16,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 4,
+   "tp": 16
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 0.875,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 0.9375,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.8125
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.9375,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.25,
+  "n_manipuladas": 0,
+  "n_limpias": 16
+ },
+ "revision": {
+  "tasa": 0.5,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.3125
+ },
+ "latencia_ms": {
+  "p50": 0.86,
+  "p95": 2.62
+ },
+ "por_layout": {
+  "aigua_canon_taxes": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "banco_comisiones": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "credito_cambio_plan": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "fecha_abreviada": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gasolinera_factura_completa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "hotel_tasa_turistica": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "itv_tasa": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "luz_resumen_primero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "marketplace_iva_incluido": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "mensajeria_recargos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "miles_con_espacio": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "parking_municipal": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "peaje_autopista": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "recibo_prima_seguro": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "rectificativa_sustitucion": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "telefonia_descuento": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "material_oficina",
+   "pred": "formacion",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real11-06-miles_con_espacio.jpg",
+   "layout": "miles_con_espacio",
+   "campo": "numero",
+   "pred": "T1F/2026/0311",
+   "real": "TIF/2026/0311"
+  },
+  {
+   "id": "real11-02-itv_tasa.jpg",
+   "layout": "itv_tasa",
+   "campo": "numero",
+   "pred": "26-118204",
+   "real": "ITV-26-118204"
+  },
+  {
+   "id": "real11-07-rectificativa_sustitucion.jpg",
+   "layout": "rectificativa_sustitucion",
+   "campo": "total",
+   "pred": 5.0,
+   "real": 605.0
+  }
+ ]
+}

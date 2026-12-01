@@ -1,0 +1,319 @@
+{
+ "ciego3-v1": {
+  "modo": "hibrido",
+  "modelo": "facturalocal",
+  "ocr2": true,
+  "conjuntos": {
+   "escaneado": {
+    "n": 14,
+    "todos_clave": 0.75,
+    "deteccion": 0.8571,
+    "revision": 8,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.4167,
+    "auto_ok": 6,
+    "error_mudo": 0
+   },
+   "fotos": {
+    "n": 14,
+    "todos_clave": 0.75,
+    "deteccion": 1.0,
+    "revision": 5,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.5,
+    "auto_ok": 9,
+    "error_mudo": 0
+   },
+   "realistas18": {
+    "n": 14,
+    "todos_clave": 0.9167,
+    "deteccion": 1.0,
+    "revision": 6,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.5,
+    "auto_ok": 8,
+    "error_mudo": 0
+   },
+   "tickets": {
+    "n": 10,
+    "todos_clave": 0.3,
+    "deteccion": 1.0,
+    "revision": 9,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.6,
+    "auto_ok": 1,
+    "error_mudo": 0
+   }
+  },
+  "total": {
+   "n": 52,
+   "auto_ok": 24,
+   "revision": 28,
+   "error_mudo": 0
+  }
+ },
+ "ciego3-v3": {
+  "modo": "hibrido",
+  "modelo": "facturalocal-v3",
+  "ocr2": true,
+  "conjuntos": {
+   "escaneado": {
+    "n": 14,
+    "todos_clave": 0.75,
+    "deteccion": 0.9286,
+    "revision": 7,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.5,
+    "auto_ok": 7,
+    "error_mudo": 0
+   },
+   "fotos": {
+    "n": 14,
+    "todos_clave": 0.8333,
+    "deteccion": 1.0,
+    "revision": 5,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.5,
+    "auto_ok": 9,
+    "error_mudo": 0
+   },
+   "realistas18": {
+    "n": 14,
+    "todos_clave": 0.8333,
+    "deteccion": 1.0,
+    "revision": 7,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.5833,
+    "auto_ok": 7,
+    "error_mudo": 0
+   },
+   "tickets": {
+    "n": 10,
+    "todos_clave": 0.3,
+    "deteccion": 1.0,
+    "revision": 10,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.6,
+    "auto_ok": 0,
+    "error_mudo": 0
+   }
+  },
+  "total": {
+   "n": 52,
+   "auto_ok": 23,
+   "revision": 29,
+   "error_mudo": 0
+  }
+ },
+ "ciego2-v1": {
+  "modo": "hibrido",
+  "modelo": "facturalocal",
+  "ocr2": true,
+  "conjuntos": {
+   "escaneado": {
+    "n": 12,
+    "todos_clave": 0.8,
+    "deteccion": 1.0,
+    "revision": 4,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.4444,
+    "auto_ok": 8,
+    "error_mudo": 0
+   },
+   "fotos": {
+    "n": 12,
+    "todos_clave": 0.8,
+    "deteccion": 1.0,
+    "revision": 4,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.4444,
+    "auto_ok": 8,
+    "error_mudo": 0
+   },
+   "realistas17": {
+    "n": 12,
+    "todos_clave": 0.9,
+    "deteccion": 1.0,
+    "revision": 2,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.4444,
+    "auto_ok": 10,
+    "error_mudo": 0
+   },
+   "tickets": {
+    "n": 4,
+    "todos_clave": 0.0,
+    "deteccion": 1.0,
+    "revision": 4,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.25,
+    "auto_ok": 0,
+    "error_mudo": 0
+   }
+  },
+  "total": {
+   "n": 40,
+   "auto_ok": 26,
+   "revision": 14,
+   "error_mudo": 0
+  }
+ },
+ "ciego2-v3": {
+  "modo": "hibrido",
+  "modelo": "facturalocal-v3",
+  "ocr2": true,
+  "conjuntos": {
+   "escaneado": {
+    "n": 12,
+    "todos_clave": 0.7,
+    "deteccion": 1.0,
+    "revision": 3,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.4444,
+    "auto_ok": 9,
+    "error_mudo": 0
+   },
+   "fotos": {
+    "n": 12,
+    "todos_clave": 0.8,
+    "deteccion": 1.0,
+    "revision": 2,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.4444,
+    "auto_ok": 9,
+    "error_mudo": 1
+   },
+   "realistas17": {
+    "n": 12,
+    "todos_clave": 1.0,
+    "deteccion": 1.0,
+    "revision": 2,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.4444,
+    "auto_ok": 10,
+    "error_mudo": 0
+   },
+   "tickets": {
+    "n": 4,
+    "todos_clave": 0.0,
+    "deteccion": 1.0,
+    "revision": 4,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.25,
+    "auto_ok": 0,
+    "error_mudo": 0
+   }
+  },
+  "total": {
+   "n": 40,
+   "auto_ok": 28,
+   "revision": 11,
+   "error_mudo": 1
+  }
+ },
+ "ciego4-v1": {
+  "modo": "hibrido",
+  "ocr2": true,
+  "conjuntos": {
+   "escaneado": {
+    "n": 16,
+    "todos_clave": 0.7143,
+    "deteccion": 0.9375,
+    "revision": 9,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.2857,
+    "auto_ok": 7,
+    "error_mudo": 0
+   },
+   "fotos": {
+    "n": 16,
+    "todos_clave": 0.6429,
+    "deteccion": 0.9375,
+    "revision": 9,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.2857,
+    "auto_ok": 7,
+    "error_mudo": 0
+   },
+   "realistas19": {
+    "n": 16,
+    "todos_clave": 0.7857,
+    "deteccion": 0.9375,
+    "revision": 7,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.2857,
+    "auto_ok": 9,
+    "error_mudo": 0
+   },
+   "tickets": {
+    "n": 12,
+    "todos_clave": 0.25,
+    "deteccion": 0.9167,
+    "revision": 10,
+    "errores_sin_revision": 0.0833,
+    "categoria": 0.0,
+    "auto_ok": 1,
+    "error_mudo": 1
+   }
+  },
+  "total": {
+   "n": 60,
+   "auto_ok": 24,
+   "revision": 35,
+   "error_mudo": 1
+  }
+ },
+ "ciego4-v3": {
+  "modo": "hibrido",
+  "modelo": "facturalocal-v3",
+  "ocr2": true,
+  "conjuntos": {
+   "escaneado": {
+    "n": 16,
+    "todos_clave": 0.7857,
+    "deteccion": 0.9375,
+    "revision": 8,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.2857,
+    "auto_ok": 8,
+    "error_mudo": 0
+   },
+   "fotos": {
+    "n": 16,
+    "todos_clave": 0.7857,
+    "deteccion": 0.9375,
+    "revision": 8,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.2857,
+    "auto_ok": 8,
+    "error_mudo": 0
+   },
+   "realistas19": {
+    "n": 16,
+    "todos_clave": 0.8571,
+    "deteccion": 0.9375,
+    "revision": 7,
+    "errores_sin_revision": 0.0,
+    "categoria": 0.2857,
+    "auto_ok": 9,
+    "error_mudo": 0
+   },
+   "tickets": {
+    "n": 12,
+    "todos_clave": 0.25,
+    "deteccion": 0.9167,
+    "revision": 10,
+    "errores_sin_revision": 0.0833,
+    "categoria": 0.0909,
+    "auto_ok": 1,
+    "error_mudo": 1
+   }
+  },
+  "total": {
+   "n": 60,
+   "auto_ok": 26,
+   "revision": 33,
+   "error_mudo": 1
+  }
+ }
+}

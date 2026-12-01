@@ -1,0 +1,63 @@
+# Primary recipe: QLoRA on Qwen3-4B-Instruct-2507.
+# Non-thinking dense transformer. Unsloth supports NF4 on this architecture.
+# Do not point this file at Qwen3.5. Unsloth advises against 4-bit Qwen3.5.
+
+model_name: Qwen/Qwen3-4B-Instruct-2507
+backend: unsloth
+load_in_4bit: true
+bf16: true
+max_seq_length: 3072
+packing: false
+response_template: "<|im_start|>assistant\n"
+
+chat:
+  enable_thinking: false
+
+lora:
+  r: 16
+  alpha: 32
+  # Unsloth's fast LoRA kernel does not support dropout. A non-zero value
+  # leaves that path and the 7-10 GB budget no longer applies. Weight decay
+  # is the regularizer on this card.
+  dropout: 0.0
+  bias: none
+  use_rslora: false
+  use_gradient_checkpointing: unsloth
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+bnb:
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_use_double_quant: true
+  bnb_4bit_compute_dtype: bfloat16
+
+train:
+  dataset_train: data/train.jsonl
+  dataset_val: data/val.jsonl
+  output_dir: outputs/qwen3-4b-factura-qlora
+  num_train_epochs: 3
+  per_device_train_batch_size: 1
+  per_device_eval_batch_size: 1
+  gradient_accumulation_steps: 16
+  learning_rate: 0.0001
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.05
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  # paged_adamw_8bit is the QLoRA default. Current bitsandbytes treats the
+  # paged name as an alias of adamw_8bit. Keep it; do not switch to 32-bit Adam.
+  optim: paged_adamw_8bit
+  logging_steps: 10
+  eval_strategy: steps
+  eval_steps: 150
+  save_strategy: steps
+  save_steps: 150
+  save_total_limit: 2
+  seed: 3407
+  report_to: none

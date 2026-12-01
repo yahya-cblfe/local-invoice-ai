@@ -1,0 +1,37 @@
+# Training stack for a separate venv. Do not pip-install this file into the
+# data venv, and do not install it during `make check`.
+#
+# Create the venv with Python 3.12 if the cu128 PyTorch wheel has no cp314
+# build. This machine's system Python is 3.14.8. Install torch first, from
+# the CUDA 12.8 index, then this file:
+#
+#   python3.12 -m venv .venv-train
+#   .venv-train/bin/pip install torch --index-url https://download.pytorch.org/whl/cu128
+#   .venv-train/bin/pip install -r requirements-train.txt
+#
+# bitsandbytes >= 0.45.3 ships sm_120 in its CUDA 12.8 and CUDA 13 wheels.
+# Official table, checked 2026-11-24: Linux x86-64 CUDA 12.8 and 13.0–13.2
+# include sm_120; the 11.8–12.6 wheels stop at sm_90.
+# https://github.com/bitsandbytes-foundation/bitsandbytes/blob/main/docs/source/installation.mdx
+# Maintainer note, May 2026: https://github.com/bitsandbytes-foundation/bitsandbytes/issues/1937
+# The wheel must match torch's CUDA version. cu128 loads libbitsandbytes_cuda128.
+# A cu126 torch build fails on an RTX 5060 Ti with "sm_120 is not compatible".
+#
+# Qwen3.5 needs transformers >= 5. Unsloth advises against 4-bit QLoRA on
+# Qwen3.5; the ablation config is bf16 LoRA. Unsloth's own install covers
+# RTX 5060–5090: https://unsloth.ai/docs/basics/fine-tuning-llms-with-blackwell-rtx-50-series-and-unsloth
+#
+# If xformers fails to import on sm_120, uninstall it and let Unsloth use
+# Triton. A source build needs TORCH_CUDA_ARCH_LIST=12.0.
+
+transformers>=5
+peft>=0.14
+trl>=0.16
+accelerate>=1.2
+bitsandbytes>=0.45.3
+datasets>=3.0
+sentencepiece>=0.2
+protobuf>=5
+unsloth
+unsloth_zoo
+huggingface_hub>=0.26

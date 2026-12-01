@@ -1,0 +1,9 @@
+{
+ "name": "lora",
+ "adapter": "runs/lora-qwen3-1.7b/adapter",
+ "n": 810,
+ "json_ok": 809,
+ "seconds": 253.6,
+ "s_per_doc_gpu_batched": 0.313,
+ "peak_vram_gb": 4.96
+}

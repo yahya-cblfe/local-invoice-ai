@@ -1,0 +1,14 @@
+{
+ "modelo": "qwen3:8b",
+ "cpu": false,
+ "n": 372,
+ "s_p50": 2.14,
+ "s_media": 2.14,
+ "memoria": [
+  {
+   "modelo": "qwen3:8b",
+   "ram_total_gb": 5.59,
+   "vram_gb": 5.59
+  }
+ ]
+}

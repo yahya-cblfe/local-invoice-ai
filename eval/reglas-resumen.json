@@ -1,0 +1,582 @@
+{
+ "test": {
+  "label": "reglas-test",
+  "fecha_eval": "2026-11-25T14:52:05",
+  "n_docs": 600,
+  "n_facturas": 491,
+  "deteccion": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "matriz": {
+    "tp": 491,
+    "tn": 109
+   }
+  },
+  "tipo_documento_accuracy": 0.9967,
+  "campos": {
+   "emisor.nif": 0.998,
+   "emisor.nombre": 0.9878,
+   "receptor.nif": 0.998,
+   "numero": 0.9919,
+   "fecha": 0.9898,
+   "base_imponible": 0.9939,
+   "cuota_iva": 0.998,
+   "total": 0.9959,
+   "retencion_irpf": 0.998,
+   "recargo_equivalencia": 0.998,
+   "_todos_clave": 0.9735
+  },
+  "direccion_accuracy": 1.0,
+  "categoria_accuracy": 1.0,
+  "descuadre": {
+   "recall_manipuladas": 1.0,
+   "falsas_alarmas_limpias": 0.0264,
+   "n_manipuladas": 37,
+   "n_limpias": 454
+  },
+  "revision": {
+   "tasa": 0.0998,
+   "errores_sin_revision": 0.0061,
+   "revision_innecesaria": 0.0081
+  },
+  "latencia_ms": {
+   "p50": 2.03,
+   "p95": 3.35
+  },
+  "por_layout": {
+   "catalan": {
+    "docs": 56,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "clasica": {
+    "docs": 50,
+    "todos_clave": 0.96,
+    "campos_clave": 0.9933
+   },
+   "compacta": {
+    "docs": 59,
+    "todos_clave": 0.9492,
+    "campos_clave": 0.9915
+   },
+   "minuta": {
+    "docs": 66,
+    "todos_clave": 0.9697,
+    "campos_clave": 0.9949
+   },
+   "multi_iva": {
+    "docs": 77,
+    "todos_clave": 0.987,
+    "campos_clave": 0.9935
+   },
+   "saas": {
+    "docs": 62,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "suministro": {
+    "docs": 61,
+    "todos_clave": 0.9344,
+    "campos_clave": 0.9891
+   },
+   "ticket": {
+    "docs": 60,
+    "todos_clave": 0.9833,
+    "campos_clave": 0.9944
+   }
+  },
+  "confusion_categoria_top": []
+ },
+ "holdout": {
+  "label": "reglas-holdout",
+  "fecha_eval": "2026-11-25T14:52:05",
+  "n_docs": 300,
+  "n_facturas": 231,
+  "deteccion": {
+   "accuracy": 0.9833,
+   "precision": 1.0,
+   "recall": 0.9784,
+   "matriz": {
+    "tp": 226,
+    "tn": 69,
+    "fn": 5
+   }
+  },
+  "tipo_documento_accuracy": 0.9833,
+  "campos": {
+   "emisor.nif": 0.9784,
+   "emisor.nombre": 0.9697,
+   "receptor.nif": 0.9784,
+   "numero": 0.9351,
+   "fecha": 0.9567,
+   "base_imponible": 0.9784,
+   "cuota_iva": 0.9784,
+   "total": 0.974,
+   "retencion_irpf": 0.9784,
+   "recargo_equivalencia": 0.9784,
+   "_todos_clave": 0.9177
+  },
+  "direccion_accuracy": 1.0,
+  "categoria_accuracy": 1.0,
+  "descuadre": {
+   "recall_manipuladas": 1.0,
+   "falsas_alarmas_limpias": 0.034,
+   "n_manipuladas": 20,
+   "n_limpias": 206
+  },
+  "revision": {
+   "tasa": 0.2121,
+   "errores_sin_revision": 0.0173,
+   "revision_innecesaria": 0.0606
+  },
+  "latencia_ms": {
+   "p50": 1.15,
+   "p95": 2.54
+  },
+  "por_layout": {
+   "email_texto": {
+    "docs": 102,
+    "todos_clave": 0.8922,
+    "campos_clave": 0.9412
+   },
+   "tabla_resumen": {
+    "docs": 129,
+    "todos_clave": 0.938,
+    "campos_clave": 0.9871
+   }
+  },
+  "confusion_categoria_top": []
+ },
+ "holdout2": {
+  "label": "reglas-holdout2",
+  "fecha_eval": "2026-11-25T14:52:06",
+  "n_docs": 200,
+  "n_facturas": 168,
+  "deteccion": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "matriz": {
+    "tp": 168,
+    "tn": 32
+   }
+  },
+  "tipo_documento_accuracy": 1.0,
+  "campos": {
+   "emisor.nif": 1.0,
+   "emisor.nombre": 0.9762,
+   "receptor.nif": 1.0,
+   "numero": 0.994,
+   "fecha": 0.994,
+   "base_imponible": 0.9464,
+   "cuota_iva": 1.0,
+   "total": 0.9821,
+   "retencion_irpf": 1.0,
+   "recargo_equivalencia": 1.0,
+   "_todos_clave": 0.9345
+  },
+  "direccion_accuracy": 1.0,
+  "categoria_accuracy": 1.0,
+  "descuadre": {
+   "recall_manipuladas": 1.0,
+   "falsas_alarmas_limpias": 0.1603,
+   "n_manipuladas": 12,
+   "n_limpias": 156
+  },
+  "revision": {
+   "tasa": 0.244,
+   "errores_sin_revision": 0.0,
+   "revision_innecesaria": 0.1429
+  },
+  "latencia_ms": {
+   "p50": 1.79,
+   "p95": 2.19
+  },
+  "por_layout": {
+   "marketplace": {
+    "docs": 95,
+    "todos_clave": 0.8842,
+    "campos_clave": 0.9754
+   },
+   "moderna": {
+    "docs": 73,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   }
+  },
+  "confusion_categoria_top": []
+ },
+ "pdf": {
+  "label": "reglas-pdf",
+  "fecha_eval": "2026-11-25T14:52:06",
+  "n_docs": 40,
+  "n_facturas": 30,
+  "deteccion": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "matriz": {
+    "tp": 30,
+    "tn": 10
+   }
+  },
+  "tipo_documento_accuracy": 1.0,
+  "campos": {
+   "emisor.nif": 1.0,
+   "emisor.nombre": 1.0,
+   "receptor.nif": 1.0,
+   "numero": 1.0,
+   "fecha": 1.0,
+   "base_imponible": 1.0,
+   "cuota_iva": 1.0,
+   "total": 1.0,
+   "retencion_irpf": 1.0,
+   "recargo_equivalencia": 1.0,
+   "_todos_clave": 1.0
+  },
+  "direccion_accuracy": 1.0,
+  "categoria_accuracy": 1.0,
+  "descuadre": {
+   "recall_manipuladas": 1.0,
+   "falsas_alarmas_limpias": 0.0,
+   "n_manipuladas": 2,
+   "n_limpias": 28
+  },
+  "revision": {
+   "tasa": 0.0667,
+   "errores_sin_revision": 0.0,
+   "revision_innecesaria": 0.0
+  },
+  "latencia_ms": {
+   "p50": 1.72,
+   "p95": 2.85
+  },
+  "por_layout": {
+   "catalan": {
+    "docs": 4,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "clasica": {
+    "docs": 3,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "compacta": {
+    "docs": 2,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "minuta": {
+    "docs": 3,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "multi_iva": {
+    "docs": 3,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "saas": {
+    "docs": 2,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "suministro": {
+    "docs": 4,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "ticket": {
+    "docs": 9,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   }
+  },
+  "confusion_categoria_top": [],
+  "latencia_ingesta_ms": {
+   "p50": 173.7,
+   "p95": 227.2
+  }
+ },
+ "png_ocr": {
+  "label": "reglas-png_ocr",
+  "fecha_eval": "2026-11-25T14:52:06",
+  "n_docs": 60,
+  "n_facturas": 45,
+  "deteccion": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "matriz": {
+    "tn": 15,
+    "tp": 45
+   }
+  },
+  "tipo_documento_accuracy": 0.9833,
+  "campos": {
+   "emisor.nif": 1.0,
+   "emisor.nombre": 0.9778,
+   "receptor.nif": 0.9556,
+   "numero": 0.9778,
+   "fecha": 1.0,
+   "base_imponible": 1.0,
+   "cuota_iva": 1.0,
+   "total": 0.9778,
+   "retencion_irpf": 1.0,
+   "recargo_equivalencia": 1.0,
+   "_todos_clave": 0.9556
+  },
+  "direccion_accuracy": 1.0,
+  "categoria_accuracy": 1.0,
+  "descuadre": {
+   "recall_manipuladas": 1.0,
+   "falsas_alarmas_limpias": 0.0682,
+   "n_manipuladas": 1,
+   "n_limpias": 44
+  },
+  "revision": {
+   "tasa": 0.1556,
+   "errores_sin_revision": 0.0,
+   "revision_innecesaria": 0.0889
+  },
+  "latencia_ms": {
+   "p50": 1.39,
+   "p95": 2.05
+  },
+  "por_layout": {
+   "catalan": {
+    "docs": 3,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "clasica": {
+    "docs": 4,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "compacta": {
+    "docs": 8,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "minuta": {
+    "docs": 5,
+    "todos_clave": 0.8,
+    "campos_clave": 0.9667
+   },
+   "multi_iva": {
+    "docs": 6,
+    "todos_clave": 0.8333,
+    "campos_clave": 0.9722
+   },
+   "saas": {
+    "docs": 8,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "suministro": {
+    "docs": 4,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "ticket": {
+    "docs": 7,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   }
+  },
+  "confusion_categoria_top": [],
+  "latencia_ingesta_ms": {
+   "p50": 478.4,
+   "p95": 1969.3
+  }
+ },
+ "png_ocr_fresco": {
+  "label": "reglas-png_ocr_fresco",
+  "fecha_eval": "2026-11-25T14:52:06",
+  "n_docs": 80,
+  "n_facturas": 59,
+  "deteccion": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "matriz": {
+    "tp": 59,
+    "tn": 21
+   }
+  },
+  "tipo_documento_accuracy": 1.0,
+  "campos": {
+   "emisor.nif": 1.0,
+   "emisor.nombre": 0.9831,
+   "receptor.nif": 1.0,
+   "numero": 0.9831,
+   "fecha": 0.9831,
+   "base_imponible": 0.9831,
+   "cuota_iva": 0.9661,
+   "total": 1.0,
+   "retencion_irpf": 1.0,
+   "recargo_equivalencia": 1.0,
+   "_todos_clave": 0.9322
+  },
+  "direccion_accuracy": 1.0,
+  "categoria_accuracy": 1.0,
+  "descuadre": {
+   "recall_manipuladas": 1.0,
+   "falsas_alarmas_limpias": 0.0755,
+   "n_manipuladas": 6,
+   "n_limpias": 53
+  },
+  "revision": {
+   "tasa": 0.1864,
+   "errores_sin_revision": 0.0169,
+   "revision_innecesaria": 0.0339
+  },
+  "latencia_ms": {
+   "p50": 1.41,
+   "p95": 2.09
+  },
+  "por_layout": {
+   "catalan": {
+    "docs": 11,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "clasica": {
+    "docs": 8,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "compacta": {
+    "docs": 4,
+    "todos_clave": 0.75,
+    "campos_clave": 0.9167
+   },
+   "minuta": {
+    "docs": 5,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "multi_iva": {
+    "docs": 10,
+    "todos_clave": 0.9,
+    "campos_clave": 0.9833
+   },
+   "saas": {
+    "docs": 4,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "suministro": {
+    "docs": 11,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "ticket": {
+    "docs": 6,
+    "todos_clave": 0.6667,
+    "campos_clave": 0.9444
+   }
+  },
+  "confusion_categoria_top": [],
+  "latencia_ingesta_ms": {
+   "p50": 492.6,
+   "p95": 1606.4
+  }
+ },
+ "jpg_ciego": {
+  "label": "reglas-jpg_ciego",
+  "fecha_eval": "2026-11-25T14:52:06",
+  "n_docs": 80,
+  "n_facturas": 63,
+  "deteccion": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "matriz": {
+    "tp": 63,
+    "tn": 17
+   }
+  },
+  "tipo_documento_accuracy": 0.9875,
+  "campos": {
+   "emisor.nif": 0.9524,
+   "emisor.nombre": 0.8889,
+   "receptor.nif": 0.9365,
+   "numero": 0.9524,
+   "fecha": 1.0,
+   "base_imponible": 1.0,
+   "cuota_iva": 0.9683,
+   "total": 0.9841,
+   "retencion_irpf": 1.0,
+   "recargo_equivalencia": 0.9841,
+   "_todos_clave": 0.8571
+  },
+  "direccion_accuracy": 1.0,
+  "categoria_accuracy": 1.0,
+  "descuadre": {
+   "recall_manipuladas": 1.0,
+   "falsas_alarmas_limpias": 0.1034,
+   "n_manipuladas": 5,
+   "n_limpias": 58
+  },
+  "revision": {
+   "tasa": 0.2857,
+   "errores_sin_revision": 0.0,
+   "revision_innecesaria": 0.0794
+  },
+  "latencia_ms": {
+   "p50": 1.49,
+   "p95": 1.95
+  },
+  "por_layout": {
+   "catalan": {
+    "docs": 12,
+    "todos_clave": 0.75,
+    "campos_clave": 0.9583
+   },
+   "clasica": {
+    "docs": 8,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "compacta": {
+    "docs": 10,
+    "todos_clave": 0.8,
+    "campos_clave": 0.9667
+   },
+   "minuta": {
+    "docs": 8,
+    "todos_clave": 0.75,
+    "campos_clave": 0.9583
+   },
+   "multi_iva": {
+    "docs": 5,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "saas": {
+    "docs": 6,
+    "todos_clave": 0.8333,
+    "campos_clave": 0.9722
+   },
+   "suministro": {
+    "docs": 7,
+    "todos_clave": 1.0,
+    "campos_clave": 1.0
+   },
+   "ticket": {
+    "docs": 7,
+    "todos_clave": 0.8571,
+    "campos_clave": 0.9762
+   }
+  },
+  "confusion_categoria_top": [],
+  "latencia_ingesta_ms": {
+   "p50": 274.0,
+   "p95": 748.0
+  }
+ }
+}

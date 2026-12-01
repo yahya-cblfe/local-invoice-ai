@@ -1,0 +1,123 @@
+{
+ "label": "lora-llm-holdout",
+ "fecha_eval": "2026-11-25T09:18:09",
+ "n_docs": 150,
+ "n_facturas": 119,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 31,
+   "tp": 119
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 0.9916,
+  "emisor.nombre": 0.9916,
+  "receptor.nif": 0.9916,
+  "numero": 1.0,
+  "fecha": 0.9916,
+  "base_imponible": 0.9916,
+  "cuota_iva": 0.9748,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9496
+ },
+ "direccion_accuracy": 0.9916,
+ "categoria_accuracy": 0.9897,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0556,
+  "n_manipuladas": 11,
+  "n_limpias": 108
+ },
+ "revision": {
+  "tasa": 0.1849,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0504
+ },
+ "latencia_ms": {
+  "p50": 0.67,
+  "p95": 1.46
+ },
+ "por_layout": {
+  "email_texto": {
+   "docs": 57,
+   "todos_clave": 0.9474,
+   "campos_clave": 0.9912
+  },
+  "tabla_resumen": {
+   "docs": 62,
+   "todos_clave": 0.9516,
+   "campos_clave": 0.9919
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "publicidad_marketing",
+   "pred": "ingreso",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "holdout-4-00104",
+   "layout": "email_texto",
+   "campo": "emisor.nif",
+   "pred": "B55617708",
+   "real": "35203070Y"
+  },
+  {
+   "id": "holdout-4-00104",
+   "layout": "email_texto",
+   "campo": "emisor.nombre",
+   "pred": "Penyes Solutions SL",
+   "real": "Irene Pujol Castro"
+  },
+  {
+   "id": "holdout-4-00104",
+   "layout": "email_texto",
+   "campo": "receptor.nif",
+   "pred": "35203070Y",
+   "real": "B55617708"
+  },
+  {
+   "id": "holdout-4-00083",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 68.0,
+   "real": 113.83
+  },
+  {
+   "id": "holdout-4-00007",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": "2026-02-15",
+   "real": "2026-02-18"
+  },
+  {
+   "id": "holdout-4-00120",
+   "layout": "tabla_resumen",
+   "campo": "base_imponible",
+   "pred": 319.66,
+   "real": 351.66
+  },
+  {
+   "id": "holdout-4-00103",
+   "layout": "tabla_resumen",
+   "campo": "cuota_iva",
+   "pred": 20.58,
+   "real": 0.0
+  },
+  {
+   "id": "holdout-4-00042",
+   "layout": "tabla_resumen",
+   "campo": "cuota_iva",
+   "pred": 43.91,
+   "real": 0.0
+  }
+ ]
+}

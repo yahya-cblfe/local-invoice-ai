@@ -1,0 +1,119 @@
+{
+ "label": "lora-hibrido-eval_png",
+ "fecha_eval": "2026-11-25T09:18:09",
+ "n_docs": 60,
+ "n_facturas": 45,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 15,
+   "tp": 45
+  }
+ },
+ "tipo_documento_accuracy": 0.9833,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.9778,
+  "receptor.nif": 0.9556,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 0.9778,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9778
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0227,
+  "n_manipuladas": 1,
+  "n_limpias": 44
+ },
+ "revision": {
+  "tasa": 0.1333,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0889
+ },
+ "latencia_ms": {
+  "p50": 0.87,
+  "p95": 1.3
+ },
+ "por_layout": {
+  "catalan": {
+   "docs": 3,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "clasica": {
+   "docs": 4,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "compacta": {
+   "docs": 8,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "minuta": {
+   "docs": 5,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "multi_iva": {
+   "docs": 6,
+   "todos_clave": 0.8333,
+   "campos_clave": 0.9722
+  },
+  "saas": {
+   "docs": 8,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "suministro": {
+   "docs": 4,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket": {
+   "docs": 7,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "test-21-00037.png",
+   "layout": "compacta",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B84436310"
+  },
+  {
+   "id": "test-21-00053.png",
+   "layout": "compacta",
+   "campo": "emisor.nombre",
+   "pred": "Hosting Brisa-S.L.U.",
+   "real": "Hosting Brisa S.L.U."
+  },
+  {
+   "id": "test-21-00053.png",
+   "layout": "compacta",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "39116971C"
+  },
+  {
+   "id": "test-21-00036.png",
+   "layout": "multi_iva",
+   "campo": "total",
+   "pred": 402.08,
+   "real": 4402.08
+  }
+ ]
+}

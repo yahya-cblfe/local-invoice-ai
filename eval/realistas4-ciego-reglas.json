@@ -1,0 +1,154 @@
+{
+ "label": "realistas4-ciego-reglas",
+ "fecha_eval": "2026-11-25T13:52:45",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 8,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.875,
+  "receptor.nif": 1.0,
+  "numero": 0.875,
+  "fecha": 0.875,
+  "base_imponible": 0.875,
+  "cuota_iva": 0.875,
+  "total": 0.875,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.75
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.4286,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.375,
+  "n_manipuladas": 0,
+  "n_limpias": 8
+ },
+ "revision": {
+  "tasa": 0.375,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.125
+ },
+ "latencia_ms": {
+  "p50": 1.51,
+  "p95": 2.23
+ },
+ "por_layout": {
+  "catalan_data_llarga": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "dos_columnas": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_iban": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "euro_prefijo": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "inversion_sujeto_pasivo": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "marketplace_pedido": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ocr_taller": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "ticket_parking": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.3333
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "servicios_profesionales",
+   "pred": "otros_gastos",
+   "n": 1
+  },
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "servicios_bancarios",
+   "n": 1
+  },
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "transporte_mensajeria",
+   "n": 1
+  },
+  {
+   "real": "equipos_informaticos",
+   "pred": "publicidad_marketing",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real4-01-dos_columnas",
+   "layout": "dos_columnas",
+   "campo": "emisor.nombre",
+   "pred": "Taller Gràfic Empordà, S.L.",
+   "real": "Laia Vidal Ferrer"
+  },
+  {
+   "id": "real4-05-ticket_parking",
+   "layout": "ticket_parking",
+   "campo": "numero",
+   "pred": null,
+   "real": "T-17-2611-004512"
+  },
+  {
+   "id": "real4-05-ticket_parking",
+   "layout": "ticket_parking",
+   "campo": "base_imponible",
+   "pred": 0.46,
+   "real": 2.64
+  },
+  {
+   "id": "real4-05-ticket_parking",
+   "layout": "ticket_parking",
+   "campo": "cuota_iva",
+   "pred": 0.1,
+   "real": 0.56
+  },
+  {
+   "id": "real4-05-ticket_parking",
+   "layout": "ticket_parking",
+   "campo": "total",
+   "pred": 0.56,
+   "real": 3.2
+  },
+  {
+   "id": "real4-09-ocr_taller",
+   "layout": "ocr_taller",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-11-20"
+  }
+ ]
+}

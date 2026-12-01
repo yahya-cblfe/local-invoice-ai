@@ -1,0 +1,26 @@
+{
+ "facturae": {
+  "facturas": 820,
+  "todos_los_campos": 1.0,
+  "revision": 0.0,
+  "fallos": []
+ },
+ "ubl": {
+  "facturas": 807,
+  "todos_los_campos": 1.0,
+  "revision": 0.0,
+  "fallos": []
+ },
+ "cii": {
+  "facturas": 693,
+  "todos_los_campos": 1.0,
+  "revision": 0.0,
+  "fallos": []
+ },
+ "facturx_pdf": {
+  "facturas": 140,
+  "todos_los_campos": 1.0,
+  "revision": 0.0,
+  "fallos": []
+ }
+}

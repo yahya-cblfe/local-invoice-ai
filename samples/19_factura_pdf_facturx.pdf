@@ -1,0 +1,120 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+/Names 10 0 R
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 434
+>>
+stream
+GatU.9l%U2&A@rkhPHmaO4hci'75WUWK7mPCJVJDh9)$/g3aV4pK^K(/T!c:/BhO7hg=t65k_I`hrVXI@BsEO*9n84N!316;"\XpI=7@`T*Qo:IiYUX'um9cdIq:>3/li.Rim^q:iB2)^QG*@Y"1'>2B$pJ@?mHWPO#*IL6,=XNp(jA0S4TWY`+!#ORO:2\o(R5?Wd?R\brJ;%-D;?bBm!oN@ohq-S@nW;oZFp*I5UVdTYZ3S0j1h0">d%D^R?eN%Sk'g$%uoRgKOE0Qiga:h?(S7@b2C2WJJ0U`XJdb]AFf]kK7cAgYpYU\+M.+6go2&uFHUG?Nq8%"YY+_SN5XJlUBEXfGu_+!q.#m7%aae1!%6hC\3)@o>hO+W_A9[[WLM44;;4&FSmnUeQ9]b^3jnBl/l!2j0);FX]3JB3j_L!iskY*r~>
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/Author (anonymous)
+/CreationDate (D\07220261125190746\05301\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261125190746\05301\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (untitled)
+/Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Type /EmbeddedFile
+/Length 2756
+>>
+stream
+<?xml version="1.0" encoding="UTF-8"?><rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100" xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100" xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"><rsm:ExchangedDocumentContext><ram:GuidelineSpecifiedDocumentContextParameter><ram:ID>urn:cen.eu:en16931:2017</ram:ID></ram:GuidelineSpecifiedDocumentContextParameter></rsm:ExchangedDocumentContext><rsm:ExchangedDocument><ram:ID>FA-2026-00912</ram:ID><ram:TypeCode>380</ram:TypeCode><ram:IssueDateTime><udt:DateTimeString format="102">20261120</udt:DateTimeString></ram:IssueDateTime></rsm:ExchangedDocument><rsm:SupplyChainTradeTransaction><ram:IncludedSupplyChainTradeLineItem><ram:AssociatedDocumentLineDocument><ram:LineID>1</ram:LineID></ram:AssociatedDocumentLineDocument><ram:SpecifiedTradeProduct><ram:Name>Papier recycl√© A4 80 g (40 ramettes)</ram:Name></ram:SpecifiedTradeProduct><ram:SpecifiedLineTradeSettlement><ram:SpecifiedTradeSettlementLineMonetarySummation><ram:LineTotalAmount>640.00</ram:LineTotalAmount></ram:SpecifiedTradeSettlementLineMonetarySummation></ram:SpecifiedLineTradeSettlement></ram:IncludedSupplyChainTradeLineItem><ram:ApplicableHeaderTradeAgreement><ram:SellerTradeParty><ram:Name>Papeterie Lumi√®re SARL</ram:Name><ram:PostalTradeAddress><ram:CountryID>ES</ram:CountryID></ram:PostalTradeAddress><ram:SpecifiedTaxRegistration><ram:ID schemeID="VA">FR83404833048</ram:ID></ram:SpecifiedTaxRegistration></ram:SellerTradeParty><ram:BuyerTradeParty><ram:Name>Serveis Digitals Tramuntana S.L.</ram:Name><ram:PostalTradeAddress><ram:CountryID>ES</ram:CountryID></ram:PostalTradeAddress><ram:SpecifiedTaxRegistration><ram:ID schemeID="VA">ESB17345679</ram:ID></ram:SpecifiedTaxRegistration></ram:BuyerTradeParty></ram:ApplicableHeaderTradeAgreement><ram:ApplicableHeaderTradeDelivery/><ram:ApplicableHeaderTradeSettlement><ram:InvoiceCurrencyCode>EUR</ram:InvoiceCurrencyCode><ram:ApplicableTradeTax><ram:CalculatedAmount>0.00</ram:CalculatedAmount><ram:TypeCode>VAT</ram:TypeCode><ram:BasisAmount>640.00</ram:BasisAmount><ram:CategoryCode>E</ram:CategoryCode><ram:RateApplicablePercent>0.00</ram:RateApplicablePercent></ram:ApplicableTradeTax><ram:SpecifiedTradeSettlementHeaderMonetarySummation><ram:LineTotalAmount>640.00</ram:LineTotalAmount><ram:TaxBasisTotalAmount>640.00</ram:TaxBasisTotalAmount><ram:TaxTotalAmount currencyID="EUR">0.00</ram:TaxTotalAmount><ram:GrandTotalAmount>640.00</ram:GrandTotalAmount><ram:DuePayableAmount>640.00</ram:DuePayableAmount></ram:SpecifiedTradeSettlementHeaderMonetarySummation></ram:ApplicableHeaderTradeSettlement></rsm:SupplyChainTradeTransaction></rsm:CrossIndustryInvoice>
+endstream
+endobj
+9 0 obj
+<<
+/Type /Filespec
+/F (factur\055x\056xml)
+/EF <<
+/F 8 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/EmbeddedFiles 11 0 R
+>>
+endobj
+11 0 obj
+<<
+/Names [ (factur\055x\056xml) 9 0 R ]
+>>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000097 00000 n 
+0000000156 00000 n 
+0000000355 00000 n 
+0000000880 00000 n 
+0000000911 00000 n 
+0000001018 00000 n 
+0000001307 00000 n 
+0000004135 00000 n 
+0000004215 00000 n 
+0000004259 00000 n 
+trailer
+<<
+/Size 12
+/Root 1 0 R
+/Info 7 0 R
+/ID [ <b7b674119dbc98a1f37f840dcced66a0> <b7b674119dbc98a1f37f840dcced66a0> ]
+>>
+startxref
+4319
+%%EOF

@@ -1,0 +1,8 @@
+{
+ "lotes": 200,
+ "facturas": 996,
+ "lotes_partidos_exactamente": 1.0,
+ "facturas_todos_clave": 1.0,
+ "lotes_mal_partidos": [],
+ "fallos": []
+}

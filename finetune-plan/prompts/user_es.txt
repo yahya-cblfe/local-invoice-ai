@@ -1,0 +1,6 @@
+Extrae los campos de esta factura.
+
+Documento:
+---
+{document}
+---

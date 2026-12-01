@@ -1,0 +1,165 @@
+{
+ "label": "v1-reales-llm-realistas8",
+ "fecha_eval": "2026-11-26T00:40:29",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 2,
+   "tp": 8
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.375,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 0.625,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 0.875,
+  "_todos_clave": 0.625
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.625,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.5,
+  "n_manipuladas": 0,
+  "n_limpias": 8
+ },
+ "revision": {
+  "tasa": 0.5,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.125
+ },
+ "latencia_ms": {
+  "p50": 1.51,
+  "p95": 2.01
+ },
+ "por_layout": {
+  "anticipo_descontado": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "dos_monedas": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ecotasa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "pago_parcial": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saldo_anterior": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "ticket_propina": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "total_arriba": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "totales_por_linea_iva_incl": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "otros_gastos",
+   "n": 2
+  },
+  {
+   "real": "equipos_informaticos",
+   "pred": "material_oficina",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real8-09-total_arriba",
+   "layout": "total_arriba",
+   "campo": "emisor.nombre",
+   "pred": "Mantenedors Informàtics de l'Empordà S.L.",
+   "real": "Manteniments Informàtics de l'Empordà, S.L."
+  },
+  {
+   "id": "real8-04-ticket_propina",
+   "layout": "ticket_propina",
+   "campo": "emisor.nombre",
+   "pred": "Restaurante El Port de la Selva S.L.",
+   "real": "Restaurant El Port de la Selva, S.L."
+  },
+  {
+   "id": "real8-04-ticket_propina",
+   "layout": "ticket_propina",
+   "campo": "total",
+   "pred": 49.0,
+   "real": 44.0
+  },
+  {
+   "id": "real8-03-dos_monedas",
+   "layout": "dos_monedas",
+   "campo": "recargo_equivalencia",
+   "pred": 130.68,
+   "real": 0.0
+  },
+  {
+   "id": "real8-02-saldo_anterior",
+   "layout": "saldo_anterior",
+   "campo": "emisor.nombre",
+   "pred": "Telefónica Nord S.A.",
+   "real": "Telecom Nord, S.A."
+  },
+  {
+   "id": "real8-02-saldo_anterior",
+   "layout": "saldo_anterior",
+   "campo": "total",
+   "pred": 90.5,
+   "real": 60.5
+  },
+  {
+   "id": "real8-05-pago_parcial",
+   "layout": "pago_parcial",
+   "campo": "emisor.nombre",
+   "pred": "Vidres Miralls Figueres S.L.",
+   "real": "Vidres i Miralls Figueres, S.L."
+  },
+  {
+   "id": "real8-01-anticipo_descontado",
+   "layout": "anticipo_descontado",
+   "campo": "emisor.nombre",
+   "pred": "Fustería Benista Pal, S.L.",
+   "real": "Fusteria Ebenista Pals, S.L."
+  },
+  {
+   "id": "real8-01-anticipo_descontado",
+   "layout": "anticipo_descontado",
+   "campo": "total",
+   "pred": 710.0,
+   "real": 1210.0
+  }
+ ]
+}

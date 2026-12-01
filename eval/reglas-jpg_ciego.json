@@ -1,0 +1,242 @@
+{
+ "label": "reglas-jpg_ciego",
+ "fecha_eval": "2026-11-25T14:52:06",
+ "n_docs": 80,
+ "n_facturas": 63,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 63,
+   "tn": 17
+  }
+ },
+ "tipo_documento_accuracy": 0.9875,
+ "campos": {
+  "emisor.nif": 0.9524,
+  "emisor.nombre": 0.8889,
+  "receptor.nif": 0.9365,
+  "numero": 0.9524,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 0.9683,
+  "total": 0.9841,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 0.9841,
+  "_todos_clave": 0.8571
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.1034,
+  "n_manipuladas": 5,
+  "n_limpias": 58
+ },
+ "revision": {
+  "tasa": 0.2857,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0794
+ },
+ "latencia_ms": {
+  "p50": 1.49,
+  "p95": 1.95
+ },
+ "por_layout": {
+  "catalan": {
+   "docs": 12,
+   "todos_clave": 0.75,
+   "campos_clave": 0.9583
+  },
+  "clasica": {
+   "docs": 8,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "compacta": {
+   "docs": 10,
+   "todos_clave": 0.8,
+   "campos_clave": 0.9667
+  },
+  "minuta": {
+   "docs": 8,
+   "todos_clave": 0.75,
+   "campos_clave": 0.9583
+  },
+  "multi_iva": {
+   "docs": 5,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas": {
+   "docs": 6,
+   "todos_clave": 0.8333,
+   "campos_clave": 0.9722
+  },
+  "suministro": {
+   "docs": 7,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket": {
+   "docs": 7,
+   "todos_clave": 0.8571,
+   "campos_clave": 0.9762
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "test-29-00005.jpg",
+   "layout": "catalan",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "27552195N"
+  },
+  {
+   "id": "test-29-00009.jpg",
+   "layout": "clasica",
+   "campo": "emisor.nombre",
+   "pred": "Lavandería.Delta S,L.",
+   "real": "Lavandería Delta S.L."
+  },
+  {
+   "id": "test-29-00011.jpg",
+   "layout": "compacta",
+   "campo": "emisor.nombre",
+   "pred": "A-0898 | 7 de septiembre de 2025",
+   "real": "Cloud Nord S.L."
+  },
+  {
+   "id": "test-29-00014.jpg",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "69330547Z"
+  },
+  {
+   "id": "test-29-00015.jpg",
+   "layout": "ticket",
+   "campo": "numero",
+   "pred": "T9",
+   "real": "T9-110668"
+  },
+  {
+   "id": "test-29-00016.jpg",
+   "layout": "clasica",
+   "campo": "receptor.nif",
+   "pred": "60646637E",
+   "real": "60646637F"
+  },
+  {
+   "id": "test-29-00023.jpg",
+   "layout": "saas",
+   "campo": "emisor.nombre",
+   "pred": "Fibra Cap de'Creus SL",
+   "real": "Fibra Cap de Creus SL"
+  },
+  {
+   "id": "test-29-00025.jpg",
+   "layout": "minuta",
+   "campo": "numero",
+   "pred": null,
+   "real": "A-1860"
+  },
+  {
+   "id": "test-29-00032.jpg",
+   "layout": "compacta",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "X6093151Z"
+  },
+  {
+   "id": "test-29-00032.jpg",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": null,
+   "real": "2025/1437"
+  },
+  {
+   "id": "test-29-00035.jpg",
+   "layout": "compacta",
+   "campo": "emisor.nombre",
+   "pred": "rectificada: A-1286",
+   "real": "Hosting Castell S.Coop."
+  },
+  {
+   "id": "test-29-00048.jpg",
+   "layout": "compacta",
+   "campo": "total",
+   "pred": 826.92,
+   "real": 6826.92
+  },
+  {
+   "id": "test-29-00051.jpg",
+   "layout": "compacta",
+   "campo": "emisor.nombre",
+   "pred": "Péaje AP=7 x1 9,69",
+   "real": "Carburantes Canigó S.Coop."
+  },
+  {
+   "id": "test-29-00054.jpg",
+   "layout": "compacta",
+   "campo": "emisor.nombre",
+   "pred": "Envío paquete urgente 24h x1 20,02 EUR",
+   "real": "Mensajería Sant Pere Express S.L."
+  },
+  {
+   "id": "test-29-00062.jpg",
+   "layout": "catalan",
+   "campo": "cuota_iva",
+   "pred": 25.15,
+   "real": 25.92
+  },
+  {
+   "id": "test-29-00062.jpg",
+   "layout": "catalan",
+   "campo": "recargo_equivalencia",
+   "pred": 717.0,
+   "real": 0.0
+  },
+  {
+   "id": "test-29-00066.jpg",
+   "layout": "saas",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "78165907Q"
+  },
+  {
+   "id": "test-29-00072.jpg",
+   "layout": "saas",
+   "campo": "emisor.nombre",
+   "pred": "Costa Brava.Telecom S.L.",
+   "real": "Costa Brava Telecom S.L."
+  },
+  {
+   "id": "test-29-00072.jpg",
+   "layout": "saas",
+   "campo": "cuota_iva",
+   "pred": 711.0,
+   "real": 16.71
+  },
+  {
+   "id": "test-29-00074.jpg",
+   "layout": "catalan",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "Q1975378I"
+  },
+  {
+   "id": "test-29-00078.jpg",
+   "layout": "minuta",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "Y5991799Z"
+  }
+ ],
+ "latencia_ingesta_ms": {
+  "p50": 274.0,
+  "p95": 748.0
+ }
+}

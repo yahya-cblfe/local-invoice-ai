@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/factura-extraccion.schema.json",
+  "title": "FacturaExtraida",
+  "description": "Strict invoice extraction target. Amounts are canonical decimal strings with a dot and two digits. nif is the issuer tax id, with country prefix. tipo_iva is null when desglose_iva has more than one rate. Dates are ISO. Key order is not significant for evaluation; training targets use sorted keys.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "emisor",
+    "nif",
+    "receptor",
+    "fecha",
+    "numero",
+    "base_imponible",
+    "tipo_iva",
+    "cuota_iva",
+    "desglose_iva",
+    "recargo_equivalencia",
+    "irpf",
+    "total",
+    "moneda",
+    "lineas",
+    "categoria_gasto"
+  ],
+  "properties": {
+    "emisor": { "$ref": "#/$defs/emisor" },
+    "nif": { "$ref": "#/$defs/taxId" },
+    "receptor": { "$ref": "#/$defs/receptor" },
+    "fecha": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "numero": { "type": "string", "minLength": 1, "maxLength": 40 },
+    "base_imponible": { "$ref": "#/$defs/money" },
+    "tipo_iva": { "oneOf": [{ "$ref": "#/$defs/rate" }, { "type": "null" }] },
+    "cuota_iva": { "$ref": "#/$defs/money" },
+    "desglose_iva": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": { "$ref": "#/$defs/ivaRow" }
+    },
+    "recargo_equivalencia": { "$ref": "#/$defs/money" },
+    "irpf": { "$ref": "#/$defs/retencion" },
+    "total": { "$ref": "#/$defs/money" },
+    "moneda": { "type": "string", "enum": ["EUR", "GBP"] },
+    "lineas": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": { "$ref": "#/$defs/linea" }
+    },
+    "categoria_gasto": { "$ref": "#/$defs/categoria" }
+  },
+  "$defs": {
+    "money": { "type": "string", "pattern": "^-?(?:0|[1-9]\\d*)\\.\\d{2}$" },
+    "rate": { "type": "string", "pattern": "^(?:0|[1-9]\\d*)\\.\\d{2}$" },
+    "taxId": { "type": "string", "pattern": "^(ES|PT|FR|IT|DE|GB|IE)[A-Z0-9]+$" },
+    "categoria": {
+      "type": "string",
+      "enum": [
+        "servicios_profesionales",
+        "software",
+        "telecomunicaciones",
+        "suministros",
+        "alquiler",
+        "transporte",
+        "restauracion",
+        "viajes",
+        "marketing",
+        "formacion",
+        "seguros",
+        "material_oficina",
+        "reparaciones",
+        "mercaderias",
+        "sanidad",
+        "otro"
+      ]
+    },
+    "emisor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nombre", "direccion"],
+      "properties": {
+        "nombre": { "type": "string", "minLength": 1 },
+        "direccion": { "type": "string", "minLength": 1 }
+      }
+    },
+    "receptor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nombre", "nif", "direccion"],
+      "properties": {
+        "nombre": { "type": ["string", "null"] },
+        "nif": { "oneOf": [{ "$ref": "#/$defs/taxId" }, { "type": "null" }] },
+        "direccion": { "type": ["string", "null"] }
+      }
+    },
+    "ivaRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tipo", "base", "cuota", "recargo_tipo", "recargo_cuota"],
+      "properties": {
+        "tipo": { "$ref": "#/$defs/rate" },
+        "base": { "$ref": "#/$defs/money" },
+        "cuota": { "$ref": "#/$defs/money" },
+        "recargo_tipo": { "$ref": "#/$defs/rate" },
+        "recargo_cuota": { "$ref": "#/$defs/money" }
+      }
+    },
+    "retencion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["impuesto", "tipo", "cuota"],
+      "properties": {
+        "impuesto": { "type": ["string", "null"], "enum": ["IRPF", "IRS", "ritenuta", null] },
+        "tipo": { "$ref": "#/$defs/rate" },
+        "cuota": { "$ref": "#/$defs/money" }
+      }
+    },
+    "linea": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["descripcion", "cantidad", "precio_unitario", "descuento_pct", "tipo_iva", "base"],
+      "properties": {
+        "descripcion": { "type": "string", "minLength": 1 },
+        "cantidad": { "$ref": "#/$defs/money" },
+        "precio_unitario": { "$ref": "#/$defs/money" },
+        "descuento_pct": { "$ref": "#/$defs/rate" },
+        "tipo_iva": { "$ref": "#/$defs/rate" },
+        "base": { "$ref": "#/$defs/money" }
+      }
+    }
+  }
+}

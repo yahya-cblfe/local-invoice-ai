@@ -1,0 +1,215 @@
+{
+ "label": "realistas_jpg2-ciego-reglas",
+ "fecha_eval": "2026-11-25T14:20:55",
+ "n_docs": 20,
+ "n_facturas": 16,
+ "deteccion": {
+  "accuracy": 0.95,
+  "precision": 0.9412,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 16,
+   "tn": 3,
+   "fp": 1
+  }
+ },
+ "tipo_documento_accuracy": 0.95,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.8125,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 0.8125,
+  "cuota_iva": 0.8125,
+  "total": 0.9375,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 0.9375,
+  "_todos_clave": 0.8125
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.9333,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.125,
+  "n_manipuladas": 0,
+  "n_limpias": 16
+ },
+ "revision": {
+  "tasa": 0.3125,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.125
+ },
+ "latencia_ms": {
+  "p50": 1.23,
+  "p95": 7.47
+ },
+ "por_layout": {
+  "alquiler_maquinaria_fianza": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "cif_en_pie": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "cliente_primero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "descuento_global": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "devolucion_en_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_particular": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "euros_enteros_letras": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gas_catala": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "llibreria_4_21": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "muchos_numeros": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "proveedor_frances": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_cadena_tpv": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "totales_por_linea": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.5
+  },
+  "transportista_irpf1": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "tres_tipos_re": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "vencimiento_primero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "compras_mercaderias",
+   "pred": "servicios_bancarios",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real6-01-llibreria_4_21.jpg",
+   "layout": "llibreria_4_21",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 23.51
+  },
+  {
+   "id": "real6-01-llibreria_4_21.jpg",
+   "layout": "llibreria_4_21",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 1.99
+  },
+  {
+   "id": "real6-05-transportista_irpf1.jpg",
+   "layout": "transportista_irpf1",
+   "campo": "emisor.nombre",
+   "pred": "TRANSPORTS MARC RÓCA",
+   "real": "Marc Roca Batlle"
+  },
+  {
+   "id": "real7-05-devolucion_en_linea.jpg",
+   "layout": "devolucion_en_linea",
+   "campo": "emisor.nombre",
+   "pred": "PGD-26-2290 17/11/2026",
+   "real": "Paper Girona Distribucions, S.L."
+  },
+  {
+   "id": "real7-06-tres_tipos_re.jpg",
+   "layout": "tres_tipos_re",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 600.0
+  },
+  {
+   "id": "real7-06-tres_tipos_re.jpg",
+   "layout": "tres_tipos_re",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 87.0
+  },
+  {
+   "id": "real7-06-tres_tipos_re.jpg",
+   "layout": "tres_tipos_re",
+   "campo": "recargo_equivalencia",
+   "pred": 0.0,
+   "real": 18.9
+  },
+  {
+   "id": "real7-10-totales_por_linea.jpg",
+   "layout": "totales_por_linea",
+   "campo": "emisor.nombre",
+   "pred": "ESTUDI CREATIU-ROSES, S.L.",
+   "real": "Estudi Creatiu Roses, S.L."
+  },
+  {
+   "id": "real7-10-totales_por_linea.jpg",
+   "layout": "totales_por_linea",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 520.0
+  },
+  {
+   "id": "real7-10-totales_por_linea.jpg",
+   "layout": "totales_por_linea",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 109.2
+  },
+  {
+   "id": "real7-10-totales_por_linea.jpg",
+   "layout": "totales_por_linea",
+   "campo": "total",
+   "pred": null,
+   "real": 629.2
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "label": "base-zeroshot-hibrido-holdout2",
+ "fecha_eval": "2026-11-25T09:18:15",
+ "n_docs": 60,
+ "n_facturas": 48,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 12,
+   "tp": 48
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.9792,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 0.9375,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9375
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.1333,
+  "n_manipuladas": 3,
+  "n_limpias": 45
+ },
+ "revision": {
+  "tasa": 0.2292,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.125
+ },
+ "latencia_ms": {
+  "p50": 1.13,
+  "p95": 1.38
+ },
+ "por_layout": {
+  "marketplace": {
+   "docs": 30,
+   "todos_clave": 0.9,
+   "campos_clave": 0.9833
+  },
+  "moderna": {
+   "docs": 18,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "holdout2-5-00001",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 11.28,
+   "real": 32.28
+  },
+  {
+   "id": "holdout2-5-00014",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 262.46,
+   "real": 216.91
+  },
+  {
+   "id": "holdout2-5-00018",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 265.65,
+   "real": 241.5
+  },
+  {
+   "id": "holdout2-5-00013",
+   "layout": "moderna",
+   "campo": "emisor.nombre",
+   "pred": "Pirineu Comercial S.Coop.",
+   "real": "Laura Navarro Ortega"
+  }
+ ]
+}

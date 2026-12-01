@@ -1,0 +1,32 @@
+[
+ {
+  "paginas": "1",
+  "numero": "GC-2026-118734",
+  "fecha": "2026-11-01",
+  "total": 35.09,
+  "emisor": {
+   "nombre": "Gestiona Cloud, S.L.",
+   "nif": "B66550195"
+  }
+ },
+ {
+  "paginas": "2-3",
+  "numero": "MC-26-07781",
+  "fecha": "2026-11-12",
+  "total": 544.5,
+  "emisor": {
+   "nombre": "Materials de Construcció Roses, S.L.",
+   "nif": "B17774522"
+  }
+ },
+ {
+  "paginas": "4",
+  "numero": "F-26/0441",
+  "fecha": "2026-11-03",
+  "total": 102.85,
+  "emisor": {
+   "nombre": "Ferreteria La Bisbal, S.L.",
+   "nif": "B17255068"
+  }
+ }
+]

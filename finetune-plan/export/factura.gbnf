@@ -1,0 +1,33 @@
+# llama.cpp grammar for the sorted-key invoice object.
+# Training targets are json.dumps(..., sort_keys=True, separators=(",", ":")).
+# Whitespace is allowed so a pretty-printed object still matches.
+# String contents are not semantically checked; schema_tools.py does that.
+
+ws ::= [ \t\n]*
+hex ::= [0-9a-fA-F]
+string ::= "\"" ([^"\\] | "\\" (["\\/bfnrt] | "u" hex hex hex hex))* "\""
+# Longer alternative first. A single-digit alternative first would commit to
+# one digit and then fail the decimal point on "10.00" in a PEG grammar.
+uinteger ::= [1-9] [0-9]* | [0-9]
+money ::= "\"" "-"? uinteger "." [0-9] [0-9] "\""
+unsigned_money ::= "\"" uinteger "." [0-9] [0-9] "\""
+rate ::= "\"" uinteger "." [0-9] [0-9] "\""
+date ::= "\"" [0-9] [0-9] [0-9] [0-9] "-" [0-9] [0-9] "-" [0-9] [0-9] "\""
+null ::= "null"
+tax_id ::= "\"" ("ES" | "PT" | "FR" | "IT" | "DE" | "GB" | "IE") [A-Z0-9]+ "\""
+
+categoria ::= "\"servicios_profesionales\"" | "\"software\"" | "\"telecomunicaciones\"" | "\"suministros\"" | "\"alquiler\"" | "\"transporte\"" | "\"restauracion\"" | "\"viajes\"" | "\"marketing\"" | "\"formacion\"" | "\"seguros\"" | "\"material_oficina\"" | "\"reparaciones\"" | "\"mercaderias\"" | "\"sanidad\"" | "\"otro\""
+moneda ::= "\"EUR\"" | "\"GBP\""
+impuesto ::= "\"IRPF\"" | "\"IRS\"" | "\"ritenuta\"" | null
+tipo_iva_value ::= rate | null
+nullable_string ::= string | null
+
+emisor ::= "{" ws "\"direccion\"" ws ":" ws string ws "," ws "\"nombre\"" ws ":" ws string ws "}"
+receptor ::= "{" ws "\"direccion\"" ws ":" ws nullable_string ws "," ws "\"nif\"" ws ":" ws (tax_id | null) ws "," ws "\"nombre\"" ws ":" ws nullable_string ws "}"
+iva_row ::= "{" ws "\"base\"" ws ":" ws money ws "," ws "\"cuota\"" ws ":" ws money ws "," ws "\"recargo_cuota\"" ws ":" ws money ws "," ws "\"recargo_tipo\"" ws ":" ws rate ws "," ws "\"tipo\"" ws ":" ws rate ws "}"
+desglose ::= "[" ws iva_row (ws "," ws iva_row)* ws "]"
+irpf ::= "{" ws "\"cuota\"" ws ":" ws money ws "," ws "\"impuesto\"" ws ":" ws impuesto ws "," ws "\"tipo\"" ws ":" ws rate ws "}"
+linea ::= "{" ws "\"base\"" ws ":" ws money ws "," ws "\"cantidad\"" ws ":" ws unsigned_money ws "," ws "\"descripcion\"" ws ":" ws string ws "," ws "\"descuento_pct\"" ws ":" ws rate ws "," ws "\"precio_unitario\"" ws ":" ws money ws "," ws "\"tipo_iva\"" ws ":" ws rate ws "}"
+lineas ::= "[" ws linea (ws "," ws linea)* ws "]"
+
+root ::= ws "{" ws "\"base_imponible\"" ws ":" ws money ws "," ws "\"categoria_gasto\"" ws ":" ws categoria ws "," ws "\"cuota_iva\"" ws ":" ws money ws "," ws "\"desglose_iva\"" ws ":" ws desglose ws "," ws "\"emisor\"" ws ":" ws emisor ws "," ws "\"fecha\"" ws ":" ws date ws "," ws "\"irpf\"" ws ":" ws irpf ws "," ws "\"lineas\"" ws ":" ws lineas ws "," ws "\"moneda\"" ws ":" ws moneda ws "," ws "\"nif\"" ws ":" ws tax_id ws "," ws "\"numero\"" ws ":" ws string ws "," ws "\"receptor\"" ws ":" ws receptor ws "," ws "\"recargo_equivalencia\"" ws ":" ws money ws "," ws "\"tipo_iva\"" ws ":" ws tipo_iva_value ws "," ws "\"total\"" ws ":" ws money ws "}" ws

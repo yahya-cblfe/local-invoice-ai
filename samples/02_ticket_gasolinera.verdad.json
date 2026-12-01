@@ -1,0 +1,91 @@
+{
+ "es_factura": true,
+ "tipo_documento": "factura_simplificada",
+ "emisor": {
+  "nombre": "Parking Faro S.L.",
+  "nif": "B34153015"
+ },
+ "receptor": {
+  "nombre": null,
+  "nif": null
+ },
+ "numero": "T6-891576",
+ "fecha": "2025-02-01",
+ "base_imponible": 223.96,
+ "desglose_iva": [
+  {
+   "tipo": 21.0,
+   "base": 223.96,
+   "cuota": 47.03
+  }
+ ],
+ "cuota_iva": 47.03,
+ "recargo_equivalencia": 0.0,
+ "retencion_irpf": null,
+ "total": 270.99,
+ "moneda": "EUR",
+ "direccion": "gasto",
+ "categoria": "combustible_vehiculo",
+ "_meta": {
+  "layout": "ticket",
+  "idioma": "es",
+  "descuadre": false,
+  "mis_nifs": [
+   "B17345679"
+  ],
+  "rectifica": null,
+  "exento_txt": null,
+  "desglose_full": [
+   {
+    "tipo": 21.0,
+    "base": 223.96,
+    "cuota": 47.03
+   }
+  ],
+  "emisor_dir": "C/ Sant Pau, 110, 25002 Lleida (Lleida)",
+  "receptor_dir": "C/ Nou, 12, 17600 Figueres (Girona)",
+  "lineas": [
+   {
+    "descripcion": "Gasolina 95 60 L",
+    "cantidad": 2,
+    "precio": 52.23,
+    "importe": 104.46,
+    "tipo": 21,
+    "importe_iva_incl": 126.4
+   },
+   {
+    "descripcion": "Estacionamiento 3h",
+    "cantidad": 1,
+    "precio": 7.81,
+    "importe": 7.81,
+    "tipo": 21,
+    "importe_iva_incl": 9.45
+   },
+   {
+    "descripcion": "Lavado exterior",
+    "cantidad": 3,
+    "precio": 11.42,
+    "importe": 34.26,
+    "tipo": 21,
+    "importe_iva_incl": 41.45
+   },
+   {
+    "descripcion": "Gasolina 95 26 L",
+    "cantidad": 1,
+    "precio": 68.58,
+    "importe": 68.58,
+    "tipo": 21,
+    "importe_iva_incl": 82.98
+   },
+   {
+    "descripcion": "Estacionamiento 3h",
+    "cantidad": 5,
+    "precio": 1.77,
+    "importe": 8.85,
+    "tipo": 21,
+    "importe_iva_incl": 10.71
+   }
+  ],
+  "vencimiento": "2025-04-02"
+ }
+}

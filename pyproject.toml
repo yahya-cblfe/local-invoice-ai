@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "facturalocal"
+version = "0.1.0"
+description = "Lectura local (sin nube) de facturas españolas: detección, extracción, clasificación y validación"
+requires-python = ">=3.10"
+dependencies = ["fastapi>=0.110", "uvicorn>=0.29", "pydantic>=2.6", "python-multipart>=0.0.9", "pypdf>=4.0",
+                "pillow>=10.0", "reportlab>=4.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0", "httpx>=0.27"]
+# optional second OCR reading of photos/scans (facturalocal/ocr2.py): PaddleOCR PP-OCR models on ONNX Runtime, Apache-2.0 / MIT
+ocr2 = ["rapidocr>=3.4", "onnxruntime>=1.18"]
+
+[project.scripts]
+facturalocal = "facturalocal.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["facturalocal*"]
+
+[tool.setuptools.package-data]
+facturalocal = ["models/*.json", "schema.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

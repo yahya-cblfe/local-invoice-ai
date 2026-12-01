@@ -1,0 +1,252 @@
+{
+ "label": "base-zeroshot-llm-compuesta",
+ "fecha_eval": "2026-11-25T09:18:15",
+ "n_docs": 60,
+ "n_facturas": 50,
+ "deteccion": {
+  "accuracy": 0.9667,
+  "precision": 1.0,
+  "recall": 0.96,
+  "matriz": {
+   "tn": 10,
+   "tp": 48,
+   "fn": 2
+  }
+ },
+ "tipo_documento_accuracy": 0.95,
+ "campos": {
+  "emisor.nif": 0.96,
+  "emisor.nombre": 0.96,
+  "receptor.nif": 0.96,
+  "numero": 0.92,
+  "fecha": 0.94,
+  "base_imponible": 0.94,
+  "cuota_iva": 0.94,
+  "total": 0.96,
+  "retencion_irpf": 0.92,
+  "recargo_equivalencia": 0.96,
+  "_todos_clave": 0.88
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 1.0,
+  "n_manipuladas": 5,
+  "n_limpias": 43
+ },
+ "revision": {
+  "tasa": 0.96,
+  "errores_sin_revision": 0.04,
+  "revision_innecesaria": 0.78
+ },
+ "latencia_ms": {
+  "p50": 1.04,
+  "p95": 1.47
+ },
+ "por_layout": {
+  "compuesta": {
+   "docs": 50,
+   "todos_clave": 0.88,
+   "campos_clave": 0.9433
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "comp-28",
+   "layout": "compuesta",
+   "campo": "numero",
+   "pred": "FACTURA - 26/1032",
+   "real": "26/1032"
+  },
+  {
+   "id": "comp-56",
+   "layout": "compuesta",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 19.0,
+    "importe": 24.77
+   }
+  },
+  {
+   "id": "comp-0",
+   "layout": "compuesta",
+   "campo": "numero",
+   "pred": "Factura | 2026-1114",
+   "real": "2026-1114"
+  },
+  {
+   "id": "comp-20",
+   "layout": "compuesta",
+   "campo": "fecha",
+   "pred": "2026-11-09",
+   "real": "2026-09-11"
+  },
+  {
+   "id": "comp-8",
+   "layout": "compuesta",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "44999062E"
+  },
+  {
+   "id": "comp-8",
+   "layout": "compuesta",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Irene Puig Font"
+  },
+  {
+   "id": "comp-8",
+   "layout": "compuesta",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B46911095"
+  },
+  {
+   "id": "comp-8",
+   "layout": "compuesta",
+   "campo": "numero",
+   "pred": null,
+   "real": "RECT-2025-005"
+  },
+  {
+   "id": "comp-8",
+   "layout": "compuesta",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2025-01-15"
+  },
+  {
+   "id": "comp-8",
+   "layout": "compuesta",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": -226.78
+  },
+  {
+   "id": "comp-8",
+   "layout": "compuesta",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": -47.62
+  },
+  {
+   "id": "comp-8",
+   "layout": "compuesta",
+   "campo": "total",
+   "pred": null,
+   "real": -275.4
+  },
+  {
+   "id": "comp-8",
+   "layout": "compuesta",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "comp-8",
+   "layout": "compuesta",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "comp-33",
+   "layout": "compuesta",
+   "campo": "base_imponible",
+   "pred": 96.8,
+   "real": 180.0
+  },
+  {
+   "id": "comp-33",
+   "layout": "compuesta",
+   "campo": "cuota_iva",
+   "pred": 180.0,
+   "real": 37.8
+  },
+  {
+   "id": "comp-10",
+   "layout": "compuesta",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 19.0,
+    "importe": 652.4
+   }
+  },
+  {
+   "id": "comp-44",
+   "layout": "compuesta",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "B23696479"
+  },
+  {
+   "id": "comp-44",
+   "layout": "compuesta",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Riu Verd Solutions S.L."
+  },
+  {
+   "id": "comp-44",
+   "layout": "compuesta",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "11848384A"
+  },
+  {
+   "id": "comp-44",
+   "layout": "compuesta",
+   "campo": "numero",
+   "pred": null,
+   "real": "RECT-2025-269"
+  },
+  {
+   "id": "comp-44",
+   "layout": "compuesta",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2025-03-06"
+  },
+  {
+   "id": "comp-44",
+   "layout": "compuesta",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": -5585.43
+  },
+  {
+   "id": "comp-44",
+   "layout": "compuesta",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": -1172.94
+  },
+  {
+   "id": "comp-44",
+   "layout": "compuesta",
+   "campo": "total",
+   "pred": null,
+   "real": -6758.37
+  },
+  {
+   "id": "comp-44",
+   "layout": "compuesta",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "comp-44",
+   "layout": "compuesta",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  }
+ ]
+}

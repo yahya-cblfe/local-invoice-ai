@@ -1,0 +1,75 @@
+{
+ "es_factura": true,
+ "tipo_documento": "factura",
+ "emisor": {
+  "nombre": "Pablo Riera Delgado",
+  "nif": "Z5368615Y"
+ },
+ "receptor": {
+  "nombre": "Serveis Digitals Tramuntana S.L.",
+  "nif": "B17345679"
+ },
+ "numero": "FAC25-00642",
+ "fecha": "2025-04-24",
+ "base_imponible": 1072.5,
+ "desglose_iva": [
+  {
+   "tipo": 21.0,
+   "base": 1072.5,
+   "cuota": 225.23
+  }
+ ],
+ "cuota_iva": 225.23,
+ "recargo_equivalencia": 0.0,
+ "retencion_irpf": {
+  "tipo": 15.0,
+  "importe": 160.88
+ },
+ "total": 1136.85,
+ "moneda": "EUR",
+ "direccion": "gasto",
+ "categoria": "servicios_profesionales",
+ "_meta": {
+  "layout": "minuta",
+  "idioma": "es",
+  "descuadre": false,
+  "mis_nifs": [
+   "B17345679"
+  ],
+  "rectifica": null,
+  "exento_txt": null,
+  "desglose_full": [
+   {
+    "tipo": 21.0,
+    "base": 1072.5,
+    "cuota": 225.23
+   }
+  ],
+  "emisor_dir": "C/ Gran Vía, 78, 41003 Sevilla (Sevilla)",
+  "receptor_dir": "C/ Nou, 12, 17600 Figueres (Girona)",
+  "lineas": [
+   {
+    "descripcion": "Traducción jurada documentos",
+    "cantidad": 1,
+    "precio": 144.76,
+    "importe": 144.76,
+    "tipo": 21
+   },
+   {
+    "descripcion": "Redacción de contrato mercantil",
+    "cantidad": 1,
+    "precio": 880.43,
+    "importe": 880.43,
+    "tipo": 21
+   },
+   {
+    "descripcion": "Gestión laboral nóminas abril",
+    "cantidad": 1,
+    "precio": 47.31,
+    "importe": 47.31,
+    "tipo": 21
+   }
+  ],
+  "vencimiento": "2025-05-09"
+ }
+}

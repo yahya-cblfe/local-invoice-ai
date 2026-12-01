@@ -1,0 +1,159 @@
+{
+ "label": "base-zeroshot-llm-holdout",
+ "fecha_eval": "2026-11-25T09:18:15",
+ "n_docs": 60,
+ "n_facturas": 48,
+ "deteccion": {
+  "accuracy": 0.9833,
+  "precision": 0.9796,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 11,
+   "fp": 1,
+   "tp": 48
+  }
+ },
+ "tipo_documento_accuracy": 0.9833,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.9792,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 0.9167,
+  "base_imponible": 1.0,
+  "cuota_iva": 0.875,
+  "total": 1.0,
+  "retencion_irpf": 0.9583,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.8125
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.8571,
+  "n_manipuladas": 6,
+  "n_limpias": 42
+ },
+ "revision": {
+  "tasa": 0.8958,
+  "errores_sin_revision": 0.0208,
+  "revision_innecesaria": 0.625
+ },
+ "latencia_ms": {
+  "p50": 0.73,
+  "p95": 1.35
+ },
+ "por_layout": {
+  "email_texto": {
+   "docs": 25,
+   "todos_clave": 0.8,
+   "campos_clave": 0.96
+  },
+  "tabla_resumen": {
+   "docs": 23,
+   "todos_clave": 0.8261,
+   "campos_clave": 0.971
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "holdout-4-00053",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 21.16,
+   "real": 100.77
+  },
+  {
+   "id": "holdout-4-00001",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 38.79,
+   "real": 184.22
+  },
+  {
+   "id": "holdout-4-00047",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 0.94,
+   "real": 4.61
+  },
+  {
+   "id": "holdout-4-00044",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 15.21,
+   "real": 72.89
+  },
+  {
+   "id": "holdout-4-00007",
+   "layout": "email_texto",
+   "campo": "fecha",
+   "pred": "2026-02-01",
+   "real": "2026-02-18"
+  },
+  {
+   "id": "holdout-4-00007",
+   "layout": "email_texto",
+   "campo": "cuota_iva",
+   "pred": 107.75,
+   "real": 513.11
+  },
+  {
+   "id": "holdout-4-00041",
+   "layout": "tabla_resumen",
+   "campo": "fecha",
+   "pred": "2025-11-19",
+   "real": "2025-03-06"
+  },
+  {
+   "id": "holdout-4-00029",
+   "layout": "tabla_resumen",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 19.0,
+    "importe": 218.67
+   }
+  },
+  {
+   "id": "holdout-4-00024",
+   "layout": "tabla_resumen",
+   "campo": "fecha",
+   "pred": "2026-03-05",
+   "real": "2026-05-03"
+  },
+  {
+   "id": "holdout-4-00010",
+   "layout": "tabla_resumen",
+   "campo": "fecha",
+   "pred": "2025-10-08",
+   "real": "2025-08-10"
+  },
+  {
+   "id": "holdout-4-00057",
+   "layout": "tabla_resumen",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 19.0,
+    "importe": 127.21
+   }
+  },
+  {
+   "id": "holdout-4-00006",
+   "layout": "tabla_resumen",
+   "campo": "emisor.nombre",
+   "pred": "Montgrí TPV S.A.",
+   "real": "Pagos Montgrí TPV S.A."
+  },
+  {
+   "id": "holdout-4-00014",
+   "layout": "tabla_resumen",
+   "campo": "cuota_iva",
+   "pred": 465.8,
+   "real": 80.84
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "label": "v1-reales-llm-realistas9",
+ "fecha_eval": "2026-11-26T00:40:29",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 8,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 0.9,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.5,
+  "receptor.nif": 0.875,
+  "numero": 0.75,
+  "fecha": 1.0,
+  "base_imponible": 0.75,
+  "cuota_iva": 0.875,
+  "total": 0.875,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.5
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.625,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.25,
+  "n_manipuladas": 0,
+  "n_limpias": 8
+ },
+ "revision": {
+  "tasa": 0.375,
+  "errores_sin_revision": 0.125,
+  "revision_innecesaria": 0.0
+ },
+ "latencia_ms": {
+  "p50": 0.94,
+  "p95": 1.59
+ },
+ "por_layout": {
+  "abono_titulo": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "catala_complet": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "descuento_por_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gasolina_3_decimales": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "peaje": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "precios_3_decimales": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "psicologa_exempta": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "taxi_iva_incl": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "compras_mercaderias",
+   "pred": "material_oficina",
+   "n": 2
+  },
+  {
+   "real": "servicios_profesionales",
+   "pred": "formacion",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real9-07-taxi_iva_incl",
+   "layout": "taxi_iva_incl",
+   "campo": "emisor.nombre",
+   "pred": "Taxi Llicència 17 Figueres",
+   "real": "Joan Pujol Mas"
+  },
+  {
+   "id": "real9-07-taxi_iva_incl",
+   "layout": "taxi_iva_incl",
+   "campo": "receptor.nif",
+   "pred": "40871234G",
+   "real": null
+  },
+  {
+   "id": "real9-07-taxi_iva_incl",
+   "layout": "taxi_iva_incl",
+   "campo": "base_imponible",
+   "pred": 18.5,
+   "real": 16.82
+  },
+  {
+   "id": "real9-07-taxi_iva_incl",
+   "layout": "taxi_iva_incl",
+   "campo": "cuota_iva",
+   "pred": 1.85,
+   "real": 1.68
+  },
+  {
+   "id": "real9-04-peaje",
+   "layout": "peaje",
+   "campo": "emisor.nombre",
+   "pred": "Autopistas de L'Empordà S.A.",
+   "real": "Autopistes de l'Empordà, S.A."
+  },
+  {
+   "id": "real9-04-peaje",
+   "layout": "peaje",
+   "campo": "base_imponible",
+   "pred": 7.35,
+   "real": 6.07
+  },
+  {
+   "id": "real9-04-peaje",
+   "layout": "peaje",
+   "campo": "total",
+   "pred": 8.63,
+   "real": 7.35
+  },
+  {
+   "id": "real9-03-abono_titulo",
+   "layout": "abono_titulo",
+   "campo": "emisor.nombre",
+   "pred": "Subministrants Gràfics Olot S.L.",
+   "real": "Subministraments Gràfics Olot, S.L."
+  },
+  {
+   "id": "real9-03-abono_titulo",
+   "layout": "abono_titulo",
+   "campo": "numero",
+   "pred": "F-2026-0388",
+   "real": "AB-2026-004"
+  },
+  {
+   "id": "real9-06-precios_3_decimales",
+   "layout": "precios_3_decimales",
+   "campo": "emisor.nombre",
+   "pred": "Etiquetas I Adhesives del Ter S.L.",
+   "real": "Etiquetes i Adhesius del Ter, S.L."
+  },
+  {
+   "id": "real9-06-precios_3_decimales",
+   "layout": "precios_3_decimales",
+   "campo": "numero",
+   "pred": "FAT-26-00731",
+   "real": "EAT-26-00731"
+  }
+ ]
+}

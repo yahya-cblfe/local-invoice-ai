@@ -1,0 +1,72 @@
+{
+ "es_factura": true,
+ "tipo_documento": "factura",
+ "emisor": {
+  "nombre": "Ayuntamiento de Sabadell",
+  "nif": "P2443016G"
+ },
+ "receptor": {
+  "nombre": "Serveis Digitals Tramuntana S.L.",
+  "nif": "B17345679"
+ },
+ "numero": "2025/0919",
+ "fecha": "2025-11-29",
+ "base_imponible": 606.18,
+ "desglose_iva": [
+  {
+   "tipo": 0.0,
+   "base": 606.18,
+   "cuota": 0.0
+  }
+ ],
+ "cuota_iva": 0.0,
+ "recargo_equivalencia": 0.0,
+ "retencion_irpf": null,
+ "total": 606.18,
+ "moneda": "EUR",
+ "direccion": "gasto",
+ "categoria": "tributos_tasas",
+ "_meta": {
+  "layout": "tabla_resumen",
+  "idioma": "es",
+  "descuadre": false,
+  "mis_nifs": [
+   "B17345679"
+  ],
+  "rectifica": null,
+  "exento_txt": "Operación no sujeta a IVA",
+  "desglose_full": [
+   {
+    "tipo": 0.0,
+    "base": 606.18,
+    "cuota": 0.0
+   }
+  ],
+  "emisor_dir": "Av. Diagonal, 127, 48001 Bilbao (Bizkaia)",
+  "receptor_dir": "C/ Nou, 12, 17600 Figueres (Girona)",
+  "lineas": [
+   {
+    "descripcion": "Tasa de recogida de basuras comercial",
+    "cantidad": 1,
+    "precio": 237.42,
+    "importe": 237.42,
+    "tipo": 0
+   },
+   {
+    "descripcion": "Tasa de recogida de basuras comercial",
+    "cantidad": 1,
+    "precio": 221.38,
+    "importe": 221.38,
+    "tipo": 0
+   },
+   {
+    "descripcion": "Tasa de recogida de basuras comercial",
+    "cantidad": 1,
+    "precio": 147.38,
+    "importe": 147.38,
+    "tipo": 0
+   }
+  ],
+  "vencimiento": "2025-12-29"
+ }
+}

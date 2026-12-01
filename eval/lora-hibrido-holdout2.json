@@ -1,0 +1,103 @@
+{
+ "label": "lora-hibrido-holdout2",
+ "fecha_eval": "2026-11-25T09:18:09",
+ "n_docs": 150,
+ "n_facturas": 126,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 24,
+   "tp": 126
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.9921,
+  "receptor.nif": 1.0,
+  "numero": 0.9921,
+  "fecha": 1.0,
+  "base_imponible": 0.9683,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9603
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.1026,
+  "n_manipuladas": 9,
+  "n_limpias": 117
+ },
+ "revision": {
+  "tasa": 0.1746,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.1032
+ },
+ "latencia_ms": {
+  "p50": 1.1,
+  "p95": 1.38
+ },
+ "por_layout": {
+  "marketplace": {
+   "docs": 69,
+   "todos_clave": 0.942,
+   "campos_clave": 0.9903
+  },
+  "moderna": {
+   "docs": 57,
+   "todos_clave": 0.9825,
+   "campos_clave": 0.9971
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "holdout2-5-00103",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 174.82,
+   "real": 173.82
+  },
+  {
+   "id": "holdout2-5-00001",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 11.28,
+   "real": 32.28
+  },
+  {
+   "id": "holdout2-5-00070",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 152.84,
+   "real": 162.84
+  },
+  {
+   "id": "holdout2-5-00101",
+   "layout": "moderna",
+   "campo": "numero",
+   "pred": "A-0289",
+   "real": "R-2025/1352"
+  },
+  {
+   "id": "holdout2-5-00116",
+   "layout": "marketplace",
+   "campo": "emisor.nombre",
+   "pred": "Vila & Costa Abogados 5L",
+   "real": "Vila & Costa Abogados SL"
+  },
+  {
+   "id": "holdout2-5-00097",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 131.72,
+   "real": 121.72
+  }
+ ]
+}

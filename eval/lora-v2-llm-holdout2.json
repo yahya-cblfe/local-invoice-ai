@@ -1,0 +1,306 @@
+{
+ "label": "lora-v2-llm-holdout2",
+ "fecha_eval": "2026-11-25T09:18:12",
+ "n_docs": 150,
+ "n_facturas": 126,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 24,
+   "tp": 126
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 0.9921,
+  "fecha": 1.0,
+  "base_imponible": 0.8175,
+  "cuota_iva": 0.9127,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.8095
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.1709,
+  "n_manipuladas": 9,
+  "n_limpias": 117
+ },
+ "revision": {
+  "tasa": 0.2381,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0079
+ },
+ "latencia_ms": {
+  "p50": 1.02,
+  "p95": 1.28
+ },
+ "por_layout": {
+  "marketplace": {
+   "docs": 69,
+   "todos_clave": 0.6667,
+   "campos_clave": 0.9179
+  },
+  "moderna": {
+   "docs": 57,
+   "todos_clave": 0.9825,
+   "campos_clave": 0.9971
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "holdout2-5-00001",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 39.06,
+   "real": 32.28
+  },
+  {
+   "id": "holdout2-5-00083",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 68.32,
+   "real": 56.46
+  },
+  {
+   "id": "holdout2-5-00083",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 14.35,
+   "real": 11.86
+  },
+  {
+   "id": "holdout2-5-00000",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 155.78,
+   "real": 170.06
+  },
+  {
+   "id": "holdout2-5-00108",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 22.34,
+   "real": 20.31
+  },
+  {
+   "id": "holdout2-5-00108",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 2.23,
+   "real": 2.03
+  },
+  {
+   "id": "holdout2-5-00014",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 262.46,
+   "real": 216.91
+  },
+  {
+   "id": "holdout2-5-00014",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 55.12,
+   "real": 45.55
+  },
+  {
+   "id": "holdout2-5-00070",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 197.03,
+   "real": 162.84
+  },
+  {
+   "id": "holdout2-5-00049",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 509.53,
+   "real": 510.53
+  },
+  {
+   "id": "holdout2-5-00148",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 644.35,
+   "real": 532.52
+  },
+  {
+   "id": "holdout2-5-00148",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 135.33,
+   "real": 111.83
+  },
+  {
+   "id": "holdout2-5-00101",
+   "layout": "moderna",
+   "campo": "numero",
+   "pred": "A-0289",
+   "real": "R-2025/1352"
+  },
+  {
+   "id": "holdout2-5-00046",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 220.86,
+   "real": 186.33
+  },
+  {
+   "id": "holdout2-5-00046",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 33.88,
+   "real": 34.53
+  },
+  {
+   "id": "holdout2-5-00077",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 239.03,
+   "real": 218.3
+  },
+  {
+   "id": "holdout2-5-00005",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 1214.56,
+   "real": 1086.41
+  },
+  {
+   "id": "holdout2-5-00107",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 115.59,
+   "real": 87.27
+  },
+  {
+   "id": "holdout2-5-00107",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 24.27,
+   "real": 18.33
+  },
+  {
+   "id": "holdout2-5-00094",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 90.26,
+   "real": 83.38
+  },
+  {
+   "id": "holdout2-5-00060",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 183.1,
+   "real": 184.1
+  },
+  {
+   "id": "holdout2-5-00137",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 168.97,
+   "real": 157.42
+  },
+  {
+   "id": "holdout2-5-00086",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 495.89,
+   "real": 415.59
+  },
+  {
+   "id": "holdout2-5-00086",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 79.32,
+   "real": 80.3
+  },
+  {
+   "id": "holdout2-5-00114",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 106.19,
+   "real": 94.69
+  },
+  {
+   "id": "holdout2-5-00116",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 1074.25,
+   "real": 887.81
+  },
+  {
+   "id": "holdout2-5-00116",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 210.0,
+   "real": 186.44
+  },
+  {
+   "id": "holdout2-5-00112",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 1898.89,
+   "real": 1908.18
+  },
+  {
+   "id": "holdout2-5-00065",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 481.65,
+   "real": 406.91
+  },
+  {
+   "id": "holdout2-5-00065",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 15.32,
+   "real": 74.74
+  },
+  {
+   "id": "holdout2-5-00097",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 143.21,
+   "real": 121.72
+  },
+  {
+   "id": "holdout2-5-00097",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 20.65,
+   "real": 21.59
+  },
+  {
+   "id": "holdout2-5-00056",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 432.71,
+   "real": 379.88
+  },
+  {
+   "id": "holdout2-5-00032",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 399.44,
+   "real": 337.81
+  },
+  {
+   "id": "holdout2-5-00032",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 60.31,
+   "real": 61.63
+  }
+ ]
+}

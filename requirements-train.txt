@@ -1,0 +1,10 @@
+# Separate venv for the GPU fine-tune (Python 3.12, CUDA 12.8 wheels for the RTX 50xx / sm_120):
+#   uv venv --python 3.12 .venv-train
+#   uv pip install --python .venv-train/bin/python torch --index-url https://download.pytorch.org/whl/cu128
+#   uv pip install --python .venv-train/bin/python -r requirements-train.txt
+transformers>=4.51
+peft>=0.14
+accelerate>=1.2
+safetensors
+sentencepiece
+huggingface_hub

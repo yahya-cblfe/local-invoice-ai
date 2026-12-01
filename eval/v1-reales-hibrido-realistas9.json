@@ -1,0 +1,111 @@
+{
+ "label": "v1-reales-hibrido-realistas9",
+ "fecha_eval": "2026-11-26T00:40:29",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 8,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 0.9,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 0.875,
+  "numero": 0.875,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.875
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.875,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.125,
+  "n_manipuladas": 0,
+  "n_limpias": 8
+ },
+ "revision": {
+  "tasa": 0.5,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.375
+ },
+ "latencia_ms": {
+  "p50": 1.45,
+  "p95": 1.71
+ },
+ "por_layout": {
+  "abono_titulo": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "catala_complet": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "descuento_por_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gasolina_3_decimales": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "peaje": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "precios_3_decimales": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "psicologa_exempta": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "taxi_iva_incl": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "compras_mercaderias",
+   "pred": "suministros",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real9-07-taxi_iva_incl",
+   "layout": "taxi_iva_incl",
+   "campo": "receptor.nif",
+   "pred": "40871234G",
+   "real": null
+  },
+  {
+   "id": "real9-03-abono_titulo",
+   "layout": "abono_titulo",
+   "campo": "numero",
+   "pred": "F-2026-0388",
+   "real": "AB-2026-004"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+# FacturaLocal — Qwen3-1.7B + LoRA (datos sintéticos), cuantizado Q4_K_M.
+# scripts/export_gguf.sh reescribe la línea FROM con la ruta real del GGUF.
+FROM ./facturalocal-q4_k_m.gguf
+
+# Plantilla idéntica a la del entrenamiento (Qwen3 chat, sin "thinking").
+TEMPLATE """{{- range .Messages }}{{- if eq .Role "system" }}<|im_start|>system
+{{ .Content }}<|im_end|>
+{{ else if eq .Role "user" }}<|im_start|>user
+{{ .Content }}<|im_end|>
+{{ else if eq .Role "assistant" }}<|im_start|>assistant
+{{ .Content }}<|im_end|>
+{{ end }}{{- end }}<|im_start|>assistant
+<think>
+
+</think>
+
+"""
+
+SYSTEM """Eres un extractor de datos de facturas españolas. Recibes el texto (a veces con errores de OCR) de un documento. Devuelve SOLO un objeto JSON con las claves: es_factura, tipo_documento (factura|factura_simplificada|rectificativa|no_factura), emisor {nombre,nif}, receptor {nombre,nif}, numero, fecha (AAAA-MM-DD), base_imponible, desglose_iva [{tipo,base,cuota}], cuota_iva, recargo_equivalencia, retencion_irpf ({tipo,importe} o null), total, categoria. Importes como números con punto decimal, tal como aparecen impresos (no los corrijas). NIF sin espacios ni guiones ni prefijo ES. Si no es una factura, devuelve es_factura=false, tipo_documento=no_factura y el resto a null."""
+
+PARAMETER temperature 0
+PARAMETER top_k 1
+PARAMETER repeat_penalty 1
+PARAMETER num_ctx 4096
+PARAMETER num_predict 600
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|endoftext|>"

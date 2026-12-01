@@ -1,0 +1,29 @@
+{
+ "es_factura": true,
+ "tipo_documento": "factura",
+ "emisor": {
+  "nombre": "Instal·lacions Solars Tramuntana, S.L.",
+  "nif": "B17812348"
+ },
+ "receptor": {
+  "nombre": "Serveis Digitals Tramuntana S.L.",
+  "nif": "B17345679"
+ },
+ "numero": "IST-2026-0318",
+ "fecha": "2026-11-18",
+ "base_imponible": 225.0,
+ "desglose_iva": [
+  {
+   "tipo": 21.0,
+   "base": 225.0,
+   "cuota": 47.25
+  }
+ ],
+ "cuota_iva": 47.25,
+ "recargo_equivalencia": 0.0,
+ "retencion_irpf": null,
+ "total": 272.25,
+ "direccion": "gasto",
+ "categoria": "reparaciones_mantenimiento",
+ "_qr": "https://www2.agenciatributaria.gob.es/wlpl/TIKE-CONT/ValidarQR?nif=B17812348&numserie=IST-2026-0318&fecha=18-11-2026&importe=272.25"
+}

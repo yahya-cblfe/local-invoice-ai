@@ -1,0 +1,1014 @@
+{
+ "label": "fotos_movil-reglas-antes",
+ "fecha_eval": "2026-11-25T19:26:05",
+ "n_docs": 56,
+ "n_facturas": 46,
+ "deteccion": {
+  "accuracy": 0.9286,
+  "precision": 1.0,
+  "recall": 0.913,
+  "matriz": {
+   "tp": 42,
+   "fn": 4,
+   "tn": 10
+  }
+ },
+ "tipo_documento_accuracy": 0.9286,
+ "campos": {
+  "emisor.nif": 0.8478,
+  "emisor.nombre": 0.6304,
+  "receptor.nif": 0.8043,
+  "numero": 0.7609,
+  "fecha": 0.8261,
+  "base_imponible": 0.6739,
+  "cuota_iva": 0.6739,
+  "total": 0.8261,
+  "retencion_irpf": 0.913,
+  "recargo_equivalencia": 0.8913,
+  "_todos_clave": 0.5435
+ },
+ "direccion_accuracy": 0.9762,
+ "categoria_accuracy": 0.825,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.2619,
+  "n_manipuladas": 0,
+  "n_limpias": 42
+ },
+ "revision": {
+  "tasa": 0.5435,
+  "errores_sin_revision": 0.0217,
+  "revision_innecesaria": 0.1087
+ },
+ "latencia_ms": {
+  "p50": 0.9,
+  "p95": 1.38
+ },
+ "por_layout": {
+  "abogado_suplidos": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.5
+  },
+  "agrupada_albaranes": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "agua": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.5
+  },
+  "alquiler_local": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.0
+  },
+  "asesoria_laboral_irpf7": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catala_autonom_irpf7": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catalan_data_llarga": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "catalan_ferreteria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catalan_forn": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "correos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "dos_columnas": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "electricista": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_iban": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_irpf": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "euro_prefijo": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "fecha_iso_puntos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "formacion_exenta": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gestoria": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.3333
+  },
+  "hotel": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.5
+  },
+  "ingenieria_pipes": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.0
+  },
+  "ingles_punto_decimal": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "inversion_sujeto_pasivo": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "luz_comercializadora": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "marketplace_pedido": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "marketplace_tabla": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "materiales_descuento": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "mayorista_pronto_pago": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "mayorista_re": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.0
+  },
+  "ocr_taller": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "rectificativa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "rectificativa_diferencias": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "renting": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.5
+  },
+  "saas_es": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas_extranjero": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "suma_y_sigue": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "super_multi_iva": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.0
+  },
+  "suscripcion_periodo": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "tabla_horizontal": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "taxi": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "telco_resumen": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_ferreteria_base_despues": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_gasolinera": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_parking": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.5
+  },
+  "ticket_restaurante": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.5
+  },
+  "tienda_online": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "vtc": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "suministros",
+   "pred": "reparaciones_mantenimiento",
+   "n": 1
+  },
+  {
+   "real": "material_oficina",
+   "pred": "ingreso",
+   "n": 1
+  },
+  {
+   "real": "compras_mercaderias",
+   "pred": "publicidad_marketing",
+   "n": 1
+  },
+  {
+   "real": "otros_gastos",
+   "pred": "transporte_mensajeria",
+   "n": 1
+  },
+  {
+   "real": "software_suscripciones",
+   "pred": "formacion",
+   "n": 1
+  },
+  {
+   "real": "viajes_dietas",
+   "pred": "formacion",
+   "n": 1
+  },
+  {
+   "real": "servicios_profesionales",
+   "pred": "otros_gastos",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real-01-luz_comercializadora.jpg",
+   "layout": "luz_comercializadora",
+   "campo": "emisor.nombre",
+   "pred": "DE ELECTRICIDAD",
+   "real": "Electra Mediterránea Comercializadora, S.A.U."
+  },
+  {
+   "id": "real-01-luz_comercializadora.jpg",
+   "layout": "luz_comercializadora",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 61.28
+  },
+  {
+   "id": "real-01-luz_comercializadora.jpg",
+   "layout": "luz_comercializadora",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 12.87
+  },
+  {
+   "id": "real-02-marketplace_tabla.jpg",
+   "layout": "marketplace_tabla",
+   "campo": "emisor.nif",
+   "pred": "B17563420",
+   "real": "B88172655"
+  },
+  {
+   "id": "real-02-marketplace_tabla.jpg",
+   "layout": "marketplace_tabla",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B17563420"
+  },
+  {
+   "id": "real-02-marketplace_tabla.jpg",
+   "layout": "marketplace_tabla",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-10-14"
+  },
+  {
+   "id": "real-03-ticket_restaurante.jpg",
+   "layout": "ticket_restaurante",
+   "campo": "numero",
+   "pred": null,
+   "real": "T001-004512"
+  },
+  {
+   "id": "real-03-ticket_restaurante.jpg",
+   "layout": "ticket_restaurante",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 31.18
+  },
+  {
+   "id": "real-03-ticket_restaurante.jpg",
+   "layout": "ticket_restaurante",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 3.12
+  },
+  {
+   "id": "real-05-saas_extranjero.jpg",
+   "layout": "saas_extranjero",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "IE6388047V"
+  },
+  {
+   "id": "real-05-saas_extranjero.jpg",
+   "layout": "saas_extranjero",
+   "campo": "emisor.nombre",
+   "pred": "CloudCanvas Software Ltda",
+   "real": "CloudCanvas Software Ltd"
+  },
+  {
+   "id": "real-05-saas_extranjero.jpg",
+   "layout": "saas_extranjero",
+   "campo": "numero",
+   "pred": null,
+   "real": "CC-INV-0049213"
+  },
+  {
+   "id": "real-06-gestoria.jpg",
+   "layout": "gestoria",
+   "campo": "emisor.nombre",
+   "pred": "ASSESSORIA FISCAL 1 COMPTABLE ALT EMPORDA, S-L",
+   "real": "Assessoria Fiscal i Comptable Alt Empordà, S.L."
+  },
+  {
+   "id": "real-06-gestoria.jpg",
+   "layout": "gestoria",
+   "campo": "numero",
+   "pred": null,
+   "real": "26/1043"
+  },
+  {
+   "id": "real-06-gestoria.jpg",
+   "layout": "gestoria",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-10-31"
+  },
+  {
+   "id": "real-06-gestoria.jpg",
+   "layout": "gestoria",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 90.0
+  },
+  {
+   "id": "real-06-gestoria.jpg",
+   "layout": "gestoria",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 18.9
+  },
+  {
+   "id": "real-08-alquiler_local.jpg",
+   "layout": "alquiler_local",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "40336172Z"
+  },
+  {
+   "id": "real-08-alquiler_local.jpg",
+   "layout": "alquiler_local",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Montserrat Puig Casals"
+  },
+  {
+   "id": "real-08-alquiler_local.jpg",
+   "layout": "alquiler_local",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B17563420"
+  },
+  {
+   "id": "real-08-alquiler_local.jpg",
+   "layout": "alquiler_local",
+   "campo": "numero",
+   "pred": null,
+   "real": "10/2026"
+  },
+  {
+   "id": "real-08-alquiler_local.jpg",
+   "layout": "alquiler_local",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-10-01"
+  },
+  {
+   "id": "real-08-alquiler_local.jpg",
+   "layout": "alquiler_local",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 800.0
+  },
+  {
+   "id": "real-08-alquiler_local.jpg",
+   "layout": "alquiler_local",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 168.0
+  },
+  {
+   "id": "real-08-alquiler_local.jpg",
+   "layout": "alquiler_local",
+   "campo": "total",
+   "pred": null,
+   "real": 816.0
+  },
+  {
+   "id": "real-08-alquiler_local.jpg",
+   "layout": "alquiler_local",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 19.0,
+    "importe": 152.0
+   }
+  },
+  {
+   "id": "real-08-alquiler_local.jpg",
+   "layout": "alquiler_local",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "A17204587"
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Distribuciones Girona Cash, S.A."
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B17563420"
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "numero",
+   "pred": null,
+   "real": "G-118204"
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-10-20"
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 300.0
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 52.0
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "total",
+   "pred": null,
+   "real": 363.8
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "real-09-mayorista_re.jpg",
+   "layout": "mayorista_re",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 11.8
+  },
+  {
+   "id": "real2-01-agua.jpg",
+   "layout": "agua",
+   "campo": "emisor.nombre",
+   "pred": "AIGÚUES DE L'EMPORDA, S.A.",
+   "real": "Aigües de l'Empordà, S.A."
+  },
+  {
+   "id": "real2-01-agua.jpg",
+   "layout": "agua",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 33.52
+  },
+  {
+   "id": "real2-01-agua.jpg",
+   "layout": "agua",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 2.54
+  },
+  {
+   "id": "real2-01-agua.jpg",
+   "layout": "agua",
+   "campo": "total",
+   "pred": null,
+   "real": 36.06
+  },
+  {
+   "id": "real2-02-hotel.jpg",
+   "layout": "hotel",
+   "campo": "base_imponible",
+   "pred": 20.0,
+   "real": 200.0
+  },
+  {
+   "id": "real2-02-hotel.jpg",
+   "layout": "hotel",
+   "campo": "cuota_iva",
+   "pred": 4.2,
+   "real": 22.2
+  },
+  {
+   "id": "real2-02-hotel.jpg",
+   "layout": "hotel",
+   "campo": "total",
+   "pred": 24.2,
+   "real": 222.2
+  },
+  {
+   "id": "real2-03-saas_es.jpg",
+   "layout": "saas_es",
+   "campo": "emisor.nombre",
+   "pred": "Gestiona Gloud, S.L.",
+   "real": "Gestiona Cloud, S.L."
+  },
+  {
+   "id": "real2-04-abogado_suplidos.jpg",
+   "layout": "abogado_suplidos",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 600.0
+  },
+  {
+   "id": "real2-04-abogado_suplidos.jpg",
+   "layout": "abogado_suplidos",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 126.0
+  },
+  {
+   "id": "real2-04-abogado_suplidos.jpg",
+   "layout": "abogado_suplidos",
+   "campo": "total",
+   "pred": null,
+   "real": 786.0
+  },
+  {
+   "id": "real2-07-materiales_descuento.jpg",
+   "layout": "materiales_descuento",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "B17774522"
+  },
+  {
+   "id": "real2-07-materiales_descuento.jpg",
+   "layout": "materiales_descuento",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B17563420"
+  },
+  {
+   "id": "real2-07-materiales_descuento.jpg",
+   "layout": "materiales_descuento",
+   "campo": "numero",
+   "pred": null,
+   "real": "MC-26-07781"
+  },
+  {
+   "id": "real2-12-ingenieria_pipes.jpg",
+   "layout": "ingenieria_pipes",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "B17473851"
+  },
+  {
+   "id": "real2-12-ingenieria_pipes.jpg",
+   "layout": "ingenieria_pipes",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Enginyeria Tècnica Costa, S.L."
+  },
+  {
+   "id": "real2-12-ingenieria_pipes.jpg",
+   "layout": "ingenieria_pipes",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B17563420"
+  },
+  {
+   "id": "real2-12-ingenieria_pipes.jpg",
+   "layout": "ingenieria_pipes",
+   "campo": "numero",
+   "pred": null,
+   "real": "26-0277"
+  },
+  {
+   "id": "real2-12-ingenieria_pipes.jpg",
+   "layout": "ingenieria_pipes",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-11-16"
+  },
+  {
+   "id": "real2-12-ingenieria_pipes.jpg",
+   "layout": "ingenieria_pipes",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 1234.56
+  },
+  {
+   "id": "real2-12-ingenieria_pipes.jpg",
+   "layout": "ingenieria_pipes",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 259.26
+  },
+  {
+   "id": "real2-12-ingenieria_pipes.jpg",
+   "layout": "ingenieria_pipes",
+   "campo": "total",
+   "pred": null,
+   "real": 1493.82
+  },
+  {
+   "id": "real2-12-ingenieria_pipes.jpg",
+   "layout": "ingenieria_pipes",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "real2-12-ingenieria_pipes.jpg",
+   "layout": "ingenieria_pipes",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "real3-02-super_multi_iva.jpg",
+   "layout": "super_multi_iva",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "A17349010"
+  },
+  {
+   "id": "real3-02-super_multi_iva.jpg",
+   "layout": "super_multi_iva",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Supermercats Empordà, S.A."
+  },
+  {
+   "id": "real3-02-super_multi_iva.jpg",
+   "layout": "super_multi_iva",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "real3-02-super_multi_iva.jpg",
+   "layout": "super_multi_iva",
+   "campo": "numero",
+   "pred": null,
+   "real": "0412-000883271"
+  },
+  {
+   "id": "real3-02-super_multi_iva.jpg",
+   "layout": "super_multi_iva",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-10-21"
+  },
+  {
+   "id": "real3-02-super_multi_iva.jpg",
+   "layout": "super_multi_iva",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 25.5
+  },
+  {
+   "id": "real3-02-super_multi_iva.jpg",
+   "layout": "super_multi_iva",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 3.09
+  },
+  {
+   "id": "real3-02-super_multi_iva.jpg",
+   "layout": "super_multi_iva",
+   "campo": "total",
+   "pred": null,
+   "real": 28.59
+  },
+  {
+   "id": "real3-02-super_multi_iva.jpg",
+   "layout": "super_multi_iva",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "real3-02-super_multi_iva.jpg",
+   "layout": "super_multi_iva",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "real3-03-vtc.jpg",
+   "layout": "vtc",
+   "campo": "emisor.nombre",
+   "pred": "Movilitat Urbana VIC, S.L.",
+   "real": "Movilitat Urbana VTC, S.L."
+  },
+  {
+   "id": "real3-03-vtc.jpg",
+   "layout": "vtc",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B17563420"
+  },
+  {
+   "id": "real3-03-vtc.jpg",
+   "layout": "vtc",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 38.18
+  },
+  {
+   "id": "real3-03-vtc.jpg",
+   "layout": "vtc",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 3.82
+  },
+  {
+   "id": "real3-04-correos.jpg",
+   "layout": "correos",
+   "campo": "emisor.nombre",
+   "pred": "CORREUS 1 TELÉGRAFS DEL NORD, S.A.",
+   "real": "Correus i Telègrafs del Nord, S.A."
+  },
+  {
+   "id": "real3-06-renting.jpg",
+   "layout": "renting",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B17563420"
+  },
+  {
+   "id": "real3-06-renting.jpg",
+   "layout": "renting",
+   "campo": "numero",
+   "pred": "RM/26",
+   "real": "RM/26/0098812"
+  },
+  {
+   "id": "real3-06-renting.jpg",
+   "layout": "renting",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-11-01"
+  },
+  {
+   "id": "real3-06-renting.jpg",
+   "layout": "renting",
+   "campo": "base_imponible",
+   "pred": 310.0,
+   "real": 332.0
+  },
+  {
+   "id": "real3-09-tabla_horizontal.jpg",
+   "layout": "tabla_horizontal",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Imprès Digital Roses SL"
+  },
+  {
+   "id": "real4-01-dos_columnas.jpg",
+   "layout": "dos_columnas",
+   "campo": "emisor.nombre",
+   "pred": "Laia vidal Ferrer Taller Grafic Empordá, S.L.",
+   "real": "Laia Vidal Ferrer"
+  },
+  {
+   "id": "real4-02-marketplace_pedido.jpg",
+   "layout": "marketplace_pedido",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 45.45
+  },
+  {
+   "id": "real4-02-marketplace_pedido.jpg",
+   "layout": "marketplace_pedido",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 9.54
+  },
+  {
+   "id": "real4-03-inversion_sujeto_pasivo.jpg",
+   "layout": "inversion_sujeto_pasivo",
+   "campo": "emisor.nombre",
+   "pred": "CONSTRUCCIONS I REFORMES L'ESTANY, S.L. ES",
+   "real": "Construccions i Reformes l'Estany, S.L."
+  },
+  {
+   "id": "real4-03-inversion_sujeto_pasivo.jpg",
+   "layout": "inversion_sujeto_pasivo",
+   "campo": "base_imponible",
+   "pred": 0.0,
+   "real": 2400.0
+  },
+  {
+   "id": "real4-03-inversion_sujeto_pasivo.jpg",
+   "layout": "inversion_sujeto_pasivo",
+   "campo": "cuota_iva",
+   "pred": 2400.0,
+   "real": 0.0
+  },
+  {
+   "id": "real4-05-ticket_parking.jpg",
+   "layout": "ticket_parking",
+   "campo": "emisor.nombre",
+   "pred": "APARCAMENTS MUNICIPALS EMPORDA SA 0",
+   "real": "Aparcaments Municipals Emporda SA"
+  },
+  {
+   "id": "real4-05-ticket_parking.jpg",
+   "layout": "ticket_parking",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 2.64
+  },
+  {
+   "id": "real4-05-ticket_parking.jpg",
+   "layout": "ticket_parking",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 0.56
+  },
+  {
+   "id": "real4-05-ticket_parking.jpg",
+   "layout": "ticket_parking",
+   "campo": "total",
+   "pred": null,
+   "real": 3.2
+  },
+  {
+   "id": "real4-08-catalan_data_llarga.jpg",
+   "layout": "catalan_data_llarga",
+   "campo": "numero",
+   "pred": null,
+   "real": "26/0031"
+  },
+  {
+   "id": "real4-09-ocr_taller.jpg",
+   "layout": "ocr_taller",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "B17563420"
+  },
+  {
+   "id": "real4-09-ocr_taller.jpg",
+   "layout": "ocr_taller",
+   "campo": "numero",
+   "pred": "TM-26",
+   "real": "TM-26/1452"
+  },
+  {
+   "id": "real4-09-ocr_taller.jpg",
+   "layout": "ocr_taller",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-11-20"
+  },
+  {
+   "id": "real5-03-mayorista_pronto_pago.jpg",
+   "layout": "mayorista_pronto_pago",
+   "campo": "emisor.nombre",
+   "pred": "Importe brutc 500",
+   "real": "Magatzems Mayoristas del Ter, S.A."
+  },
+  {
+   "id": "real5-03-mayorista_pronto_pago.jpg",
+   "layout": "mayorista_pronto_pago",
+   "campo": "cuota_iva",
+   "pred": 127.38,
+   "real": 102.9
+  },
+  {
+   "id": "real5-03-mayorista_pronto_pago.jpg",
+   "layout": "mayorista_pronto_pago",
+   "campo": "recargo_equivalencia",
+   "pred": 1.0,
+   "real": 25.48
+  },
+  {
+   "id": "real5-08-suscripcion_periodo.jpg",
+   "layout": "suscripcion_periodo",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "NubeGestor Software, S.L."
+  }
+ ]
+}

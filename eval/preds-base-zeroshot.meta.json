@@ -1,0 +1,9 @@
+{
+ "name": "base-zeroshot",
+ "adapter": null,
+ "n": 340,
+ "json_ok": 330,
+ "seconds": 177.2,
+ "s_per_doc_gpu_batched": 0.521,
+ "peak_vram_gb": 5.02
+}

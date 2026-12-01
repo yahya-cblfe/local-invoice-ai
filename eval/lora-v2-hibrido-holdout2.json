@@ -1,0 +1,110 @@
+{
+ "label": "lora-v2-hibrido-holdout2",
+ "fecha_eval": "2026-11-25T09:18:12",
+ "n_docs": 150,
+ "n_facturas": 126,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 24,
+   "tp": 126
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 0.9921,
+  "fecha": 1.0,
+  "base_imponible": 0.9603,
+  "cuota_iva": 0.9921,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9524
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.094,
+  "n_manipuladas": 9,
+  "n_limpias": 117
+ },
+ "revision": {
+  "tasa": 0.1667,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0873
+ },
+ "latencia_ms": {
+  "p50": 1.09,
+  "p95": 1.34
+ },
+ "por_layout": {
+  "marketplace": {
+   "docs": 69,
+   "todos_clave": 0.9275,
+   "campos_clave": 0.9855
+  },
+  "moderna": {
+   "docs": 57,
+   "todos_clave": 0.9825,
+   "campos_clave": 0.9971
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "holdout2-5-00103",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 174.82,
+   "real": 173.82
+  },
+  {
+   "id": "holdout2-5-00001",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 11.28,
+   "real": 32.28
+  },
+  {
+   "id": "holdout2-5-00014",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 262.46,
+   "real": 216.91
+  },
+  {
+   "id": "holdout2-5-00014",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 55.12,
+   "real": 45.55
+  },
+  {
+   "id": "holdout2-5-00070",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 152.84,
+   "real": 162.84
+  },
+  {
+   "id": "holdout2-5-00101",
+   "layout": "moderna",
+   "campo": "numero",
+   "pred": "A-0289",
+   "real": "R-2025/1352"
+  },
+  {
+   "id": "holdout2-5-00097",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 131.72,
+   "real": 121.72
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "label": "base-zeroshot-llm-eval_png",
+ "fecha_eval": "2026-11-25T09:18:14",
+ "n_docs": 60,
+ "n_facturas": 45,
+ "deteccion": {
+  "accuracy": 0.9667,
+  "precision": 1.0,
+  "recall": 0.9556,
+  "matriz": {
+   "tn": 15,
+   "tp": 43,
+   "fn": 2
+  }
+ },
+ "tipo_documento_accuracy": 0.95,
+ "campos": {
+  "emisor.nif": 0.8889,
+  "emisor.nombre": 0.9111,
+  "receptor.nif": 0.7111,
+  "numero": 0.9111,
+  "fecha": 0.9333,
+  "base_imponible": 0.9111,
+  "cuota_iva": 0.9333,
+  "total": 0.9556,
+  "retencion_irpf": 0.9111,
+  "recargo_equivalencia": 0.9556,
+  "_todos_clave": 0.7556
+ },
+ "direccion_accuracy": 0.9767,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 1.0,
+  "n_manipuladas": 1,
+  "n_limpias": 42
+ },
+ "revision": {
+  "tasa": 0.9556,
+  "errores_sin_revision": 0.0444,
+  "revision_innecesaria": 0.7333
+ },
+ "latencia_ms": {
+  "p50": 0.86,
+  "p95": 1.62
+ },
+ "por_layout": {
+  "catalan": {
+   "docs": 3,
+   "todos_clave": 0.6667,
+   "campos_clave": 0.9444
+  },
+  "clasica": {
+   "docs": 4,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "compacta": {
+   "docs": 8,
+   "todos_clave": 0.875,
+   "campos_clave": 0.9792
+  },
+  "minuta": {
+   "docs": 5,
+   "todos_clave": 0.6,
+   "campos_clave": 0.9333
+  },
+  "multi_iva": {
+   "docs": 6,
+   "todos_clave": 0.6667,
+   "campos_clave": 0.9444
+  },
+  "saas": {
+   "docs": 8,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "suministro": {
+   "docs": 4,
+   "todos_clave": 0.5,
+   "campos_clave": 0.5
+  },
+  "ticket": {
+   "docs": 7,
+   "todos_clave": 0.5714,
+   "campos_clave": 0.9286
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "test-21-00015.png",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": "NULL",
+   "real": null
+  },
+  {
+   "id": "test-21-00047.png",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": "A95884078",
+   "real": null
+  },
+  {
+   "id": "test-21-00014.png",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": "NIFNODISPONIBLE",
+   "real": null
+  },
+  {
+   "id": "test-21-00014.png",
+   "layout": "ticket",
+   "campo": "base_imponible",
+   "pred": 85.66,
+   "real": 70.79
+  },
+  {
+   "id": "test-21-00025.png",
+   "layout": "clasica",
+   "campo": "receptor.nif",
+   "pred": "BB6272531",
+   "real": "B86272531"
+  },
+  {
+   "id": "test-21-00017.png",
+   "layout": "ticket",
+   "campo": "receptor.nif",
+   "pred": "****5327",
+   "real": null
+  },
+  {
+   "id": "test-21-00017.png",
+   "layout": "ticket",
+   "campo": "fecha",
+   "pred": "2025-10-07",
+   "real": "2025-07-10"
+  },
+  {
+   "id": "test-21-00057.png",
+   "layout": "ticket",
+   "campo": "numero",
+   "pred": "N: -6432/803814",
+   "real": "6432/803814"
+  },
+  {
+   "id": "test-21-00021.png",
+   "layout": "minuta",
+   "campo": "receptor.nif",
+   "pred": "BO6083141",
+   "real": "B06083141"
+  },
+  {
+   "id": "test-21-00027.png",
+   "layout": "minuta",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 7.0,
+    "importe": 2.12
+   }
+  },
+  {
+   "id": "test-21-00055.png",
+   "layout": "minuta",
+   "campo": "emisor.nif",
+   "pred": "208537922",
+   "real": "20853792Z"
+  },
+  {
+   "id": "test-21-00005.png",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "Factura-2025-2061",
+   "real": "2025-2061"
+  },
+  {
+   "id": "test-21-00041.png",
+   "layout": "saas",
+   "campo": "receptor.nif",
+   "pred": "583773970",
+   "real": "58377397Q"
+  },
+  {
+   "id": "test-21-00050.png",
+   "layout": "suministro",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "A37170883"
+  },
+  {
+   "id": "test-21-00050.png",
+   "layout": "suministro",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Horitzó Comunicaciones S.A."
+  },
+  {
+   "id": "test-21-00050.png",
+   "layout": "suministro",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "Y4318418K"
+  },
+  {
+   "id": "test-21-00050.png",
+   "layout": "suministro",
+   "campo": "numero",
+   "pred": null,
+   "real": "25/906"
+  },
+  {
+   "id": "test-21-00050.png",
+   "layout": "suministro",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2025-03-24"
+  },
+  {
+   "id": "test-21-00050.png",
+   "layout": "suministro",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 3.23
+  },
+  {
+   "id": "test-21-00050.png",
+   "layout": "suministro",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 0.68
+  },
+  {
+   "id": "test-21-00050.png",
+   "layout": "suministro",
+   "campo": "total",
+   "pred": null,
+   "real": 3.91
+  },
+  {
+   "id": "test-21-00050.png",
+   "layout": "suministro",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "test-21-00050.png",
+   "layout": "suministro",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "test-21-00034.png",
+   "layout": "catalan",
+   "campo": "cuota_iva",
+   "pred": 537.63,
+   "real": 93.31
+  },
+  {
+   "id": "test-21-00020.png",
+   "layout": "minuta",
+   "campo": "receptor.nif",
+   "pred": "480012902",
+   "real": "48001290Z"
+  },
+  {
+   "id": "test-21-00020.png",
+   "layout": "minuta",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 7.0,
+    "importe": 27.23
+   }
+  },
+  {
+   "id": "test-21-00037.png",
+   "layout": "compacta",
+   "campo": "receptor.nif",
+   "pred": "B84A36310",
+   "real": "B84436310"
+  },
+  {
+   "id": "test-21-00004.png",
+   "layout": "saas",
+   "campo": "emisor.nombre",
+   "pred": "Academia Penés S.L.",
+   "real": "Academia Penyes S.L."
+  },
+  {
+   "id": "test-21-00004.png",
+   "layout": "saas",
+   "campo": "receptor.nif",
+   "pred": "296111778",
+   "real": "29611177B"
+  },
+  {
+   "id": "test-21-00053.png",
+   "layout": "compacta",
+   "campo": "emisor.nombre",
+   "pred": "Hosting Brisa-S.L.U.",
+   "real": "Hosting Brisa S.L.U."
+  },
+  {
+   "id": "test-21-00053.png",
+   "layout": "compacta",
+   "campo": "receptor.nif",
+   "pred": "39116971",
+   "real": "39116971C"
+  },
+  {
+   "id": "test-21-00056.png",
+   "layout": "minuta",
+   "campo": "emisor.nif",
+   "pred": "206380810",
+   "real": "20638081C"
+  },
+  {
+   "id": "test-21-00043.png",
+   "layout": "suministro",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "B36915189"
+  },
+  {
+   "id": "test-21-00043.png",
+   "layout": "suministro",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Tramuntana Telecom S.L."
+  },
+  {
+   "id": "test-21-00043.png",
+   "layout": "suministro",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "12443429S"
+  },
+  {
+   "id": "test-21-00043.png",
+   "layout": "suministro",
+   "campo": "numero",
+   "pred": null,
+   "real": "A-2021"
+  },
+  {
+   "id": "test-21-00043.png",
+   "layout": "suministro",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-10-03"
+  },
+  {
+   "id": "test-21-00043.png",
+   "layout": "suministro",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 84.58
+  },
+  {
+   "id": "test-21-00043.png",
+   "layout": "suministro",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 17.76
+  },
+  {
+   "id": "test-21-00043.png",
+   "layout": "suministro",
+   "campo": "total",
+   "pred": null,
+   "real": 102.34
+  },
+  {
+   "id": "test-21-00043.png",
+   "layout": "suministro",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "test-21-00043.png",
+   "layout": "suministro",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "test-21-00031.png",
+   "layout": "multi_iva",
+   "campo": "emisor.nif",
+   "pred": "ESBE93299998",
+   "real": "B93299998"
+  },
+  {
+   "id": "test-21-00036.png",
+   "layout": "multi_iva",
+   "campo": "base_imponible",
+   "pred": 1795.73,
+   "real": 3822.32
+  }
+ ]
+}

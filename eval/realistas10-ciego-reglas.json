@@ -1,0 +1,133 @@
+{
+ "label": "realistas10-ciego-reglas",
+ "fecha_eval": "2026-11-25T14:39:40",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 0.9,
+  "precision": 0.8889,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 8,
+   "tn": 1,
+   "fp": 1
+  }
+ },
+ "tipo_documento_accuracy": 0.9,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.875,
+  "receptor.nif": 1.0,
+  "numero": 0.875,
+  "fecha": 0.875,
+  "base_imponible": 0.875,
+  "cuota_iva": 0.875,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.75
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.75,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.25,
+  "n_manipuladas": 0,
+  "n_limpias": 8
+ },
+ "revision": {
+  "tasa": 0.375,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.125
+ },
+ "latencia_ms": {
+  "p50": 2.06,
+  "p95": 6.41
+ },
+ "por_layout": {
+  "abogado_provision_fondos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ads_irlanda": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_hoja_calculo": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_intracomunitaria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_saas": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "emitida_ticket_tienda": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "formacion_con_iva": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "resumen_antes_detalle": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "otros_gastos",
+   "pred": "suministros",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real10-01-emitida_saas",
+   "layout": "emitida_saas",
+   "campo": "numero",
+   "pred": null,
+   "real": "2026-0412"
+  },
+  {
+   "id": "real10-01-emitida_saas",
+   "layout": "emitida_saas",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-11-01"
+  },
+  {
+   "id": "real10-04-emitida_ticket_tienda",
+   "layout": "emitida_ticket_tienda",
+   "campo": "base_imponible",
+   "pred": 6.3,
+   "real": 30.0
+  },
+  {
+   "id": "real10-04-emitida_ticket_tienda",
+   "layout": "emitida_ticket_tienda",
+   "campo": "cuota_iva",
+   "pred": 30.0,
+   "real": 6.3
+  },
+  {
+   "id": "real10-06-ads_irlanda",
+   "layout": "ads_irlanda",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Fictional Ads Ireland Limited"
+  }
+ ]
+}

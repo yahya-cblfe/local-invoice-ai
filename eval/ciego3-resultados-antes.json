@@ -1,0 +1,52 @@
+{
+ "modo": "reglas",
+ "ocr2": false,
+ "conjuntos": {
+  "escaneado": {
+   "n": 14,
+   "todos_clave": 0.25,
+   "deteccion": 0.8571,
+   "revision": 14,
+   "errores_sin_revision": 0.0,
+   "categoria": 0.5,
+   "auto_ok": 0,
+   "error_mudo": 0
+  },
+  "fotos": {
+   "n": 14,
+   "todos_clave": 0.25,
+   "deteccion": 0.9286,
+   "revision": 11,
+   "errores_sin_revision": 0.0833,
+   "categoria": 0.5,
+   "auto_ok": 2,
+   "error_mudo": 1
+  },
+  "realistas18": {
+   "n": 14,
+   "todos_clave": 0.25,
+   "deteccion": 0.9286,
+   "revision": 9,
+   "errores_sin_revision": 0.0833,
+   "categoria": 0.5,
+   "auto_ok": 4,
+   "error_mudo": 1
+  },
+  "tickets": {
+   "n": 10,
+   "todos_clave": 0.0,
+   "deteccion": 0.6,
+   "revision": 10,
+   "errores_sin_revision": 0.0,
+   "categoria": 0.8333,
+   "auto_ok": 0,
+   "error_mudo": 0
+  }
+ },
+ "total": {
+  "n": 52,
+  "auto_ok": 6,
+  "revision": 44,
+  "error_mudo": 2
+ }
+}

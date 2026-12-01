@@ -1,0 +1,82 @@
+{
+ "es_factura": true,
+ "tipo_documento": "factura",
+ "emisor": {
+  "nombre": "Berta Riera Soler",
+  "nif": "78207273M"
+ },
+ "receptor": {
+  "nombre": "Serveis Digitals Tramuntana S.L.",
+  "nif": "B17345679"
+ },
+ "numero": "F-2025-1466",
+ "fecha": "2025-02-16",
+ "base_imponible": 1137.62,
+ "desglose_iva": [
+  {
+   "tipo": 21.0,
+   "base": 1137.62,
+   "cuota": 238.9
+  }
+ ],
+ "cuota_iva": 238.9,
+ "recargo_equivalencia": 0.0,
+ "retencion_irpf": {
+  "tipo": 15.0,
+  "importe": 170.64
+ },
+ "total": 1205.88,
+ "moneda": "EUR",
+ "direccion": "gasto",
+ "categoria": "servicios_profesionales",
+ "_meta": {
+  "layout": "catalan",
+  "idioma": "ca",
+  "descuadre": false,
+  "mis_nifs": [
+   "B17345679"
+  ],
+  "rectifica": null,
+  "exento_txt": null,
+  "desglose_full": [
+   {
+    "tipo": 21.0,
+    "base": 1137.62,
+    "cuota": 238.9
+   }
+  ],
+  "emisor_dir": "C/ de la Muralla, 95, 25002 Lleida (Lleida)",
+  "receptor_dir": "C/ Nou, 12, 17600 Figueres (Girona)",
+  "lineas": [
+   {
+    "descripcion": "Honorarios asesoría fiscal y contable febrero",
+    "cantidad": 1,
+    "precio": 85.83,
+    "importe": 85.83,
+    "tipo": 21
+   },
+   {
+    "descripcion": "Redacción de contrato mercantil",
+    "cantidad": 1,
+    "precio": 495.78,
+    "importe": 495.78,
+    "tipo": 21
+   },
+   {
+    "descripcion": "Traducción jurada documentos",
+    "cantidad": 1,
+    "precio": 128.54,
+    "importe": 128.54,
+    "tipo": 21
+   },
+   {
+    "descripcion": "Diseño de logotipo e identidad",
+    "cantidad": 1,
+    "precio": 427.47,
+    "importe": 427.47,
+    "tipo": 21
+   }
+  ],
+  "vencimiento": "2025-03-03"
+ }
+}

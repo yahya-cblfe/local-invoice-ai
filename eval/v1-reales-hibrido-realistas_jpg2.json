@@ -1,0 +1,165 @@
+{
+ "label": "v1-reales-hibrido-realistas_jpg2",
+ "fecha_eval": "2026-11-26T00:40:30",
+ "n_docs": 20,
+ "n_facturas": 16,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 4,
+   "tp": 16
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.875,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 0.9375,
+  "cuota_iva": 0.9375,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9375
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.9333,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.0625,
+  "n_manipuladas": 0,
+  "n_limpias": 16
+ },
+ "revision": {
+  "tasa": 0.25,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.1875
+ },
+ "latencia_ms": {
+  "p50": 1.35,
+  "p95": 1.65
+ },
+ "por_layout": {
+  "alquiler_maquinaria_fianza": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "cif_en_pie": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "cliente_primero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "descuento_global": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "devolucion_en_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_particular": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "euros_enteros_letras": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gas_catala": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "llibreria_4_21": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "muchos_numeros": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "proveedor_frances": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_cadena_tpv": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "totales_por_linea": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "transportista_irpf1": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "tres_tipos_re": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "vencimiento_primero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "compras_mercaderias",
+   "pred": "servicios_bancarios",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real7-10-totales_por_linea.jpg",
+   "layout": "totales_por_linea",
+   "campo": "emisor.nombre",
+   "pred": "ESTUDI CREATIU-ROSES, S.L.",
+   "real": "Estudi Creatiu Roses, S.L."
+  },
+  {
+   "id": "real6-01-llibreria_4_21.jpg",
+   "layout": "llibreria_4_21",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 23.51
+  },
+  {
+   "id": "real6-01-llibreria_4_21.jpg",
+   "layout": "llibreria_4_21",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 1.99
+  },
+  {
+   "id": "real6-05-transportista_irpf1.jpg",
+   "layout": "transportista_irpf1",
+   "campo": "emisor.nombre",
+   "pred": "TRANSPORTS MARC RÓCA",
+   "real": "Marc Roca Batlle"
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "label": "lora-llm-holdout2",
+ "fecha_eval": "2026-11-25T09:18:09",
+ "n_docs": 150,
+ "n_facturas": 126,
+ "deteccion": {
+  "accuracy": 0.9933,
+  "precision": 1.0,
+  "recall": 0.9921,
+  "matriz": {
+   "tn": 24,
+   "tp": 125,
+   "fn": 1
+  }
+ },
+ "tipo_documento_accuracy": 0.9933,
+ "campos": {
+  "emisor.nif": 0.9921,
+  "emisor.nombre": 0.9921,
+  "receptor.nif": 0.9921,
+  "numero": 0.9841,
+  "fecha": 0.9921,
+  "base_imponible": 0.9048,
+  "cuota_iva": 0.8889,
+  "total": 0.9921,
+  "retencion_irpf": 0.9921,
+  "recargo_equivalencia": 0.9921,
+  "_todos_clave": 0.8571
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.1034,
+  "n_manipuladas": 9,
+  "n_limpias": 116
+ },
+ "revision": {
+  "tasa": 0.1746,
+  "errores_sin_revision": 0.0079,
+  "revision_innecesaria": 0.0079
+ },
+ "latencia_ms": {
+  "p50": 1.02,
+  "p95": 1.27
+ },
+ "por_layout": {
+  "marketplace": {
+   "docs": 69,
+   "todos_clave": 0.7681,
+   "campos_clave": 0.942
+  },
+  "moderna": {
+   "docs": 57,
+   "todos_clave": 0.9649,
+   "campos_clave": 0.9795
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "holdout2-5-00103",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 29.55,
+   "real": 0.0
+  },
+  {
+   "id": "holdout2-5-00001",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 39.06,
+   "real": 32.28
+  },
+  {
+   "id": "holdout2-5-00023",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 18.88,
+   "real": 0.0
+  },
+  {
+   "id": "holdout2-5-00087",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 168.56,
+   "real": 0.0
+  },
+  {
+   "id": "holdout2-5-00070",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 187.04,
+   "real": 162.84
+  },
+  {
+   "id": "holdout2-5-00036",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 227.66,
+   "real": 0.0
+  },
+  {
+   "id": "holdout2-5-00084",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 74.25,
+   "real": 0.0
+  },
+  {
+   "id": "holdout2-5-00101",
+   "layout": "moderna",
+   "campo": "numero",
+   "pred": "A-0289",
+   "real": "R-2025/1352"
+  },
+  {
+   "id": "holdout2-5-00046",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 220.86,
+   "real": 186.33
+  },
+  {
+   "id": "holdout2-5-00046",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 33.45,
+   "real": 34.53
+  },
+  {
+   "id": "holdout2-5-00094",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 90.26,
+   "real": 83.38
+  },
+  {
+   "id": "holdout2-5-00094",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 5.91,
+   "real": 6.88
+  },
+  {
+   "id": "holdout2-5-00137",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 168.97,
+   "real": 157.42
+  },
+  {
+   "id": "holdout2-5-00137",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 8.75,
+   "real": 11.55
+  },
+  {
+   "id": "holdout2-5-00086",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 495.89,
+   "real": 415.59
+  },
+  {
+   "id": "holdout2-5-00086",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 78.66,
+   "real": 80.3
+  },
+  {
+   "id": "holdout2-5-00114",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 106.19,
+   "real": 94.69
+  },
+  {
+   "id": "holdout2-5-00065",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 481.65,
+   "real": 406.91
+  },
+  {
+   "id": "holdout2-5-00065",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 72.22,
+   "real": 74.74
+  },
+  {
+   "id": "holdout2-5-00093",
+   "layout": "moderna",
+   "campo": "emisor.nif",
+   "pred": null,
+   "real": "B41515446"
+  },
+  {
+   "id": "holdout2-5-00093",
+   "layout": "moderna",
+   "campo": "emisor.nombre",
+   "pred": null,
+   "real": "Distribuciones Iberia Norte S.L."
+  },
+  {
+   "id": "holdout2-5-00093",
+   "layout": "moderna",
+   "campo": "receptor.nif",
+   "pred": null,
+   "real": "42154414Z"
+  },
+  {
+   "id": "holdout2-5-00093",
+   "layout": "moderna",
+   "campo": "numero",
+   "pred": null,
+   "real": "001299"
+  },
+  {
+   "id": "holdout2-5-00093",
+   "layout": "moderna",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-09-15"
+  },
+  {
+   "id": "holdout2-5-00093",
+   "layout": "moderna",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 85.11
+  },
+  {
+   "id": "holdout2-5-00093",
+   "layout": "moderna",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 6.26
+  },
+  {
+   "id": "holdout2-5-00093",
+   "layout": "moderna",
+   "campo": "total",
+   "pred": null,
+   "real": 91.37
+  },
+  {
+   "id": "holdout2-5-00093",
+   "layout": "moderna",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": null
+  },
+  {
+   "id": "holdout2-5-00093",
+   "layout": "moderna",
+   "campo": "recargo_equivalencia",
+   "pred": null,
+   "real": 0.0
+  },
+  {
+   "id": "holdout2-5-00097",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 153.31,
+   "real": 121.72
+  },
+  {
+   "id": "holdout2-5-00097",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 20.65,
+   "real": 21.59
+  },
+  {
+   "id": "holdout2-5-00056",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 432.71,
+   "real": 379.88
+  },
+  {
+   "id": "holdout2-5-00056",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 46.49,
+   "real": 52.83
+  },
+  {
+   "id": "holdout2-5-00032",
+   "layout": "marketplace",
+   "campo": "base_imponible",
+   "pred": 399.44,
+   "real": 337.81
+  },
+  {
+   "id": "holdout2-5-00032",
+   "layout": "marketplace",
+   "campo": "cuota_iva",
+   "pred": 59.44,
+   "real": 61.63
+  }
+ ]
+}

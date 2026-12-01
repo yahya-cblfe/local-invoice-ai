@@ -1,0 +1,2905 @@
+{
+ "configs": {
+  "reglas": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 60,
+    "auto_ok": 64,
+    "revision": 15,
+    "error_mudo": 1
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 35,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 10,
+    "revision": 2,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 9,
+    "auto_ok": 9,
+    "revision": 3,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 7,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 8,
+    "auto_ok": 9,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 8,
+    "auto_ok": 7,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 8,
+    "auto_ok": 9,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 1,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 8,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 7,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 2,
+    "auto_ok": 1,
+    "revision": 9,
+    "error_mudo": 2
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 27,
+    "auto_ok": 15,
+    "revision": 31,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 44,
+    "revision": 12,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 66,
+    "revision": 14,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 35,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 10,
+    "revision": 2,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 9,
+    "revision": 3,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 8,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 9,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 8,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 1,
+    "revision": 10,
+    "error_mudo": 1
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 7,
+    "revision": 39,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 47,
+    "revision": 9,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1+v3_veto": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 55,
+    "revision": 25,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 35,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 6,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 6,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 3,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 5,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 7,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 4,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 4,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 0,
+    "revision": 46,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 39,
+    "revision": 17,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1+v3_creible": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 65,
+    "revision": 15,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 35,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 10,
+    "revision": 2,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 8,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 5,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 7,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 8,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 1,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 2,
+    "revision": 44,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 46,
+    "revision": 10,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1+v3_rescate": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 56,
+    "revision": 24,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 36,
+    "revision": 3,
+    "error_mudo": 1
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 9,
+    "revision": 3,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 6,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 6,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 9,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 5,
+    "revision": 8,
+    "error_mudo": 1
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 7,
+    "error_mudo": 1
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 10,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 6,
+    "revision": 9,
+    "error_mudo": 1
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 2,
+    "revision": 44,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 41,
+    "revision": 15,
+    "error_mudo": 0
+   }
+  },
+  "solo_qwen3:1.7b": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 40,
+    "auto_ok": 35,
+    "revision": 41,
+    "error_mudo": 4
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 27,
+    "auto_ok": 20,
+    "revision": 19,
+    "error_mudo": 1
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 6,
+    "auto_ok": 6,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 4,
+    "auto_ok": 5,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 4,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 3,
+    "error_mudo": 1
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 7,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 5,
+    "auto_ok": 3,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 6,
+    "auto_ok": 5,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 5,
+    "revision": 9,
+    "error_mudo": 2
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 8,
+    "auto_ok": 5,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 7,
+    "auto_ok": 5,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 1,
+    "auto_ok": 4,
+    "revision": 37,
+    "error_mudo": 5
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 32,
+    "auto_ok": 24,
+    "revision": 27,
+    "error_mudo": 5
+   }
+  },
+  "hibrido_v1+qwen3:1.7b_veto": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 42,
+    "revision": 38,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 26,
+    "revision": 14,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 7,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 5,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 4,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 4,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 5,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 7,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 4,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 4,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 2,
+    "revision": 44,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 30,
+    "revision": 26,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1+qwen3:1.7b_creible": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 58,
+    "revision": 22,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 27,
+    "revision": 13,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 10,
+    "revision": 2,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 8,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 8,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 7,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 5,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 4,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 1,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 5,
+    "revision": 41,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 38,
+    "revision": 18,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1+qwen3:1.7b_rescate": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 43,
+    "revision": 37,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 26,
+    "revision": 13,
+    "error_mudo": 1
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 6,
+    "revision": 5,
+    "error_mudo": 1
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 4,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 9,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 4,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 5,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 10,
+    "revision": 5,
+    "error_mudo": 1
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 5,
+    "revision": 10,
+    "error_mudo": 1
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 9,
+    "error_mudo": 1
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 3,
+    "revision": 43,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 32,
+    "revision": 23,
+    "error_mudo": 1
+   }
+  },
+  "solo_qwen3:4b": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 47,
+    "auto_ok": 42,
+    "revision": 35,
+    "error_mudo": 3
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 27,
+    "auto_ok": 22,
+    "revision": 17,
+    "error_mudo": 1
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 7,
+    "auto_ok": 7,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 6,
+    "auto_ok": 7,
+    "revision": 4,
+    "error_mudo": 1
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 7,
+    "auto_ok": 7,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 1,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 7,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 6,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 7,
+    "auto_ok": 7,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 1,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 11,
+    "auto_ok": 9,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 12,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 12,
+    "auto_ok": 8,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 1,
+    "auto_ok": 0,
+    "revision": 11,
+    "error_mudo": 1
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 5,
+    "auto_ok": 4,
+    "revision": 37,
+    "error_mudo": 5
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 35,
+    "auto_ok": 32,
+    "revision": 22,
+    "error_mudo": 2
+   }
+  },
+  "hibrido_v1+qwen3:4b_veto": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 50,
+    "revision": 30,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 30,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 7,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 7,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 7,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 4,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 8,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 2,
+    "revision": 44,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 38,
+    "revision": 18,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1+qwen3:4b_creible": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 58,
+    "revision": 22,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 31,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 10,
+    "revision": 2,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 8,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 9,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 8,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 1,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 5,
+    "revision": 41,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 46,
+    "revision": 10,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1+qwen3:4b_rescate": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 51,
+    "revision": 29,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 30,
+    "revision": 9,
+    "error_mudo": 1
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 9,
+    "revision": 3,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 7,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 9,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 4,
+    "revision": 9,
+    "error_mudo": 1
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 10,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 7,
+    "revision": 8,
+    "error_mudo": 1
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 8,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 6,
+    "revision": 40,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 40,
+    "revision": 16,
+    "error_mudo": 0
+   }
+  },
+  "solo_qwen3:8b": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 55,
+    "auto_ok": 51,
+    "revision": 25,
+    "error_mudo": 4
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 27,
+    "auto_ok": 24,
+    "revision": 16,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 6,
+    "auto_ok": 7,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 6,
+    "auto_ok": 6,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 1,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 8,
+    "auto_ok": 7,
+    "revision": 6,
+    "error_mudo": 1
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 7,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 8,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 7,
+    "revision": 7,
+    "error_mudo": 2
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 4,
+    "revision": 11,
+    "error_mudo": 1
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 11,
+    "auto_ok": 5,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 2,
+    "auto_ok": 0,
+    "revision": 11,
+    "error_mudo": 1
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 4,
+    "auto_ok": 6,
+    "revision": 35,
+    "error_mudo": 5
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 29,
+    "auto_ok": 28,
+    "revision": 22,
+    "error_mudo": 6
+   }
+  },
+  "hibrido_v1+qwen3:8b_veto": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 27,
+    "revision": 53,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 24,
+    "revision": 16,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 7,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 5,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 5,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 5,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 4,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 5,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 4,
+    "revision": 12,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 2,
+    "revision": 14,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 11,
+    "error_mudo": 1
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 2,
+    "revision": 44,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 23,
+    "revision": 33,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1+qwen3:8b_creible": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 58,
+    "revision": 22,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 32,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 10,
+    "revision": 2,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 9,
+    "revision": 3,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 7,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 9,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 7,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 5,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 1,
+    "revision": 10,
+    "error_mudo": 1
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 6,
+    "revision": 40,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 40,
+    "revision": 16,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1+qwen3:8b_rescate": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 27,
+    "revision": 53,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 24,
+    "revision": 16,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 6,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 5,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 4,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 5,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 6,
+    "revision": 9,
+    "error_mudo": 1
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 5,
+    "revision": 11,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 11,
+    "error_mudo": 1
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 5,
+    "revision": 41,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 23,
+    "revision": 33,
+    "error_mudo": 0
+   }
+  },
+  "solo_qwen3:14b": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 57,
+    "auto_ok": 53,
+    "revision": 27,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 28,
+    "auto_ok": 24,
+    "revision": 16,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 9,
+    "auto_ok": 9,
+    "revision": 3,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 7,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 1,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 10,
+    "auto_ok": 8,
+    "revision": 5,
+    "error_mudo": 1
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 7,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 8,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 13,
+    "auto_ok": 9,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 12,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 12,
+    "auto_ok": 8,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 6,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 2
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 15,
+    "auto_ok": 9,
+    "revision": 30,
+    "error_mudo": 7
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 41,
+    "auto_ok": 36,
+    "revision": 20,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1+qwen3:14b_veto": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 57,
+    "revision": 23,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 34,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 9,
+    "revision": 3,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 7,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 7,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 5,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 7,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 8,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 1,
+    "revision": 10,
+    "error_mudo": 1
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 7,
+    "revision": 39,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 42,
+    "revision": 14,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1+qwen3:14b_creible": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 65,
+    "revision": 15,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 35,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 10,
+    "revision": 2,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 9,
+    "revision": 3,
+    "error_mudo": 0
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 8,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 9,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 0,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 8,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 10,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 1,
+    "revision": 10,
+    "error_mudo": 1
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 7,
+    "revision": 39,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 47,
+    "revision": 9,
+    "error_mudo": 0
+   }
+  },
+  "hibrido_v1+qwen3:14b_rescate": {
+   "banco/digital": {
+    "n": 80,
+    "facturas": 66,
+    "todos_clave": 63,
+    "auto_ok": 58,
+    "revision": 22,
+    "error_mudo": 0
+   },
+   "banco/escaneado": {
+    "n": 40,
+    "facturas": 30,
+    "todos_clave": 29,
+    "auto_ok": 34,
+    "revision": 6,
+    "error_mudo": 0
+   },
+   "set17/digital": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 10,
+    "auto_ok": 11,
+    "revision": 1,
+    "error_mudo": 0
+   },
+   "set17/escaneado": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 9,
+    "revision": 2,
+    "error_mudo": 1
+   },
+   "set17/foto": {
+    "n": 12,
+    "facturas": 10,
+    "todos_clave": 8,
+    "auto_ok": 8,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set17/ticket": {
+    "n": 4,
+    "facturas": 4,
+    "todos_clave": 0,
+    "auto_ok": 0,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/digital": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 11,
+    "auto_ok": 10,
+    "revision": 4,
+    "error_mudo": 0
+   },
+   "set18/escaneado": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 6,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set18/foto": {
+    "n": 14,
+    "facturas": 12,
+    "todos_clave": 9,
+    "auto_ok": 7,
+    "revision": 7,
+    "error_mudo": 0
+   },
+   "set18/ticket": {
+    "n": 10,
+    "facturas": 10,
+    "todos_clave": 3,
+    "auto_ok": 1,
+    "revision": 9,
+    "error_mudo": 0
+   },
+   "set19/digital": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 11,
+    "revision": 5,
+    "error_mudo": 0
+   },
+   "set19/escaneado": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 10,
+    "auto_ok": 7,
+    "revision": 8,
+    "error_mudo": 1
+   },
+   "set19/foto": {
+    "n": 16,
+    "facturas": 14,
+    "todos_clave": 9,
+    "auto_ok": 8,
+    "revision": 8,
+    "error_mudo": 0
+   },
+   "set19/ticket": {
+    "n": 12,
+    "facturas": 12,
+    "todos_clave": 3,
+    "auto_ok": 1,
+    "revision": 10,
+    "error_mudo": 1
+   },
+   "ajuste/ticket": {
+    "n": 46,
+    "facturas": 40,
+    "todos_clave": 25,
+    "auto_ok": 17,
+    "revision": 29,
+    "error_mudo": 0
+   },
+   "ajuste/foto": {
+    "n": 56,
+    "facturas": 46,
+    "todos_clave": 44,
+    "auto_ok": 44,
+    "revision": 12,
+    "error_mudo": 0
+   }
+  }
+ },
+ "modelos": {
+  "facturalocal-cpu.meta": {
+   "modelo": "facturalocal",
+   "cpu": true,
+   "n": 8,
+   "s_p50": 4.34,
+   "s_media": 4.19,
+   "memoria": [
+    {
+     "modelo": "facturalocal:latest",
+     "ram_total_gb": 1.52,
+     "vram_gb": 0.0
+    }
+   ]
+  },
+  "facturalocal-v3.meta": {
+   "modelo": "facturalocal-v3",
+   "cpu": false,
+   "n": 371,
+   "s_p50": 0.69,
+   "s_media": 0.65,
+   "memoria": [
+    {
+     "modelo": "facturalocal-v3:latest",
+     "ram_total_gb": 1.52,
+     "vram_gb": 1.52
+    }
+   ]
+  },
+  "facturalocal.meta": {
+   "modelo": "facturalocal",
+   "cpu": false,
+   "n": 371,
+   "s_p50": 0.74,
+   "s_media": 0.74,
+   "memoria": [
+    {
+     "modelo": "facturalocal:latest",
+     "ram_total_gb": 1.52,
+     "vram_gb": 1.52
+    }
+   ]
+  },
+  "qwen3_1.7b-cpu.meta": {
+   "modelo": "qwen3:1.7b",
+   "cpu": true,
+   "n": 8,
+   "s_p50": 4.32,
+   "s_media": 4.49,
+   "memoria": [
+    {
+     "modelo": "qwen3:1.7b",
+     "ram_total_gb": 2.04,
+     "vram_gb": 0.0
+    }
+   ]
+  },
+  "qwen3_1.7b.meta": {
+   "modelo": "qwen3:1.7b",
+   "cpu": false,
+   "n": 372,
+   "s_p50": 0.59,
+   "s_media": 0.61,
+   "memoria": [
+    {
+     "modelo": "qwen3:1.7b",
+     "ram_total_gb": 1.87,
+     "vram_gb": 1.87
+    }
+   ]
+  },
+  "qwen3_14b-cpu.meta": {
+   "modelo": "qwen3:14b",
+   "cpu": true,
+   "n": 8,
+   "s_p50": 33.35,
+   "s_media": 34.99,
+   "memoria": [
+    {
+     "modelo": "qwen3:14b",
+     "ram_total_gb": 9.88,
+     "vram_gb": 0.0
+    }
+   ]
+  },
+  "qwen3_14b.meta": {
+   "modelo": "qwen3:14b",
+   "cpu": false,
+   "n": 372,
+   "s_p50": 3.92,
+   "s_media": 3.74,
+   "memoria": [
+    {
+     "modelo": "qwen3:14b",
+     "ram_total_gb": 9.45,
+     "vram_gb": 9.45
+    }
+   ]
+  },
+  "qwen3_4b-cpu.meta": {
+   "modelo": "qwen3:4b",
+   "cpu": true,
+   "n": 8,
+   "s_p50": 9.92,
+   "s_media": 10.82,
+   "memoria": [
+    {
+     "modelo": "qwen3:14b",
+     "ram_total_gb": 11.03,
+     "vram_gb": 11.03
+    },
+    {
+     "modelo": "qwen3:4b",
+     "ram_total_gb": 3.34,
+     "vram_gb": 0.0
+    }
+   ]
+  },
+  "qwen3_4b.meta": {
+   "modelo": "qwen3:4b",
+   "cpu": false,
+   "n": 368,
+   "s_p50": 1.35,
+   "s_media": 1.32,
+   "memoria": [
+    {
+     "modelo": "qwen3:4b",
+     "ram_total_gb": 3.33,
+     "vram_gb": 3.33
+    }
+   ]
+  },
+  "qwen3_8b-cpu.meta": {
+   "modelo": "qwen3:8b",
+   "cpu": true,
+   "n": 8,
+   "s_p50": 17.34,
+   "s_media": 18.84,
+   "memoria": [
+    {
+     "modelo": "qwen3:8b",
+     "ram_total_gb": 5.94,
+     "vram_gb": 0.0
+    },
+    {
+     "modelo": "qwen3:4b",
+     "ram_total_gb": 3.33,
+     "vram_gb": 3.33
+    },
+    {
+     "modelo": "facturalocal:latest",
+     "ram_total_gb": 1.52,
+     "vram_gb": 1.52
+    }
+   ]
+  },
+  "qwen3_8b.meta": {
+   "modelo": "qwen3:8b",
+   "cpu": false,
+   "n": 372,
+   "s_p50": 2.14,
+   "s_media": 2.14,
+   "memoria": [
+    {
+     "modelo": "qwen3:8b",
+     "ram_total_gb": 5.59,
+     "vram_gb": 5.59
+    }
+   ]
+  }
+ }
+}

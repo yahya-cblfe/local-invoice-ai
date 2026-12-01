@@ -1,0 +1,111 @@
+{
+ "label": "lora-llm-compuesta",
+ "fecha_eval": "2026-11-25T09:18:11",
+ "n_docs": 150,
+ "n_facturas": 121,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 29,
+   "tp": 121
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.9835,
+  "receptor.nif": 1.0,
+  "numero": 0.9917,
+  "fecha": 0.9917,
+  "base_imponible": 1.0,
+  "cuota_iva": 0.9752,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9587
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.9889,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0094,
+  "n_manipuladas": 15,
+  "n_limpias": 106
+ },
+ "revision": {
+  "tasa": 0.1653,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0165
+ },
+ "latencia_ms": {
+  "p50": 1.0,
+  "p95": 1.36
+ },
+ "por_layout": {
+  "compuesta": {
+   "docs": 121,
+   "todos_clave": 0.9587,
+   "campos_clave": 0.9931
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "servicios_profesionales",
+   "pred": "alquiler",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "comp-15",
+   "layout": "compuesta",
+   "campo": "emisor.nombre",
+   "pred": "Consultoríía Pirineu S.A.",
+   "real": "Consultoría Pirineu S.A."
+  },
+  {
+   "id": "comp-89",
+   "layout": "compuesta",
+   "campo": "emisor.nombre",
+   "pred": "Caix Penyes S.L.",
+   "real": "Caixa Penyes S.L."
+  },
+  {
+   "id": "comp-66",
+   "layout": "compuesta",
+   "campo": "cuota_iva",
+   "pred": 145.92,
+   "real": 147.42
+  },
+  {
+   "id": "comp-4",
+   "layout": "compuesta",
+   "campo": "fecha",
+   "pred": "2011-06-05",
+   "real": "2025-06-05"
+  },
+  {
+   "id": "comp-63",
+   "layout": "compuesta",
+   "campo": "numero",
+   "pred": "63766",
+   "real": "F-2025-1851"
+  },
+  {
+   "id": "comp-139",
+   "layout": "compuesta",
+   "campo": "cuota_iva",
+   "pred": 79.17,
+   "real": 16.63
+  },
+  {
+   "id": "comp-145",
+   "layout": "compuesta",
+   "campo": "cuota_iva",
+   "pred": 109.05,
+   "real": 27.66
+  }
+ ]
+}

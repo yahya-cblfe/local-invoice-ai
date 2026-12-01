@@ -1,0 +1,125 @@
+{
+ "label": "lora-jpg-hibrido-eval_jpg",
+ "fecha_eval": "2026-11-25T09:18:14",
+ "n_docs": 80,
+ "n_facturas": 59,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 21,
+   "tp": 59
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.9831,
+  "receptor.nif": 1.0,
+  "numero": 0.9831,
+  "fecha": 1.0,
+  "base_imponible": 0.9831,
+  "cuota_iva": 0.9831,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9661
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.9808,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0189,
+  "n_manipuladas": 6,
+  "n_limpias": 53
+ },
+ "revision": {
+  "tasa": 0.1864,
+  "errores_sin_revision": 0.0169,
+  "revision_innecesaria": 0.0678
+ },
+ "latencia_ms": {
+  "p50": 0.99,
+  "p95": 1.37
+ },
+ "por_layout": {
+  "catalan": {
+   "docs": 11,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "clasica": {
+   "docs": 8,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "compacta": {
+   "docs": 4,
+   "todos_clave": 0.75,
+   "campos_clave": 0.9167
+  },
+  "minuta": {
+   "docs": 5,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "multi_iva": {
+   "docs": 10,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas": {
+   "docs": 4,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "suministro": {
+   "docs": 11,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket": {
+   "docs": 6,
+   "todos_clave": 0.8333,
+   "campos_clave": 0.9722
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "publicidad_marketing",
+   "pred": "transporte_mensajeria",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "test-23-00039.jpg",
+   "layout": "ticket",
+   "campo": "emisor.nombre",
+   "pred": "BAR_CAP DE CREUS S.L.",
+   "real": "Bar Cap de Creus S.L."
+  },
+  {
+   "id": "test-23-00039.jpg",
+   "layout": "ticket",
+   "campo": "numero",
+   "pred": "17-512223",
+   "real": "T7-512223"
+  },
+  {
+   "id": "test-23-00044.jpg",
+   "layout": "compacta",
+   "campo": "base_imponible",
+   "pred": 1700.74,
+   "real": -1700.74
+  },
+  {
+   "id": "test-23-00044.jpg",
+   "layout": "compacta",
+   "campo": "cuota_iva",
+   "pred": -3758.64,
+   "real": -357.16
+  }
+ ]
+}

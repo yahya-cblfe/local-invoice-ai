@@ -1,0 +1,154 @@
+{
+ "label": "lora-llm-eval_png",
+ "fecha_eval": "2026-11-25T09:18:09",
+ "n_docs": 60,
+ "n_facturas": 45,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 15,
+   "tp": 45
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 0.9556,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 0.8444,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9556
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0,
+  "n_manipuladas": 1,
+  "n_limpias": 44
+ },
+ "revision": {
+  "tasa": 0.2222,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.1556
+ },
+ "latencia_ms": {
+  "p50": 0.85,
+  "p95": 1.35
+ },
+ "por_layout": {
+  "catalan": {
+   "docs": 3,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "clasica": {
+   "docs": 4,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "compacta": {
+   "docs": 8,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "minuta": {
+   "docs": 5,
+   "todos_clave": 0.6,
+   "campos_clave": 0.9333
+  },
+  "multi_iva": {
+   "docs": 6,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas": {
+   "docs": 8,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "suministro": {
+   "docs": 4,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket": {
+   "docs": 7,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "test-21-00025.png",
+   "layout": "clasica",
+   "campo": "receptor.nif",
+   "pred": "B62725311",
+   "real": "B86272531"
+  },
+  {
+   "id": "test-21-00055.png",
+   "layout": "minuta",
+   "campo": "emisor.nif",
+   "pred": "208537922",
+   "real": "20853792Z"
+  },
+  {
+   "id": "test-21-00041.png",
+   "layout": "saas",
+   "campo": "receptor.nif",
+   "pred": "583773970",
+   "real": "58377397Q"
+  },
+  {
+   "id": "test-21-00020.png",
+   "layout": "minuta",
+   "campo": "receptor.nif",
+   "pred": "480012902",
+   "real": "48001290Z"
+  },
+  {
+   "id": "test-21-00037.png",
+   "layout": "compacta",
+   "campo": "receptor.nif",
+   "pred": "B84A36310",
+   "real": "B84436310"
+  },
+  {
+   "id": "test-21-00004.png",
+   "layout": "saas",
+   "campo": "receptor.nif",
+   "pred": "296111778",
+   "real": "29611177B"
+  },
+  {
+   "id": "test-21-00053.png",
+   "layout": "compacta",
+   "campo": "receptor.nif",
+   "pred": "39116971",
+   "real": "39116971C"
+  },
+  {
+   "id": "test-21-00056.png",
+   "layout": "minuta",
+   "campo": "emisor.nif",
+   "pred": "206380810",
+   "real": "20638081C"
+  },
+  {
+   "id": "test-21-00043.png",
+   "layout": "suministro",
+   "campo": "receptor.nif",
+   "pred": "124434298",
+   "real": "12443429S"
+  }
+ ]
+}

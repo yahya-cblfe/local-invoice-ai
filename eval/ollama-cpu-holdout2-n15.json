@@ -1,0 +1,19 @@
+{
+ "modelo": "facturalocal",
+ "cpu_only": true,
+ "threads": 4,
+ "split": "holdout2",
+ "n": 15,
+ "s_por_doc_p50": 2.41,
+ "s_por_doc_max": 3.91,
+ "hibrido": {
+  "todos_clave": 0.8667,
+  "errores_sin_revision": 0.0,
+  "revision": 0.1333
+ },
+ "llm": {
+  "todos_clave": 0.7333,
+  "errores_sin_revision": 0.0,
+  "revision": 0.4
+ }
+}

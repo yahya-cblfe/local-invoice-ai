@@ -1,0 +1,150 @@
+{
+ "empresa_demo": {
+  "nombre": "Serveis Digitals Tramuntana S.L.",
+  "nif": "B17345679",
+  "direccion": "C/ Nou, 12, 17600 Figueres (Girona)",
+  "persona": false
+ },
+ "documentos": [
+  {
+   "archivo": "01_factura_fontaneria.pdf",
+   "layout": "clasica",
+   "tipo": "factura",
+   "emisor": "Electricidad Duero S.L.",
+   "total": 255.88,
+   "descuadre": false
+  },
+  {
+   "archivo": "02_ticket_gasolinera.png",
+   "layout": "ticket",
+   "tipo": "factura_simplificada",
+   "emisor": "Parking Faro S.L.",
+   "total": 270.99,
+   "descuadre": false
+  },
+  {
+   "archivo": "03_minuta_abogado_irpf.pdf",
+   "layout": "minuta",
+   "tipo": "factura",
+   "emisor": "Pablo Riera Delgado",
+   "total": 1136.85,
+   "descuadre": false
+  },
+  {
+   "archivo": "04_mayorista_multi_iva.pdf",
+   "layout": "multi_iva",
+   "tipo": "factura",
+   "emisor": "Alimentación Sant Pere S.L.",
+   "total": 153.63,
+   "descuadre": false
+  },
+  {
+   "archivo": "05_factura_catalan.jpg",
+   "layout": "catalan",
+   "tipo": "factura",
+   "emisor": "Berta Riera Soler",
+   "total": 1205.88,
+   "descuadre": false
+  },
+  {
+   "archivo": "06_suscripcion_software.pdf",
+   "layout": "saas",
+   "tipo": "factura",
+   "emisor": "Cloud Castell S.L.",
+   "total": 610.94,
+   "descuadre": false
+  },
+  {
+   "archivo": "07_luz_suministro.pdf",
+   "layout": "suministro",
+   "tipo": "factura",
+   "emisor": "Aigües de Roses SL",
+   "total": 444.52,
+   "descuadre": false
+  },
+  {
+   "archivo": "08_factura_emitida_ingreso.pdf",
+   "layout": "clasica",
+   "tipo": "factura",
+   "emisor": "Serveis Digitals Tramuntana S.L.",
+   "total": 176.22,
+   "descuadre": false
+  },
+  {
+   "archivo": "09_rectificativa_abono.pdf",
+   "layout": "compacta",
+   "tipo": "rectificativa",
+   "emisor": "PC Castell Store S.L.",
+   "total": -2336.57,
+   "descuadre": false
+  },
+  {
+   "archivo": "10_descuadre_total.pdf",
+   "layout": "clasica",
+   "tipo": "factura",
+   "emisor": "Floristería Nord S.L.",
+   "total": 302.9,
+   "descuadre": true
+  },
+  {
+   "archivo": "11_tabla_resumen.png",
+   "layout": "tabla_resumen",
+   "tipo": "factura",
+   "emisor": "Ayuntamiento de Sabadell",
+   "total": 606.18,
+   "descuadre": false
+  },
+  {
+   "archivo": "12_correo_factura.txt",
+   "layout": "email_texto",
+   "tipo": "factura",
+   "emisor": "Material de Oficina Albera S.A.",
+   "total": 12.75,
+   "descuadre": false
+  },
+  {
+   "archivo": "13_presupuesto_no_es_factura.pdf",
+   "layout": "neg_presupuesto",
+   "tipo": "no_factura"
+  },
+  {
+   "archivo": "14_albaran_no_es_factura.png",
+   "layout": "neg_albaran",
+   "tipo": "no_factura"
+  },
+  {
+   "archivo": "15_proforma_no_es_factura.pdf",
+   "layout": "neg_proforma",
+   "tipo": "no_factura"
+  },
+  {
+   "archivo": "16_duplicado_de_01.pdf",
+   "tipo": "factura",
+   "nota": "duplicado de 01"
+  },
+  {
+   "archivo": "17_factura_qr_verifactu.jpg",
+   "layout": "foto con QR VeriFactu",
+   "tipo": "factura",
+   "emisor": "Instal·lacions Solars Tramuntana, S.L.",
+   "total": 272.25,
+   "descuadre": false
+  },
+  {
+   "archivo": "18_factura_electronica_facturae.xml",
+   "layout": "factura electrónica Facturae 3.2.2",
+   "tipo": "factura",
+   "emisor": "Subministraments Elèctrics Fictici, S.L.",
+   "total": 332.75,
+   "descuadre": false
+  },
+  {
+   "archivo": "19_factura_pdf_facturx.pdf",
+   "layout": "PDF Factur-X (XML CII adjunto)",
+   "tipo": "factura",
+   "emisor": "Papeterie Lumière SARL",
+   "total": 640.0,
+   "descuadre": false
+  }
+ ]
+}

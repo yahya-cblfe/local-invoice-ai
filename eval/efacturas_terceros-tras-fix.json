@@ -1,0 +1,49 @@
+{
+ "archivos": 14,
+ "facturas": 15,
+ "todos_clave": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0
+ },
+ "direccion": 1.0,
+ "tipo_documento": 1.0,
+ "categoria": 0.7333,
+ "revision": 0.0,
+ "errores_silenciosos": 0,
+ "archivos_rechazados": [],
+ "_errores": [
+  {
+   "id": "02_v32_prefijo_ES_bom.xml",
+   "campo": "categoria",
+   "pred": "compras_mercaderias",
+   "real": "material_oficina"
+  },
+  {
+   "id": "03_descuento_general.xml",
+   "campo": "categoria",
+   "pred": "publicidad_marketing",
+   "real": "reparaciones_mantenimiento"
+  },
+  {
+   "id": "07_rectificativa_negativa.xml",
+   "campo": "categoria",
+   "pred": "compras_mercaderias",
+   "real": "material_oficina"
+  },
+  {
+   "id": "12_ubl_francia_inversion.xml",
+   "campo": "categoria",
+   "pred": "otros_gastos",
+   "real": "compras_mercaderias"
+  }
+ ]
+}

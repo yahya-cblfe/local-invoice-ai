@@ -1,0 +1,398 @@
+{
+ "label": "v1-reales-llm-realistas_jpg3",
+ "fecha_eval": "2026-11-26T00:40:29",
+ "n_docs": 30,
+ "n_facturas": 24,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 24,
+   "tn": 6
+  }
+ },
+ "tipo_documento_accuracy": 0.9333,
+ "campos": {
+  "emisor.nif": 0.9583,
+  "emisor.nombre": 0.5833,
+  "receptor.nif": 0.9167,
+  "numero": 0.8333,
+  "fecha": 0.9167,
+  "base_imponible": 0.9167,
+  "cuota_iva": 0.9167,
+  "total": 0.8333,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 0.9583,
+  "_todos_clave": 0.5
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.65,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.2917,
+  "n_manipuladas": 0,
+  "n_limpias": 24
+ },
+ "revision": {
+  "tasa": 0.4167,
+  "errores_sin_revision": 0.1667,
+  "revision_innecesaria": 0.0833
+ },
+ "latencia_ms": {
+  "p50": 1.3,
+  "p95": 3.29
+ },
+ "por_layout": {
+  "abogado_provision_fondos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "abono_titulo": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "ads_irlanda": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "anticipo_descontado": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "catala_complet": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "descuento_por_linea": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "dos_monedas": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ecotasa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_hoja_calculo": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_intracomunitaria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_saas": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "emitida_ticket_tienda": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "formacion_con_iva": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gasolina_3_decimales": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "pago_parcial": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "peaje": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "precios_3_decimales": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "psicologa_exempta": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "resumen_antes_detalle": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "saldo_anterior": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "taxi_iva_incl": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "ticket_propina": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "total_arriba": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "totales_por_linea_iva_incl": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "compras_mercaderias",
+   "pred": "material_oficina",
+   "n": 2
+  },
+  {
+   "real": "equipos_informaticos",
+   "pred": "material_oficina",
+   "n": 1
+  },
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "software_suscripciones",
+   "n": 1
+  },
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "otros_gastos",
+   "n": 1
+  },
+  {
+   "real": "servicios_profesionales",
+   "pred": "formacion",
+   "n": 1
+  },
+  {
+   "real": "servicios_profesionales",
+   "pred": "alquiler",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real9-07-taxi_iva_incl.jpg",
+   "layout": "taxi_iva_incl",
+   "campo": "emisor.nombre",
+   "pred": "Taxi Figueres S.L.",
+   "real": "Joan Pujol Mas"
+  },
+  {
+   "id": "real9-07-taxi_iva_incl.jpg",
+   "layout": "taxi_iva_incl",
+   "campo": "receptor.nif",
+   "pred": "40871234G",
+   "real": null
+  },
+  {
+   "id": "real9-07-taxi_iva_incl.jpg",
+   "layout": "taxi_iva_incl",
+   "campo": "base_imponible",
+   "pred": 18.5,
+   "real": 16.82
+  },
+  {
+   "id": "real9-07-taxi_iva_incl.jpg",
+   "layout": "taxi_iva_incl",
+   "campo": "cuota_iva",
+   "pred": 1.85,
+   "real": 1.68
+  },
+  {
+   "id": "real9-04-peaje.jpg",
+   "layout": "peaje",
+   "campo": "emisor.nombre",
+   "pred": "Autopistas de Empordà S.A.",
+   "real": "Autopistes de l'Empordà, S.A."
+  },
+  {
+   "id": "real9-04-peaje.jpg",
+   "layout": "peaje",
+   "campo": "base_imponible",
+   "pred": 7.35,
+   "real": 6.07
+  },
+  {
+   "id": "real9-04-peaje.jpg",
+   "layout": "peaje",
+   "campo": "total",
+   "pred": 8.63,
+   "real": 7.35
+  },
+  {
+   "id": "real8-04-ticket_propina.jpg",
+   "layout": "ticket_propina",
+   "campo": "emisor.nombre",
+   "pred": "Restaurante El Port de la Selva S.L.",
+   "real": "Restaurant El Port de la Selva, S.L."
+  },
+  {
+   "id": "real8-04-ticket_propina.jpg",
+   "layout": "ticket_propina",
+   "campo": "total",
+   "pred": 49.0,
+   "real": 44.0
+  },
+  {
+   "id": "real9-08-descuento_por_linea.jpg",
+   "layout": "descuento_por_linea",
+   "campo": "fecha",
+   "pred": "2026-09-09",
+   "real": "2026-11-09"
+  },
+  {
+   "id": "real8-09-total_arriba.jpg",
+   "layout": "total_arriba",
+   "campo": "emisor.nombre",
+   "pred": "Mantenimientos Informáticos de Empordà S.L.",
+   "real": "Manteniments Informàtics de l'Empordà, S.L."
+  },
+  {
+   "id": "real8-03-dos_monedas.jpg",
+   "layout": "dos_monedas",
+   "campo": "recargo_equivalencia",
+   "pred": 130.68,
+   "real": 0.0
+  },
+  {
+   "id": "real9-02-psicologa_exempta.jpg",
+   "layout": "psicologa_exempta",
+   "campo": "cuota_iva",
+   "pred": 60.0,
+   "real": 0.0
+  },
+  {
+   "id": "real9-03-abono_titulo.jpg",
+   "layout": "abono_titulo",
+   "campo": "emisor.nombre",
+   "pred": "Subministrants Gràfics Olot S.L.",
+   "real": "Subministraments Gràfics Olot, S.L."
+  },
+  {
+   "id": "real9-03-abono_titulo.jpg",
+   "layout": "abono_titulo",
+   "campo": "numero",
+   "pred": "F-2026-0388",
+   "real": "AB-2026-004"
+  },
+  {
+   "id": "real8-02-saldo_anterior.jpg",
+   "layout": "saldo_anterior",
+   "campo": "emisor.nombre",
+   "pred": "Telefónica Nord S.A.",
+   "real": "Telecom Nord, S.A."
+  },
+  {
+   "id": "real8-02-saldo_anterior.jpg",
+   "layout": "saldo_anterior",
+   "campo": "total",
+   "pred": 90.5,
+   "real": 60.5
+  },
+  {
+   "id": "real9-06-precios_3_decimales.jpg",
+   "layout": "precios_3_decimales",
+   "campo": "emisor.nombre",
+   "pred": "Etiquetados 1 Adhesius del Ter S.L.",
+   "real": "Etiquetes i Adhesius del Ter, S.L."
+  },
+  {
+   "id": "real9-06-precios_3_decimales.jpg",
+   "layout": "precios_3_decimales",
+   "campo": "numero",
+   "pred": "FAT-26-00731",
+   "real": "EAT-26-00731"
+  },
+  {
+   "id": "real8-01-anticipo_descontado.jpg",
+   "layout": "anticipo_descontado",
+   "campo": "emisor.nombre",
+   "pred": "Fustería Benista Palser S.L.",
+   "real": "Fusteria Ebenista Pals, S.L."
+  },
+  {
+   "id": "real8-01-anticipo_descontado.jpg",
+   "layout": "anticipo_descontado",
+   "campo": "total",
+   "pred": 710.0,
+   "real": 1210.0
+  },
+  {
+   "id": "real9-01-catala_complet.jpg",
+   "layout": "catala_complet",
+   "campo": "emisor.nombre",
+   "pred": "Instalaciones Eléctricas Vilabertran S.L.",
+   "real": "Instal·lacions Elèctriques Vilabertran, S.L."
+  },
+  {
+   "id": "real10-08-resumen_antes_detalle.jpg",
+   "layout": "resumen_antes_detalle",
+   "campo": "emisor.nombre",
+   "pred": "Netejes 1 Serveis Costa Brava S.L.",
+   "real": "Netejes i Serveis Costa Brava, S.L."
+  },
+  {
+   "id": "real10-08-resumen_antes_detalle.jpg",
+   "layout": "resumen_antes_detalle",
+   "campo": "numero",
+   "pred": "Nets-26-1104",
+   "real": "NSC-26-1104"
+  },
+  {
+   "id": "real10-01-emitida_saas.jpg",
+   "layout": "emitida_saas",
+   "campo": "numero",
+   "pred": "12026-0412",
+   "real": "2026-0412"
+  },
+  {
+   "id": "real10-01-emitida_saas.jpg",
+   "layout": "emitida_saas",
+   "campo": "fecha",
+   "pred": "2026-04-12",
+   "real": "2026-11-01"
+  },
+  {
+   "id": "real10-02-emitida_intracomunitaria.jpg",
+   "layout": "emitida_intracomunitaria",
+   "campo": "receptor.nif",
+   "pred": "A123456789",
+   "real": "FR83512345678"
+  },
+  {
+   "id": "real10-06-ads_irlanda.jpg",
+   "layout": "ads_irlanda",
+   "campo": "emisor.nif",
+   "pred": "1E9876543W",
+   "real": "IE9876543W"
+  }
+ ]
+}

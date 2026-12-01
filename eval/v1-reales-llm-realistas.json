@@ -1,0 +1,185 @@
+{
+ "label": "v1-reales-llm-realistas",
+ "fecha_eval": "2026-11-26T00:40:30",
+ "n_docs": 14,
+ "n_facturas": 12,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 2,
+   "tp": 12
+  }
+ },
+ "tipo_documento_accuracy": 0.9286,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.5833,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 0.8333,
+  "cuota_iva": 0.9167,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 0.9167,
+  "_todos_clave": 0.8333
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.8182,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.1667,
+  "n_manipuladas": 0,
+  "n_limpias": 12
+ },
+ "revision": {
+  "tasa": 0.25,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0833
+ },
+ "latencia_ms": {
+  "p50": 1.92,
+  "p95": 2.36
+ },
+ "por_layout": {
+  "alquiler_local": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catalan_forn": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_irpf": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gestoria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "luz_comercializadora": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "marketplace_tabla": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "mayorista_re": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "rectificativa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas_extranjero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "telco_resumen": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_gasolinera": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_restaurante": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "otros_gastos",
+   "pred": "transporte_mensajeria",
+   "n": 1
+  },
+  {
+   "real": "compras_mercaderias",
+   "pred": "publicidad_marketing",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real-07-ticket_gasolinera",
+   "layout": "ticket_gasolinera",
+   "campo": "emisor.nombre",
+   "pred": "La Jonquera Nord S.L.",
+   "real": "E.S. La Jonquera Nord S.L."
+  },
+  {
+   "id": "real-13-catalan_forn",
+   "layout": "catalan_forn",
+   "campo": "emisor.nombre",
+   "pred": "Forn de Pas Sant Llàtzer S.L.",
+   "real": "Forn de Pa Sant Llàtzer, S.L."
+  },
+  {
+   "id": "real-03-ticket_restaurante",
+   "layout": "ticket_restaurante",
+   "campo": "emisor.nombre",
+   "pred": "Restaurante Can Tramuntana",
+   "real": "Restaurant Can Tramuntana"
+  },
+  {
+   "id": "real-10-rectificativa",
+   "layout": "rectificativa",
+   "campo": "emisor.nombre",
+   "pred": "Impresiones del Vallès S.L.",
+   "real": "Impressions del Vallès, S.L."
+  },
+  {
+   "id": "real-06-gestoria",
+   "layout": "gestoria",
+   "campo": "emisor.nombre",
+   "pred": "Asesoría Fiscal y Contable Alt Empordà S.L.",
+   "real": "Assessoria Fiscal i Comptable Alt Empordà, S.L."
+  },
+  {
+   "id": "real-09-mayorista_re",
+   "layout": "mayorista_re",
+   "campo": "base_imponible",
+   "pred": 200.0,
+   "real": 300.0
+  },
+  {
+   "id": "real-09-mayorista_re",
+   "layout": "mayorista_re",
+   "campo": "cuota_iva",
+   "pred": 42.0,
+   "real": 52.0
+  },
+  {
+   "id": "real-09-mayorista_re",
+   "layout": "mayorista_re",
+   "campo": "recargo_equivalencia",
+   "pred": 0.0,
+   "real": 11.8
+  },
+  {
+   "id": "real-01-luz_comercializadora",
+   "layout": "luz_comercializadora",
+   "campo": "base_imponible",
+   "pred": 12.35,
+   "real": 61.28
+  }
+ ]
+}

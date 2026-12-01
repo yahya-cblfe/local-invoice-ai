@@ -1,0 +1,16 @@
+[
+ {"name": "tabs", "js": "[...document.querySelectorAll('nav button')].map(b => b.textContent).join('|')"},
+ {"name": "revision", "js": "document.querySelector('nav button[data-t=revision]').click(); 1", "wait": 2000},
+ {"name": "rev_cards", "js": "[document.querySelectorAll('#cards .card').length, document.querySelectorAll('#cards .card a').length, (document.querySelector('#cards .card a')||{}).href]"},
+ {"name": "registro", "js": "document.querySelector('nav button[data-t=registro]').click(); 1", "wait": 1500},
+ {"name": "reg_rows_all", "js": "[document.querySelectorAll('#reg tbody tr').length, document.getElementById('resu').textContent]"},
+ {"name": "set_period", "js": "const s=document.getElementById('per'); s.value='2026-4'; s.dispatchEvent(new Event('change')); 1", "wait": 1500},
+ {"name": "reg_rows_4T", "js": "[document.querySelectorAll('#reg tbody tr').length, document.getElementById('resu').textContent, document.getElementById('lr').href]"},
+ {"name": "piloto", "js": "document.querySelector('nav button[data-t=piloto]').click(); 1", "wait": 1200},
+ {"name": "pinf", "js": "document.getElementById('pinf').textContent"},
+ {"name": "muestra", "js": "document.getElementById('pmues').click(); 1", "wait": 1500},
+ {"name": "pcards", "js": "document.querySelectorAll('#pcards .card').length"},
+ {"name": "verify_first", "js": "document.querySelector('#pcards .card .btn.p').click(); 1", "wait": 1500},
+ {"name": "pinf_after", "js": "document.getElementById('pinf').textContent"},
+ {"name": "orig_fetch", "js": "fetch(document.querySelector('#reg tbody tr a') ? document.querySelector('#reg tbody tr a').href : '/x').then(r => r.status + ' ' + r.headers.get('content-type'))"}
+]

@@ -1,0 +1,43 @@
+{
+ "es_factura": true,
+ "tipo_documento": "factura",
+ "emisor": {
+  "nombre": "Papeterie Lumière SARL",
+  "nif": "FR83404833048"
+ },
+ "receptor": {
+  "nombre": "Serveis Digitals Tramuntana S.L.",
+  "nif": "B17345679"
+ },
+ "numero": "FA-2026-00912",
+ "fecha": "2026-11-20",
+ "base_imponible": 640.0,
+ "desglose_iva": [
+  {
+   "tipo": 0.0,
+   "base": 640.0,
+   "cuota": 0.0
+  }
+ ],
+ "cuota_iva": 0.0,
+ "recargo_equivalencia": 0.0,
+ "retencion_irpf": null,
+ "total": 640.0,
+ "moneda": "EUR",
+ "direccion": "gasto",
+ "categoria": "material_oficina",
+ "_meta": {
+  "layout": "facturx_pdf",
+  "mis_nifs": [
+   "B17345679"
+  ],
+  "descuadre": false,
+  "lineas": [
+   {
+    "descripcion": "Papier recyclé A4 80 g (40 ramettes)",
+    "cantidad": 1,
+    "importe": 640.0
+   }
+  ]
+ }
+}

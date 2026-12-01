@@ -1,0 +1,133 @@
+{
+ "label": "lora-v2-llm-test",
+ "fecha_eval": "2026-11-25T09:18:13",
+ "n_docs": 300,
+ "n_facturas": 248,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 52,
+   "tp": 248
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 0.996,
+  "numero": 0.9919,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 0.9879,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.9798
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0,
+  "n_manipuladas": 18,
+  "n_limpias": 230
+ },
+ "revision": {
+  "tasa": 0.0806,
+  "errores_sin_revision": 0.0081,
+  "revision_innecesaria": 0.0081
+ },
+ "latencia_ms": {
+  "p50": 1.09,
+  "p95": 1.67
+ },
+ "por_layout": {
+  "catalan": {
+   "docs": 28,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "clasica": {
+   "docs": 29,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "compacta": {
+   "docs": 33,
+   "todos_clave": 0.9697,
+   "campos_clave": 0.9949
+  },
+  "minuta": {
+   "docs": 39,
+   "todos_clave": 0.9744,
+   "campos_clave": 0.9957
+  },
+  "multi_iva": {
+   "docs": 34,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas": {
+   "docs": 35,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "suministro": {
+   "docs": 23,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket": {
+   "docs": 27,
+   "todos_clave": 0.8889,
+   "campos_clave": 0.9815
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "test-3-00000",
+   "layout": "ticket",
+   "campo": "total",
+   "pred": 81.88,
+   "real": -81.88
+  },
+  {
+   "id": "test-3-00138",
+   "layout": "compacta",
+   "campo": "numero",
+   "pred": "FV2026015",
+   "real": "FV202601525"
+  },
+  {
+   "id": "test-3-00228",
+   "layout": "ticket",
+   "campo": "total",
+   "pred": 8.98,
+   "real": -8.98
+  },
+  {
+   "id": "test-3-00278",
+   "layout": "ticket",
+   "campo": "total",
+   "pred": 77.16,
+   "real": -77.16
+  },
+  {
+   "id": "test-3-00295",
+   "layout": "minuta",
+   "campo": "numero",
+   "pred": "26/2026",
+   "real": "26/2041"
+  },
+  {
+   "id": "test-3-00188",
+   "layout": "minuta",
+   "campo": "receptor.nif",
+   "pred": "6184966Q",
+   "real": "61884966Q"
+  }
+ ]
+}

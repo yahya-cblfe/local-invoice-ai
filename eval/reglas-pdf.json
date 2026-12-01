@@ -1,0 +1,94 @@
+{
+ "label": "reglas-pdf",
+ "fecha_eval": "2026-11-25T14:52:06",
+ "n_docs": 40,
+ "n_facturas": 30,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 30,
+   "tn": 10
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 1.0
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0,
+  "n_manipuladas": 2,
+  "n_limpias": 28
+ },
+ "revision": {
+  "tasa": 0.0667,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0
+ },
+ "latencia_ms": {
+  "p50": 1.72,
+  "p95": 2.85
+ },
+ "por_layout": {
+  "catalan": {
+   "docs": 4,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "clasica": {
+   "docs": 3,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "compacta": {
+   "docs": 2,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "minuta": {
+   "docs": 3,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "multi_iva": {
+   "docs": 3,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas": {
+   "docs": 2,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "suministro": {
+   "docs": 4,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket": {
+   "docs": 9,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [],
+ "latencia_ingesta_ms": {
+  "p50": 173.7,
+  "p95": 227.2
+ }
+}

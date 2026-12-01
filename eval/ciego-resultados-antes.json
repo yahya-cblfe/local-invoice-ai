@@ -1,0 +1,82 @@
+{
+ "modo": "reglas",
+ "ocr2": false,
+ "conjuntos": {
+  "realistas14": {
+   "n": 10,
+   "todos_clave": 0.5,
+   "deteccion": 0.9,
+   "revision": 5,
+   "errores_sin_revision": 0.125,
+   "categoria": 0.7143,
+   "auto_ok": 4,
+   "error_mudo": 1
+  },
+  "realistas15": {
+   "n": 10,
+   "todos_clave": 0.8571,
+   "deteccion": 1.0,
+   "revision": 4,
+   "errores_sin_revision": 0.0,
+   "categoria": 0.4,
+   "auto_ok": 6,
+   "error_mudo": 0
+  },
+  "realistas16": {
+   "n": 10,
+   "todos_clave": 0.7143,
+   "deteccion": 1.0,
+   "revision": 3,
+   "errores_sin_revision": 0.0,
+   "categoria": 0.6,
+   "auto_ok": 7,
+   "error_mudo": 0
+  },
+  "escaneado": {
+   "n": 30,
+   "todos_clave": 0.4545,
+   "deteccion": 0.9667,
+   "revision": 17,
+   "errores_sin_revision": 0.0,
+   "categoria": 0.5882,
+   "auto_ok": 13,
+   "error_mudo": 0
+  },
+  "fotos": {
+   "n": 30,
+   "todos_clave": 0.3636,
+   "deteccion": 0.9667,
+   "revision": 18,
+   "errores_sin_revision": 0.0455,
+   "categoria": 0.5882,
+   "auto_ok": 11,
+   "error_mudo": 1
+  },
+  "tickets": {
+   "n": 8,
+   "todos_clave": 0.0,
+   "deteccion": 0.75,
+   "revision": 8,
+   "errores_sin_revision": 0.0,
+   "categoria": 0.25,
+   "auto_ok": 0,
+   "error_mudo": 0
+  },
+  "tickets_foto": {
+   "n": 46,
+   "todos_clave": 0.0,
+   "deteccion": 0.587,
+   "revision": 45,
+   "errores_sin_revision": 0.025,
+   "categoria": 0.8095,
+   "auto_ok": 0,
+   "error_mudo": 1
+  }
+ },
+ "total": {
+  "n": 144,
+  "auto_ok": 41,
+  "revision": 100,
+  "error_mudo": 3
+ }
+}

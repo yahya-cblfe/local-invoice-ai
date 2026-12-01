@@ -1,0 +1,105 @@
+{
+ "label": "v1-reales-llm-realistas10",
+ "fecha_eval": "2026-11-26T00:40:30",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 8,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 0.9,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 0.875,
+  "numero": 0.875,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.875
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.0,
+  "n_manipuladas": 0,
+  "n_limpias": 8
+ },
+ "revision": {
+  "tasa": 0.125,
+  "errores_sin_revision": 0.125,
+  "revision_innecesaria": 0.125
+ },
+ "latencia_ms": {
+  "p50": 0.9,
+  "p95": 1.2
+ },
+ "por_layout": {
+  "abogado_provision_fondos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ads_irlanda": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_hoja_calculo": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_intracomunitaria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_saas": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_ticket_tienda": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "formacion_con_iva": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "resumen_antes_detalle": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "real10-08-resumen_antes_detalle",
+   "layout": "resumen_antes_detalle",
+   "campo": "numero",
+   "pred": "NCS-26-1104",
+   "real": "NSC-26-1104"
+  },
+  {
+   "id": "real10-02-emitida_intracomunitaria",
+   "layout": "emitida_intracomunitaria",
+   "campo": "receptor.nif",
+   "pred": "F83512345678",
+   "real": "FR83512345678"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "es_factura": true,
+ "tipo_documento": "factura",
+ "emisor": {
+  "nombre": "Serveis Digitals Tramuntana S.L.",
+  "nif": "B17345679"
+ },
+ "receptor": {
+  "nombre": "Turó Comercial SL",
+  "nif": "B96634712"
+ },
+ "numero": "2026-1004",
+ "fecha": "2026-05-04",
+ "base_imponible": 145.64,
+ "desglose_iva": [
+  {
+   "tipo": 21.0,
+   "base": 145.64,
+   "cuota": 30.58
+  }
+ ],
+ "cuota_iva": 30.58,
+ "recargo_equivalencia": 0.0,
+ "retencion_irpf": null,
+ "total": 176.22,
+ "moneda": "EUR",
+ "direccion": "ingreso",
+ "categoria": "ingreso",
+ "_meta": {
+  "layout": "clasica",
+  "idioma": "es",
+  "descuadre": false,
+  "mis_nifs": [
+   "B17345679"
+  ],
+  "rectifica": null,
+  "exento_txt": null,
+  "desglose_full": [
+   {
+    "tipo": 21.0,
+    "base": 145.64,
+    "cuota": 30.58
+   }
+  ],
+  "emisor_dir": "C/ Nou, 12, 17600 Figueres (Girona)",
+  "receptor_dir": "C/ Major, 67, 43001 Tarragona (Tarragona)",
+  "lineas": [
+   {
+    "descripcion": "Clases particulares mayo",
+    "cantidad": 1,
+    "precio": 145.64,
+    "importe": 145.64,
+    "tipo": 21
+   }
+  ],
+  "vencimiento": "2026-06-03"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "label": "lora-v2-llm-compuesta",
+ "fecha_eval": "2026-11-25T09:18:14",
+ "n_docs": 150,
+ "n_facturas": 121,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 29,
+   "tp": 121
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 1.0
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.0,
+  "n_manipuladas": 15,
+  "n_limpias": 106
+ },
+ "revision": {
+  "tasa": 0.157,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0331
+ },
+ "latencia_ms": {
+  "p50": 1.03,
+  "p95": 1.48
+ },
+ "por_layout": {
+  "compuesta": {
+   "docs": 121,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": []
+}

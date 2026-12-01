@@ -1,0 +1,164 @@
+{
+ "label": "realistas3-ciego-reglas",
+ "fecha_eval": "2026-11-25T09:28:02",
+ "n_docs": 10,
+ "n_facturas": 8,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 8,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 0.875,
+  "base_imponible": 0.625,
+  "cuota_iva": 0.75,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.5
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.25,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.25,
+  "n_manipuladas": 0,
+  "n_limpias": 8
+ },
+ "revision": {
+  "tasa": 0.5,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0
+ },
+ "latencia_ms": {
+  "p50": 1.16,
+  "p95": 1.68
+ },
+ "por_layout": {
+  "asesoria_laboral_irpf7": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "correos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "electricista": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "fecha_iso_puntos": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "renting": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "super_multi_iva": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "tabla_horizontal": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "vtc": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "otros_gastos",
+   "pred": "compras_mercaderias",
+   "n": 1
+  },
+  {
+   "real": "viajes_dietas",
+   "pred": "formacion",
+   "n": 1
+  },
+  {
+   "real": "transporte_mensajeria",
+   "pred": "material_oficina",
+   "n": 1
+  },
+  {
+   "real": "servicios_profesionales",
+   "pred": "alquiler",
+   "n": 1
+  },
+  {
+   "real": "alquiler",
+   "pred": "suministros",
+   "n": 1
+  },
+  {
+   "real": "publicidad_marketing",
+   "pred": "formacion",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real3-02-super_multi_iva",
+   "layout": "super_multi_iva",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 25.5
+  },
+  {
+   "id": "real3-02-super_multi_iva",
+   "layout": "super_multi_iva",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 3.09
+  },
+  {
+   "id": "real3-06-renting",
+   "layout": "renting",
+   "campo": "base_imponible",
+   "pred": 310.0,
+   "real": 332.0
+  },
+  {
+   "id": "real3-09-tabla_horizontal",
+   "layout": "tabla_horizontal",
+   "campo": "base_imponible",
+   "pred": 100.0,
+   "real": 150.0
+  },
+  {
+   "id": "real3-09-tabla_horizontal",
+   "layout": "tabla_horizontal",
+   "campo": "cuota_iva",
+   "pred": 21.0,
+   "real": 26.0
+  },
+  {
+   "id": "real3-10-fecha_iso_puntos",
+   "layout": "fecha_iso_puntos",
+   "campo": "fecha",
+   "pred": null,
+   "real": "2026-10-07"
+  }
+ ]
+}

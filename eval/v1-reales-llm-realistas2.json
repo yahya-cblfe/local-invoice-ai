@@ -1,0 +1,142 @@
+{
+ "label": "v1-reales-llm-realistas2",
+ "fecha_eval": "2026-11-26T00:40:30",
+ "n_docs": 12,
+ "n_facturas": 10,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 10,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.9,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 0.7,
+  "cuota_iva": 0.9,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.7
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.9,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.3,
+  "n_manipuladas": 0,
+  "n_limpias": 10
+ },
+ "revision": {
+  "tasa": 0.3,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.0
+ },
+ "latencia_ms": {
+  "p50": 1.41,
+  "p95": 1.8
+ },
+ "por_layout": {
+  "abogado_suplidos": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "agua": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "catalan_ferreteria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "formacion_exenta": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "hotel": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "ingenieria_pipes": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "materiales_descuento": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas_es": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "taxi": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "tienda_online": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "compras_mercaderias",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real2-06-taxi",
+   "layout": "taxi",
+   "campo": "emisor.nombre",
+   "pred": "Taxi Figuères S.L.",
+   "real": "Jordi Bosch Mas"
+  },
+  {
+   "id": "real2-06-taxi",
+   "layout": "taxi",
+   "campo": "base_imponible",
+   "pred": 18.7,
+   "real": 17.0
+  },
+  {
+   "id": "real2-06-taxi",
+   "layout": "taxi",
+   "campo": "cuota_iva",
+   "pred": 1.87,
+   "real": 1.7
+  },
+  {
+   "id": "real2-01-agua",
+   "layout": "agua",
+   "campo": "base_imponible",
+   "pred": 25.4,
+   "real": 33.52
+  },
+  {
+   "id": "real2-02-hotel",
+   "layout": "hotel",
+   "campo": "base_imponible",
+   "pred": 180.0,
+   "real": 200.0
+  }
+ ]
+}

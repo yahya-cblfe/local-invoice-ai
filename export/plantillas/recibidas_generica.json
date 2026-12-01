@@ -1,0 +1,24 @@
+{
+  "_descripcion": "Ejemplo: facturas recibidas, una fila por tipo de IVA, fechas dd/mm/aaaa. Cambia los nombres y el orden de columnas a los que pida el programa contable de la gestoría.",
+  "libro": "recibidas",
+  "filas": "tipo_iva",
+  "separador": ";",
+  "decimal": "coma",
+  "formato_fecha": "%d/%m/%Y",
+  "cabecera": true,
+  "columnas": [
+    {"nombre": "Fecha", "campo": "fecha_expedicion"},
+    {"nombre": "Serie/Número", "campo": "serie_numero"},
+    {"nombre": "NIF proveedor", "campo": "nif_tercero"},
+    {"nombre": "Proveedor", "campo": "nombre_tercero"},
+    {"nombre": "Base", "campo": "base_imponible"},
+    {"nombre": "% IVA", "campo": "tipo_iva"},
+    {"nombre": "Cuota IVA", "campo": "cuota_iva"},
+    {"nombre": "% RE", "campo": "tipo_recargo"},
+    {"nombre": "Cuota RE", "campo": "cuota_recargo"},
+    {"nombre": "Retención", "campo": "retencion_irpf"},
+    {"nombre": "Total", "campo": "total_factura"},
+    {"nombre": "Cuenta gasto", "campo": "cuenta_pgc"},
+    {"nombre": "Cuenta proveedor", "valor": "400"}
+  ]
+}

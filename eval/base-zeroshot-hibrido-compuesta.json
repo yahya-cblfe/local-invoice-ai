@@ -1,0 +1,77 @@
+{
+ "label": "base-zeroshot-hibrido-compuesta",
+ "fecha_eval": "2026-11-25T09:18:15",
+ "n_docs": 60,
+ "n_facturas": 50,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tn": 10,
+   "tp": 50
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 1.0,
+  "receptor.nif": 1.0,
+  "numero": 0.96,
+  "fecha": 0.98,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.94
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 1.0,
+ "descuadre": {
+  "recall_manipuladas": 1.0,
+  "falsas_alarmas_limpias": 0.1364,
+  "n_manipuladas": 6,
+  "n_limpias": 44
+ },
+ "revision": {
+  "tasa": 0.26,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.08
+ },
+ "latencia_ms": {
+  "p50": 1.18,
+  "p95": 2.72
+ },
+ "por_layout": {
+  "compuesta": {
+   "docs": 50,
+   "todos_clave": 0.94,
+   "campos_clave": 0.99
+  }
+ },
+ "confusion_categoria_top": [],
+ "_errores": [
+  {
+   "id": "comp-28",
+   "layout": "compuesta",
+   "campo": "numero",
+   "pred": "FACTURA - 26/1032",
+   "real": "26/1032"
+  },
+  {
+   "id": "comp-0",
+   "layout": "compuesta",
+   "campo": "numero",
+   "pred": "Factura | 2026-1114",
+   "real": "2026-1114"
+  },
+  {
+   "id": "comp-20",
+   "layout": "compuesta",
+   "campo": "fecha",
+   "pred": "2026-11-09",
+   "real": "2026-09-11"
+  }
+ ]
+}

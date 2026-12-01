@@ -1,0 +1,19 @@
+{
+  "_descripcion": "Ejemplo: una fila por factura para Excel, con lo mínimo.",
+  "filas": "factura",
+  "separador": ";",
+  "decimal": "coma",
+  "formato_fecha": "%d/%m/%Y",
+  "columnas": [
+    {"nombre": "Fecha", "campo": "fecha"},
+    {"nombre": "Número", "campo": "numero"},
+    {"nombre": "Ingreso/Gasto", "campo": "direccion"},
+    {"nombre": "Emisor", "campo": "emisor_nombre"},
+    {"nombre": "NIF emisor", "campo": "emisor_nif"},
+    {"nombre": "Base", "campo": "base_imponible"},
+    {"nombre": "IVA", "campo": "cuota_iva"},
+    {"nombre": "IRPF", "campo": "retencion_irpf"},
+    {"nombre": "Total", "campo": "total"},
+    {"nombre": "Categoría", "campo": "categoria"}
+  ]
+}

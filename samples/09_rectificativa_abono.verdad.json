@@ -1,0 +1,79 @@
+{
+ "es_factura": true,
+ "tipo_documento": "rectificativa",
+ "emisor": {
+  "nombre": "PC Castell Store S.L.",
+  "nif": "B19723915"
+ },
+ "receptor": {
+  "nombre": "Serveis Digitals Tramuntana S.L.",
+  "nif": "B17345679"
+ },
+ "numero": "R-2025/1599",
+ "fecha": "2025-07-03",
+ "base_imponible": -1931.05,
+ "desglose_iva": [
+  {
+   "tipo": 21.0,
+   "base": -1931.05,
+   "cuota": -405.52
+  }
+ ],
+ "cuota_iva": -405.52,
+ "recargo_equivalencia": 0.0,
+ "retencion_irpf": null,
+ "total": -2336.57,
+ "moneda": "EUR",
+ "direccion": "gasto",
+ "categoria": "equipos_informaticos",
+ "_meta": {
+  "layout": "compacta",
+  "idioma": "es",
+  "descuadre": false,
+  "mis_nifs": [
+   "B17345679"
+  ],
+  "rectifica": "A-0027",
+  "exento_txt": null,
+  "desglose_full": [
+   {
+    "tipo": 21.0,
+    "base": -1931.05,
+    "cuota": -405.52
+   }
+  ],
+  "emisor_dir": "C/ Gran Vía, 28, 17480 Roses (Girona)",
+  "receptor_dir": "C/ Nou, 12, 17600 Figueres (Girona)",
+  "lineas": [
+   {
+    "descripcion": "Disco SSD externo 1TB",
+    "cantidad": 2,
+    "precio": -124.04,
+    "importe": -248.08,
+    "tipo": 21
+   },
+   {
+    "descripcion": "Impresora multifunción láser",
+    "cantidad": 1,
+    "precio": -292.93,
+    "importe": -292.93,
+    "tipo": 21
+   },
+   {
+    "descripcion": "Disco SSD externo 1TB",
+    "cantidad": 10,
+    "precio": -11.19,
+    "importe": -111.9,
+    "tipo": 21
+   },
+   {
+    "descripcion": "Portátil 15\" 16GB RAM 512GB SSD",
+    "cantidad": 1,
+    "precio": -1278.14,
+    "importe": -1278.14,
+    "tipo": 21
+   }
+  ],
+  "vencimiento": "2025-07-03"
+ }
+}

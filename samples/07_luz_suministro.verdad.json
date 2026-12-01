@@ -1,0 +1,65 @@
+{
+ "es_factura": true,
+ "tipo_documento": "factura",
+ "emisor": {
+  "nombre": "Aigües de Roses SL",
+  "nif": "B11536281"
+ },
+ "receptor": {
+  "nombre": "Serveis Digitals Tramuntana S.L.",
+  "nif": "B17345679"
+ },
+ "numero": "F-2026-0841",
+ "fecha": "2026-06-19",
+ "base_imponible": 367.37,
+ "desglose_iva": [
+  {
+   "tipo": 21.0,
+   "base": 367.37,
+   "cuota": 77.15
+  }
+ ],
+ "cuota_iva": 77.15,
+ "recargo_equivalencia": 0.0,
+ "retencion_irpf": null,
+ "total": 444.52,
+ "moneda": "EUR",
+ "direccion": "gasto",
+ "categoria": "suministros",
+ "_meta": {
+  "layout": "suministro",
+  "idioma": "es",
+  "descuadre": false,
+  "mis_nifs": [
+   "B17345679"
+  ],
+  "rectifica": null,
+  "exento_txt": null,
+  "desglose_full": [
+   {
+    "tipo": 21.0,
+    "base": 367.37,
+    "cuota": 77.15
+   }
+  ],
+  "emisor_dir": "Ronda Sud, 4, 08013 Barcelona (Barcelona)",
+  "receptor_dir": "C/ Nou, 12, 17600 Figueres (Girona)",
+  "lineas": [
+   {
+    "descripcion": "Término de energía consumo junio",
+    "cantidad": 1,
+    "precio": 317.76,
+    "importe": 317.76,
+    "tipo": 21
+   },
+   {
+    "descripcion": "Consumo agua bimestre",
+    "cantidad": 1,
+    "precio": 49.61,
+    "importe": 49.61,
+    "tipo": 21
+   }
+  ],
+  "vencimiento": "2026-07-04"
+ }
+}

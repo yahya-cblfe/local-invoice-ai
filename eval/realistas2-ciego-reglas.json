@@ -1,0 +1,190 @@
+{
+ "label": "realistas2-ciego-reglas",
+ "fecha_eval": "2026-11-25T09:03:09",
+ "n_docs": 12,
+ "n_facturas": 10,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 10,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 1.0,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.8,
+  "receptor.nif": 1.0,
+  "numero": 0.9,
+  "fecha": 1.0,
+  "base_imponible": 0.7,
+  "cuota_iva": 0.8,
+  "total": 0.9,
+  "retencion_irpf": 1.0,
+  "recargo_equivalencia": 1.0,
+  "_todos_clave": 0.6
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.5,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.2,
+  "n_manipuladas": 0,
+  "n_limpias": 10
+ },
+ "revision": {
+  "tasa": 0.5,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.1
+ },
+ "latencia_ms": {
+  "p50": 0.84,
+  "p95": 4.54
+ },
+ "por_layout": {
+  "abogado_suplidos": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "agua": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.8333
+  },
+  "catalan_ferreteria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "formacion_exenta": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.6667
+  },
+  "hotel": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ingenieria_pipes": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "materiales_descuento": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas_es": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "taxi": {
+   "docs": 1,
+   "todos_clave": 0.0,
+   "campos_clave": 0.5
+  },
+  "tienda_online": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "equipos_informaticos",
+   "pred": "formacion",
+   "n": 1
+  },
+  {
+   "real": "viajes_dietas",
+   "pred": "combustible_vehiculo",
+   "n": 1
+  },
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "compras_mercaderias",
+   "n": 1
+  },
+  {
+   "real": "reparaciones_mantenimiento",
+   "pred": "servicios_bancarios",
+   "n": 1
+  },
+  {
+   "real": "servicios_profesionales",
+   "pred": "alquiler",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real2-01-agua",
+   "layout": "agua",
+   "campo": "base_imponible",
+   "pred": 25.4,
+   "real": 33.52
+  },
+  {
+   "id": "real2-04-abogado_suplidos",
+   "layout": "abogado_suplidos",
+   "campo": "emisor.nombre",
+   "pred": "Lluïsa Ferrer Soler — Advocada",
+   "real": "Lluïsa Ferrer Soler"
+  },
+  {
+   "id": "real2-04-abogado_suplidos",
+   "layout": "abogado_suplidos",
+   "campo": "numero",
+   "pred": null,
+   "real": "2026-041"
+  },
+  {
+   "id": "real2-06-taxi",
+   "layout": "taxi",
+   "campo": "emisor.nombre",
+   "pred": "Llicència 017 - Jordi Bosch Mas",
+   "real": "Jordi Bosch Mas"
+  },
+  {
+   "id": "real2-06-taxi",
+   "layout": "taxi",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 17.0
+  },
+  {
+   "id": "real2-06-taxi",
+   "layout": "taxi",
+   "campo": "cuota_iva",
+   "pred": 18.7,
+   "real": 1.7
+  },
+  {
+   "id": "real2-06-taxi",
+   "layout": "taxi",
+   "campo": "total",
+   "pred": null,
+   "real": 18.7
+  },
+  {
+   "id": "real2-11-formacion_exenta",
+   "layout": "formacion_exenta",
+   "campo": "base_imponible",
+   "pred": null,
+   "real": 300.0
+  },
+  {
+   "id": "real2-11-formacion_exenta",
+   "layout": "formacion_exenta",
+   "campo": "cuota_iva",
+   "pred": null,
+   "real": 0.0
+  }
+ ]
+}

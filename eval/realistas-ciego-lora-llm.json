@@ -1,0 +1,222 @@
+{
+ "label": "realistas-ciego-lora-llm",
+ "fecha_eval": "2026-11-25T09:33:28",
+ "n_docs": 14,
+ "n_facturas": 12,
+ "deteccion": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "matriz": {
+   "tp": 12,
+   "tn": 2
+  }
+ },
+ "tipo_documento_accuracy": 0.8571,
+ "campos": {
+  "emisor.nif": 1.0,
+  "emisor.nombre": 0.25,
+  "receptor.nif": 1.0,
+  "numero": 1.0,
+  "fecha": 1.0,
+  "base_imponible": 1.0,
+  "cuota_iva": 1.0,
+  "total": 1.0,
+  "retencion_irpf": 0.75,
+  "recargo_equivalencia": 0.9167,
+  "_todos_clave": 1.0
+ },
+ "direccion_accuracy": 1.0,
+ "categoria_accuracy": 0.8182,
+ "descuadre": {
+  "recall_manipuladas": 0.0,
+  "falsas_alarmas_limpias": 0.3333,
+  "n_manipuladas": 0,
+  "n_limpias": 12
+ },
+ "revision": {
+  "tasa": 0.4167,
+  "errores_sin_revision": 0.0,
+  "revision_innecesaria": 0.4167
+ },
+ "latencia_ms": {
+  "p50": 1939.21,
+  "p95": 2662.67
+ },
+ "por_layout": {
+  "alquiler_local": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "catalan_forn": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "emitida_irpf": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "gestoria": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "luz_comercializadora": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "marketplace_tabla": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "mayorista_re": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "rectificativa": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "saas_extranjero": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "telco_resumen": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_gasolinera": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  },
+  "ticket_restaurante": {
+   "docs": 1,
+   "todos_clave": 1.0,
+   "campos_clave": 1.0
+  }
+ },
+ "confusion_categoria_top": [
+  {
+   "real": "compras_mercaderias",
+   "pred": "publicidad_marketing",
+   "n": 1
+  },
+  {
+   "real": "otros_gastos",
+   "pred": "transporte_mensajeria",
+   "n": 1
+  }
+ ],
+ "_errores": [
+  {
+   "id": "real-01-luz_comercializadora",
+   "layout": "luz_comercializadora",
+   "campo": "emisor.nombre",
+   "pred": "Electra Mediterrànea Comercializadora S.A.U. (CIF: A28944114)",
+   "real": "Electra Mediterránea Comercializadora, S.A.U."
+  },
+  {
+   "id": "real-03-ticket_restaurante",
+   "layout": "ticket_restaurante",
+   "campo": "emisor.nombre",
+   "pred": "Restaurante Can Tramuntana S.L.U. (B17990318)",
+   "real": "Restaurant Can Tramuntana"
+  },
+  {
+   "id": "real-04-emitida_irpf",
+   "layout": "emitida_irpf",
+   "campo": "emisor.nombre",
+   "pred": "Taller Gràfic Empordà S.L.U.S.L. S.L.U. (Taller Gràfic Empordà S.L.)",
+   "real": "Taller Gràfic Empordà, S.L."
+  },
+  {
+   "id": "real-04-emitida_irpf",
+   "layout": "emitida_irpf",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 15.0,
+    "importe": 225.0
+   }
+  },
+  {
+   "id": "real-06-gestoria",
+   "layout": "gestoria",
+   "campo": "emisor.nombre",
+   "pred": "Asesoría Fiscal y Contable Alt Empordà S.L.U. (Alt Empordà S.L.)",
+   "real": "Assessoria Fiscal i Comptable Alt Empordà, S.L."
+  },
+  {
+   "id": "real-06-gestoria",
+   "layout": "gestoria",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 15.0,
+    "importe": 13.5
+   }
+  },
+  {
+   "id": "real-07-ticket_gasolinera",
+   "layout": "ticket_gasolinera",
+   "campo": "emisor.nombre",
+   "pred": "La Jonquera Nord S.L. (E.S.)",
+   "real": "E.S. La Jonquera Nord S.L."
+  },
+  {
+   "id": "real-08-alquiler_local",
+   "layout": "alquiler_local",
+   "campo": "retencion_irpf",
+   "pred": null,
+   "real": {
+    "tipo": 19.0,
+    "importe": 152.0
+   }
+  },
+  {
+   "id": "real-09-mayorista_re",
+   "layout": "mayorista_re",
+   "campo": "emisor.nombre",
+   "pred": "Distribuciones Girona Cash S.A. C.I.F.:A17204587",
+   "real": "Distribuciones Girona Cash, S.A."
+  },
+  {
+   "id": "real-09-mayorista_re",
+   "layout": "mayorista_re",
+   "campo": "recargo_equivalencia",
+   "pred": 0.0,
+   "real": 11.8
+  },
+  {
+   "id": "real-10-rectificativa",
+   "layout": "rectificativa",
+   "campo": "emisor.nombre",
+   "pred": "Impresiones del Vallès S.L. S.C.I. Cif B08466203 C/ Sabadell 44, 08201 Sabadell",
+   "real": "Impressions del Vallès, S.L."
+  },
+  {
+   "id": "real-13-catalan_forn",
+   "layout": "catalan_forn",
+   "campo": "emisor.nombre",
+   "pred": "Forn de Pas Sant Llàzzer S.L. (Forn de Pas Sant Llàzzer S.L.)",
+   "real": "Forn de Pa Sant Llàtzer, S.L."
+  },
+  {
+   "id": "real-14-telco_resumen",
+   "layout": "telco_resumen",
+   "campo": "emisor.nombre",
+   "pred": "Nordlink Telecom S.A. (CIF A28675908)",
+   "real": "Nordlink Telecom S.A."
+  }
+ ]
+}

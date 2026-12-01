@@ -1,0 +1,14 @@
+# CPU data and eval stack. These pins match the local .venv (Python 3.14.8)
+# used by `make check`. They do not install PyTorch.
+#
+#   .venv/bin/pip install -r requirements.txt
+#
+# Training dependencies live in requirements-train.txt. Install those only
+# into a separate CUDA 12.8+ venv. See README.md. Do not use the Arch
+# `python-pytorch` package for this project: it is not the cu128 wheel, and
+# a cu126 build has no sm_120 kernels for an RTX 5060 Ti.
+
+faker==40.63.0
+reportlab==5.1.0
+PyYAML==6.0.4
+jsonschema==4.26.0

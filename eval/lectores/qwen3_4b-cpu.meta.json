@@ -1,0 +1,19 @@
+{
+ "modelo": "qwen3:4b",
+ "cpu": true,
+ "n": 8,
+ "s_p50": 9.92,
+ "s_media": 10.82,
+ "memoria": [
+  {
+   "modelo": "qwen3:14b",
+   "ram_total_gb": 11.03,
+   "vram_gb": 11.03
+  },
+  {
+   "modelo": "qwen3:4b",
+   "ram_total_gb": 3.34,
+   "vram_gb": 0.0
+  }
+ ]
+}

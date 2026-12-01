@@ -1,0 +1,214 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "FacturaLocal resultado",
+ "description": "Salida de /v1/documentos → resultado. Los importes son números con 2 decimales.",
+ "type": "object",
+ "properties": {
+  "es_factura": {
+   "type": "boolean"
+  },
+  "tipo_documento": {
+   "type": "string",
+   "enum": [
+    "factura",
+    "factura_simplificada",
+    "rectificativa",
+    "no_factura"
+   ]
+  },
+  "emisor": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "properties": {
+    "nombre": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "nif": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  },
+  "receptor": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "properties": {
+    "nombre": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "nif": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  },
+  "numero": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "fecha": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "base_imponible": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "desglose_iva": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "tipo": {
+      "type": "number"
+     },
+     "base": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "cuota": {
+      "type": [
+       "number",
+       "null"
+      ]
+     }
+    }
+   }
+  },
+  "cuota_iva": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "recargo_equivalencia": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "retencion_irpf": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "properties": {
+    "tipo": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "importe": {
+     "type": [
+      "number",
+      "null"
+     ]
+    }
+   }
+  },
+  "total": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "categoria": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "direccion": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "enum": [
+    "gasto",
+    "ingreso",
+    "desconocido",
+    null
+   ]
+  },
+  "moneda": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "cuenta_pgc_sugerida": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "confianza": {
+   "type": "number"
+  },
+  "confianza_campos": {
+   "type": "object"
+  },
+  "validaciones": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "regla": {
+      "type": "string"
+     },
+     "ok": {
+      "type": [
+       "boolean",
+       "null"
+      ]
+     },
+     "detalle": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "requiere_revision": {
+   "type": "boolean"
+  },
+  "motivos_revision": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "aviso": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "es_factura",
+  "tipo_documento",
+  "confianza",
+  "validaciones",
+  "requiere_revision"
+ ]
+}
